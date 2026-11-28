@@ -650,6 +650,9 @@ def moneda(coin, ticks):
         h1 = next((x for x in [_suave(_binance, f"{FUT}/fapi/v1/klines", sym, "1h"),
                                _suave(_hyperliquid, coin, "1h")] if x is not None), h1)
     liq = {"muros": _suave(muros, sym, i["precio"]), "liquidaciones": liquidaciones(h1, cambios, i["precio"])}
+    from src import grids_extra as gx  # import tardío: grids_extra importa este módulo
+    perfil = _suave(gx.perfil_volumen, v["1h"])
+    vwap = _suave(gx.vwap_semanal, v["1h"])
     tk = dict(ticks.get(sym, {}))
     futuros_en = "Binance" if "fut" in tk else ("Hyperliquid" if "fut_hl" in tk else None)
     if "fut_hl" in tk:
@@ -687,7 +690,8 @@ def moneda(coin, ticks):
             "tipo_base": base if base in tipos else tipos[0],
             "propuestas": {t: propuesta(coin, i, liq, reg, t, tick, prob, sem) for t in tipos},
             "propuestas_semanal": semanal,
-            "semana": sem, "proyeccion": proy, "probabilidades": prob}
+            "semana": sem, "proyeccion": proy, "probabilidades": prob,
+            "perfil_volumen": perfil, "vwap": vwap}
 
 
 # ---------- Contexto ----------

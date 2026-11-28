@@ -4,6 +4,7 @@ import math
 
 from src import grids_datos as gd
 from src import grids_prob as gp
+from src import grids_extra as gx
 from src.llm import pedir_json
 
 SISTEMA = """Sos un trader cuantitativo especializado en grid bots de Binance.
@@ -36,6 +37,11 @@ Para cada moneda:
 - En LONG, SPOT y NEUTRAL el SL va debajo del rango y el TP arriba. En SHORT, al revés.
   En NEUTRAL el "take_profit" de arriba es en realidad un segundo stop: es obligatorio.
 - Modo: geométrico si el rango supera 8 %, si no aritmético. Paso bruto por grid entre 0,4 % y 1,2 %.
+- "perfil_volumen" (últimos 20 días): POC = precio con más volumen, VAH/VAL = bordes de la zona de valor (70 % del volumen).
+  Son los soportes/resistencias más fuertes: preferí bordes del grid cerca de VAL/VAH y evitá dejar el POC justo afuera.
+- "vwap" (anclado al lunes): VWAP semanal y sus bandas ±1σ/±2σ. Precio sobre el VWAP = compradores al mando en la semana;
+  las bandas de ±2σ suelen frenar el precio.
+- Te devuelvo después un backtest de cada grid (últimos 30 días): no lo inventes ni lo cites vos.
 - No inventes precios ni datos. Español rioplatense, frases cortas.
 - Tené en cuenta el rango de la SEMANA ANTERIOR ("semana"): si el precio sigue dentro y fue una semana lateral,
   es un buen candidato de rango; si lo rompió, el borde roto pasa a ser soporte/resistencia.
@@ -85,6 +91,11 @@ def niveles_ok(m):
     for clave in ("propuestas", "propuestas_semanal"):
         ok += [p[k] for p in (m.get(clave) or {}).values() if p
                for k in ("inferior", "superior", "stop_loss", "take_profit") if p.get(k)]
+    pv, vw = m.get("perfil_volumen"), m.get("vwap")
+    if pv:
+        ok += [pv["poc"], pv["vah"], pv["val"]]
+    if vw:
+        ok += [vw[k] for k in ("vwap", "b1_inf", "b1_sup", "b2_inf", "b2_sup")]
     s, p = m.get("semana"), m.get("proyeccion")
     if s:
         ok += [s["minimo"], s["maximo"], *s["recorte"]]
@@ -204,6 +215,18 @@ def validar(coin, m, g, clave="propuestas"):
     if g["veredicto"] == "ABRIR" and g["prob"]["tocar_sl"] > gp.SL_MAX:
         g["veredicto"] = "CON_CUIDADO"
         avisos.append(f"veredicto bajado: {g['prob']['tocar_sl']} % de tocar el stop")
+    g["liquidacion"] = gx.liquidacion(g, precio)
+    liqd = g["liquidacion"]
+    if liqd and ((g["tipo"] == "FUTURES_SHORT" and liqd <= g["stop_loss"]) or
+                 (g["tipo"] != "FUTURES_SHORT" and liqd >= g["stop_loss"])):
+        avisos.append(f"⚠️ la liquidación aprox. ({liqd:,.2f}) llega antes que el stop: bajá el apalancamiento")
+        if g["veredicto"] == "ABRIR":
+            g["veredicto"] = "CON_CUIDADO"
+    try:
+        g["backtest"] = gx.backtest(g, m, coin, gp.horas(g["duracion"]))
+    except Exception:  # noqa: BLE001
+        g["backtest"] = None
+    g["cono"] = gx.cono(m)
     g["barra"] = barra(g, m)
     g["escalera"] = escalera(g, m)
     return g
@@ -231,6 +254,10 @@ def escalera(g, m):
              ("inf", "Inferior", g["inferior"]), ("sl", "Stop inf." if neutral else "Stop loss", g["stop_loss"])]
     items = [(t, e, float(x)) for t, e, x in items if x]
     a, b = min(x for *_, x in items), max(x for *_, x in items)
+    lq = g.get("liquidacion")
+    if lq and a - (b - a) * .5 <= lq <= b + (b - a) * .5:  # si está muy lejos no se dibuja (aplastaría el gráfico)
+        items.append(("liqd", "Liquidación", float(lq)))
+        a, b = min(a, lq), max(b, lq)
     margen = (b - a) * .08 or precio * .01
     a, b = a - margen, b + margen
     L = m["liquidez"]
@@ -243,17 +270,36 @@ def escalera(g, m):
         for nombre, x in (("Máx. sem.", m["semana"]["maximo"]), ("Mín. sem.", m["semana"]["minimo"])):
             if a <= x <= b:
                 items.append(("sem", nombre, float(x)))
+    pv, vw = m.get("perfil_volumen"), m.get("vwap")
+    if pv:
+        for nombre, x in (("POC", pv["poc"]), ("VAH", pv["vah"]), ("VAL", pv["val"])):
+            if a <= x <= b:
+                items.append(("vp", nombre, float(x)))
+    if vw:
+        for nombre, x in (("VWAP sem.", vw["vwap"]), ("VWAP +1σ", vw["b1_sup"]), ("VWAP −1σ", vw["b1_inf"])):
+            if a <= x <= b:
+                items.append(("vwap", nombre, float(x)))
 
     def y(x):
         return round((b - x) / (b - a) * 100, 2)
 
     items.sort(key=lambda t: -t[2])
     ys = [y(x) for *_, x in items]
-    etiquetas = _repartir(ys, 7.2, 1.5, 98.5)
+    alto = max(420, len(items) * 31)        # px del área del gráfico: crece si hay muchos niveles
+    etiquetas = _repartir(ys, 30 / alto * 100, 1.5, 98.5)
+    hist = []
+    if pv:
+        paso_b = (pv["bins"][1]["precio"] - pv["bins"][0]["precio"]) if len(pv["bins"]) > 1 else 0
+        hist = [{"y": y(x["precio"] + paso_b / 2), "h": round(paso_b / (b - a) * 100, 3), "vol": x["vol"]}
+                for x in pv["bins"] if a <= x["precio"] <= b]
+    conos = {}
+    for h, c in (g.get("cono") or {}).items():
+        conos[h] = {k: y(min(max(c[k], a), b)) for k in ("abajo_1s", "arriba_1s", "abajo_2s", "arriba_2s")}
     niv = gd.niveles(g["inferior"], g["superior"], int(g["grids"]), g["modo"])
     paso = max(1, math.ceil(len(niv) / 60))
     return {"items": [{"tipo": t, "nombre": e, "precio": x, "dist": round((x / precio - 1) * 100, 2), "y": yy, "ly": round(ly, 2)}
                       for (t, e, x), yy, ly in zip(items, ys, etiquetas)],
+            "alto": alto, "hist": hist, "conos": conos,
             "sup": y(g["superior"]), "inf": y(g["inferior"]), "precio": y(precio),
             "niveles": [y(x) for x in niv[::paso]], "n": int(g["grids"]),
             "paso_%": round(((g["superior"] / g["inferior"]) ** (1 / int(g["grids"])) - 1) * 100, 3) if g["modo"] == "geométrico"

@@ -71,6 +71,7 @@ cripto:
 # lev_max: apalancamiento máximo del grid (1 a 3). sector: se le pasa a Claude para el veredicto.
 grids:
   monedas: [BTC, HYPE, ZEC, NEAR]
+  capital_usd: 1000   # capital por grid que muestra la calculadora (se cambia en la página)
   info:
     BTC:  {nombre: Bitcoin,       sector: reserva de valor,        lev_max: 3}
     HYPE: {nombre: Hyperliquid,   sector: DeFi / exchange on-chain, lev_max: 2}

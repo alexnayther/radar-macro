@@ -10,6 +10,7 @@
   --bg:#0d1117; --panel:#161b22; --panel2:#1c2330; --borde:#30363d;
   --texto:#c9d1d9; --fuerte:#f0f6fc; --tenue:#8b949e; --acento:#1f6feb; --link:#58a6ff;
   --sube:#3fb950; --baja:#f85149; --alerta:#d29922; --naranja:#db6d28; --verde2:#2ea043;
+  --violeta:#a371f7; --cian:#39c5cf; --cono:#e3b341;
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -136,6 +137,11 @@ footer .arch a{margin:0 .25rem}
 .g-barra .e{position:absolute;font-size:.7rem;transform:translateX(-50%);white-space:nowrap;color:var(--texto)}
 .g-barra .e.ar{top:12px}.g-barra .e.ab{top:62px}
 .g-barra .sl{color:var(--baja)}.g-barra .tp{color:var(--sube)}.g-barra .px{color:var(--fuerte);font-weight:700}
+.g-extra{font-size:.86rem;line-height:1.45;margin:.2rem 0 .6rem}.g-extra p{margin:.35rem 0}
+.g-cap-in input{width:7rem;padding:.3rem .5rem;border-radius:6px;border:1px solid var(--borde);background:var(--panel2);color:var(--texto);font-size:1rem}
+.gm-vp{fill:var(--violeta);opacity:.45}.gm-cono1{fill:var(--cono);opacity:.75}.gm-cono2{fill:var(--cono);opacity:.3}
+.gm-l.vp{stroke:var(--violeta)}.gm-l.vwap{stroke:var(--cian);stroke-dasharray:5 3}.gm-l.liqd{stroke:var(--baja);stroke-width:3}
+.gm-t.vp,.gm-n.vp{fill:var(--violeta)}.gm-t.vwap,.gm-n.vwap{fill:var(--cian)}.gm-t.liqd,.gm-n.liqd{fill:var(--baja);font-weight:700}
 .g-mapa{background:var(--panel2);border:1px solid var(--borde);border-radius:12px;padding:.6rem .5rem .2rem;margin:.7rem 0}
 .g-mapa svg{width:100%;height:auto;max-height:560px;display:block}
 .gm-pista{fill:var(--borde)}.gm-rango{fill:var(--acento);opacity:.35}
@@ -453,21 +459,39 @@ footer .arch a{margin:0 .25rem}
   {% if g.prob %}<p class="t-dato">🎲 Probabilidad en {{ g.prob.horas }} h ({% if g.prob.fuente == 'Deribit' %}opciones de Deribit{% else %}estimada con volatilidad histórica, no es de mercado: {{ m.probabilidades.motivo }}{% endif %}): tocar el rango inferior <b>{{ g.prob.tocar_inferior|pct }}%</b> · superior <b>{{ g.prob.tocar_superior|pct }}%</b> · {{ 'stop inferior' if neutral else 'stop loss' }} <b>{{ g.prob.tocar_sl|pct }}%</b>{% if g.prob.tocar_tp is not none %} · {{ 'stop superior' if neutral else 'take profit' }} <b>{{ g.prob.tocar_tp|pct }}%</b>{% endif %} · quedarse en el rango: al menos <b>{{ [g.prob.quedarse_minimo, 99]|min|pct }}%</b></p>
   {% if clave == 'diario' %}<p class="t-dato">Movimiento esperado 24 h: ±{{ "%.1f"|format(m.probabilidades.horizontes['24']['sigma_%']) }}% · 72 h: ±{{ "%.1f"|format(m.probabilidades.horizontes['72']['sigma_%']) }}%</p>{% endif %}{% endif %}
   {% set E = g.escalera %}{% if E %}
+  {% set k = E.alto / 100 %}{% set H = E.alto + 40 %}
   <div class="g-mapa">
-    <svg viewBox="0 0 400 460" role="img" aria-label="Mapa del grid: stop {{ g.stop_loss|usd }}, rango {{ g.inferior|usd }} a {{ g.superior|usd }}, precio {{ m.indicadores.precio|usd }}">
-      <rect x="18" y="20" width="54" height="420" rx="6" class="gm-pista"/>
-      <rect x="18" y="{{ 20 + E.sup * 4.2 }}" width="54" height="{{ (E.inf - E.sup) * 4.2 }}" class="gm-rango"/>
-      {% for n in E.niveles %}<line x1="22" x2="68" y1="{{ 20 + n * 4.2 }}" y2="{{ 20 + n * 4.2 }}" class="gm-nivel"/>{% endfor %}
-      {% for it in E['items'] %}
-      <line x1="{{ 10 if it.tipo in ('muro','liq','sem') else 6 }}" x2="{{ 80 if it.tipo in ('muro','liq','sem') else 84 }}" y1="{{ 20 + it.y * 4.2 }}" y2="{{ 20 + it.y * 4.2 }}" class="gm-l {{ it.tipo }}"/>
-      <polyline points="86,{{ 20 + it.y * 4.2 }} 104,{{ 20 + it.ly * 4.2 }} 112,{{ 20 + it.ly * 4.2 }}" class="gm-guia"/>
-      <text x="114" y="{{ 25 + it.ly * 4.2 }}" class="gm-t {{ it.tipo }}">{{ it.nombre }}</text>
-      <text x="212" y="{{ 25 + it.ly * 4.2 }}" class="gm-n {{ it.tipo }}">{{ it.precio|usd }}</text>
-      <text x="392" y="{{ 25 + it.ly * 4.2 }}" class="gm-d" text-anchor="end">{% if it.tipo != 'px' %}{{ "%+.2f"|format(it.dist) }}%{% else %}ahora{% endif %}</text>
+    <svg viewBox="0 0 400 {{ H }}" role="img" aria-label="Mapa del grid: stop {{ g.stop_loss|usd }}, rango {{ g.inferior|usd }} a {{ g.superior|usd }}, precio {{ m.indicadores.precio|usd }}">
+      {% for h, c in (E.conos or {}).items() %}{% set cx = 3 if h == '24' else 11 %}
+      <rect x="{{ cx }}" y="{{ 20 + c.arriba_2s * k }}" width="6" height="{{ (c.abajo_2s - c.arriba_2s) * k }}" rx="2" class="gm-cono2"/>
+      <rect x="{{ cx }}" y="{{ 20 + c.arriba_1s * k }}" width="6" height="{{ (c.abajo_1s - c.arriba_1s) * k }}" rx="2" class="gm-cono1"/>
       {% endfor %}
-      <circle cx="45" cy="{{ 20 + E.precio * 4.2 }}" r="7" class="gm-punto"/>
+      <rect x="20" y="20" width="52" height="{{ E.alto }}" rx="6" class="gm-pista"/>
+      <rect x="20" y="{{ 20 + E.sup * k }}" width="52" height="{{ (E.inf - E.sup) * k }}" class="gm-rango"/>
+      {% for x in E.hist %}<rect x="20" y="{{ 20 + x.y * k }}" width="{{ (x.vol * 52)|round(1) }}" height="{{ [x.h * k - 0.6, 0.8]|max }}" class="gm-vp"/>{% endfor %}
+      {% for n in E.niveles %}<line x1="24" x2="68" y1="{{ 20 + n * k }}" y2="{{ 20 + n * k }}" class="gm-nivel"/>{% endfor %}
+      {% for it in E['items'] %}{% set fino = it.tipo in ('muro','liq','sem','vp','vwap') %}
+      <line x1="{{ 18 if fino else 14 }}" x2="{{ 80 if fino else 84 }}" y1="{{ 20 + it.y * k }}" y2="{{ 20 + it.y * k }}" class="gm-l {{ it.tipo }}"/>
+      <polyline points="86,{{ 20 + it.y * k }} 104,{{ 20 + it.ly * k }} 112,{{ 20 + it.ly * k }}" class="gm-guia"/>
+      <text x="114" y="{{ 25 + it.ly * k }}" class="gm-t {{ it.tipo }}">{{ it.nombre }}</text>
+      <text x="212" y="{{ 25 + it.ly * k }}" class="gm-n {{ it.tipo }}">{{ it.precio|usd }}</text>
+      <text x="392" y="{{ 25 + it.ly * k }}" class="gm-d" text-anchor="end">{% if it.tipo != 'px' %}{{ "%+.2f"|format(it.dist) }}%{% else %}ahora{% endif %}</text>
+      {% endfor %}
+      <circle cx="46" cy="{{ 20 + E.precio * k }}" r="7" class="gm-punto"/>
     </svg>
-    <p class="g-ley"><i style="background:var(--acento)"></i>rango del grid ({{ E.n }} grids, {{ "%.2f"|format(E['paso_%']) }}% entre niveles)<i style="background:var(--link)"></i>muro del libro<i style="background:var(--naranja)"></i>liquidaciones<i style="background:var(--tenue)"></i>semana anterior</p>
+    <p class="g-ley"><i style="background:var(--acento)"></i>rango ({{ E.n }} grids, {{ "%.2f"|format(E['paso_%']) }}% entre niveles)<i style="background:var(--violeta)"></i>perfil de volumen<i style="background:var(--link)"></i>muro<i style="background:var(--naranja)"></i>liquidaciones<i style="background:var(--cian)"></i>VWAP<i style="background:var(--tenue)"></i>semana anterior<i style="background:var(--cono)"></i>cono 24 h | 72 h (1σ fuerte, 2σ claro)</p>
+  </div>
+  {% set bt = g.backtest %}{% set lev = (g.apalancamiento|string|replace('x','')|float) or 1 %}
+  <div class="g-extra">
+    {% if bt %}<p>🧪 <b>Backtest {{ bt.dias }} días</b> ({{ bt.ventanas }} pruebas de {{ bt.horas }} h, mismo grid en %): ganó en <b class="{{ 'sube' if bt['ganadoras_%'] >= 60 else ('baja' if bt['ganadoras_%'] < 45 else '') }}">{{ bt['ganadoras_%'] }}%</b> · neta promedio <b>{{ "%+.2f"|format(bt['neta_prom_%']) }}%</b> (mediana {{ "%+.2f"|format(bt['neta_mediana_%']) }}%) · peor {{ "%+.2f"|format(bt['peor_%']) }}% · mejor {{ "%+.2f"|format(bt['mejor_%']) }}% · tocó el stop {{ bt['stop_%'] }}% · ~{{ bt.llenados_dia }} ventas por día{% if bt.mejor_grids %} · <b>Con {{ bt.mejor_grids }} grids habría rendido más</b> ({{ "%+.2f"|format(bt['mejor_neta_prom_%']) }}%){% endif %}</p>{% else %}<p>🧪 Backtest no disponible hoy (no hubo velas de 15 min).</p>{% endif %}
+    {% if g.liquidacion %}<p>💀 <b>Liquidación aprox.</b> con {{ g.apalancamiento }}: <b class="baja">{{ g.liquidacion|usd }}</b> ({{ "%+.1f"|format((g.liquidacion / m.indicadores.precio - 1) * 100) }}%) · peor caso: todo el rango lleno en contra{% if not (E['items']|selectattr('tipo','equalto','liqd')|list) %} (muy lejos: no entra en el gráfico){% endif %}.{% if (g.tipo == 'FUTURES_SHORT' and g.liquidacion <= g.stop_loss) or (g.tipo != 'FUTURES_SHORT' and g.liquidacion >= g.stop_loss) %} <b class="baja">Llega antes que el stop: bajá el apalancamiento.</b>{% endif %}</p>{% endif %}
+    {% set c24, c72 = (g.cono or {}).get('24'), (g.cono or {}).get('72') %}
+    {% if c24 %}<p>📐 <b>Cono</b> ({{ m.probabilidades.fuente }}): 24 h ≈68% {{ c24.abajo_1s|usd }} – {{ c24.arriba_1s|usd }} · ≈95% {{ c24.abajo_2s|usd }} – {{ c24.arriba_2s|usd }}{% if c72 %} · 72 h ≈68% {{ c72.abajo_1s|usd }} – {{ c72.arriba_1s|usd }} · ≈95% {{ c72.abajo_2s|usd }} – {{ c72.arriba_2s|usd }}{% endif %}</p>{% endif %}
+    {% set vw, pv = m.vwap, m.perfil_volumen %}
+    {% if vw %}<p>〰️ <b>VWAP semanal</b> (desde el lunes {{ vw.desde }}): <b>{{ vw.vwap|usd }}</b> · ±1σ {{ vw.b1_inf|usd }} – {{ vw.b1_sup|usd }} · ±2σ {{ vw.b2_inf|usd }} – {{ vw.b2_sup|usd }} · el precio está {{ 'arriba' if m.indicadores.precio > vw.vwap else 'abajo' }} ({{ "%+.2f"|format((m.indicadores.precio / vw.vwap - 1) * 100) }}%)</p>{% endif %}
+    {% if pv %}<p>📊 <b>Perfil de volumen</b> ({{ pv.dias }} días): POC <b>{{ pv.poc|usd }}</b> · zona de valor {{ pv.val|usd }} – {{ pv.vah|usd }}{% if g.inferior <= pv.val and g.superior >= pv.vah %} · el grid cubre toda la zona de valor ✔️{% endif %}</p>{% endif %}
+    <p class="g-cap">💵 Con <b data-cap-txt>$1,000</b>: por orden <b data-cap-mul="{{ lev / g.grids }}">—</b> (con {{ g.apalancamiento }}) · si toca el stop perdés <b class="baja" data-cap-pct="{{ g.perdida_max }}" data-signo="-">—</b>{% if bt %} · ganancia esperada por día según backtest <b data-cap-pct="{{ bt['ganancia_dia_%'] }}">—</b>{% endif %}. Binance pide un mínimo por orden (≈5 USDT en spot; en futuros de 5 a 100 USDT según la moneda).</p>
+  </div>
   </div>{% elif b %}
   <div class="g-barra" role="img" aria-label="Stop {{ g.stop_loss }}, rango {{ g.inferior }} a {{ g.superior }}, precio {{ m.indicadores.precio }}">
     <div class="pista"></div><div class="rango" style="left:{{ b.inf }}%;width:{{ b.sup - b.inf }}%"></div>
@@ -486,6 +510,7 @@ footer .arch a{margin:0 .25rem}
   {% if grids %}
   {% set D = grids.datos %}{% set A = grids.analisis %}
   <div class="g-info">
+    <p class="g-cap-in"><label for="g-capital">💵 Tu capital por grid (USD):</label> <input id="g-capital" type="number" min="10" step="10" value="{{ capital_usd }}"> <small>se guarda en este navegador</small></p>
     {% if A.contexto %}<p>{{ A.contexto }}</p>{% endif %}
     <p><b>🔔 {% if D.apertura_ny %}Apertura NY hoy: {{ D.apertura_ny }} (Montevideo){% else %}Nueva York no abre hoy (fin de semana){% endif %}</b>{% if D.macro and D.macro.feriado_eeuu %} · ⚠️ feriado en EE. UU.: confirmá si la bolsa abre{% endif %}</p>
     {% if D.macro is none %}<p class="g-aviso">⚠️ Calendario no disponible: revisá los eventos macro antes de abrir.</p>
@@ -601,6 +626,27 @@ footer .arch a{margin:0 .25rem}
     card.querySelectorAll(".g-panel").forEach(p => p.hidden = p.dataset.g !== b.dataset.g);
   });
   abrir(inicial);
+</script>
+
+<script>
+(function () {
+  var inp = document.getElementById("g-capital");
+  if (!inp) return;
+  try { var v = localStorage.getItem("radar_capital"); if (v) inp.value = v; } catch (e) {}
+  function f(x) { return "$" + x.toLocaleString("en-US", {maximumFractionDigits: x < 100 ? 2 : 0}); }
+  function calc() {
+    var c = parseFloat(inp.value) || 0;
+    try { localStorage.setItem("radar_capital", String(c)); } catch (e) {}
+    document.querySelectorAll("[data-cap-txt]").forEach(function (el) { el.textContent = f(c); });
+    document.querySelectorAll("[data-cap-mul]").forEach(function (el) { el.textContent = f(c * parseFloat(el.dataset.capMul)); });
+    document.querySelectorAll("[data-cap-pct]").forEach(function (el) {
+      var x = c * parseFloat(el.dataset.capPct) / 100;
+      el.textContent = (el.dataset.signo === "-" ? "−" : (x >= 0 ? "+" : "−")) + f(Math.abs(x));
+    });
+  }
+  inp.addEventListener("input", calc);
+  calc();
+})();
 </script>
 </body>
 </html>

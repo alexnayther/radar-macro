@@ -273,6 +273,7 @@ def render(d, cfg, demo, ahora, prefijo=""):
         datos_tend=d.get("datos_tend") or {},
         tendencia=d.get("tendencia"),
         grids=d.get("grids"),
+        capital_usd=((cfg or {}).get("grids") or {}).get("capital_usd", 1000),
         archivos=archivos,
         prefijo=prefijo,
     )
