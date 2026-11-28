@@ -1,0 +1,80 @@
+name: Informe diario
+
+# Genera Radar Macro en la nube (sin tu PC) con tu suscripción de Claude.
+# Necesita el secret CLAUDE_CODE_OAUTH_TOKEN (se crea con `claude setup-token`).
+on:
+  schedule:
+    - cron: "5 10 * * 1-5"    # 7:05 Montevideo: informe completo
+    - cron: "40 14 * * 1-5"   # 11:40 Montevideo: solo la pestaña Grids
+  workflow_dispatch:
+    inputs:
+      que:
+        description: "Qué generar"
+        type: choice
+        options: [informe, grids]
+        default: informe
+
+permissions:
+  contents: write
+
+concurrency:
+  group: radar-macro
+  cancel-in-progress: false
+
+jobs:
+  generar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      TZ: America/Montevideo
+      PYTHONUTF8: "1"
+      BINANCE_SPOT_URL: https://data-api.binance.vision/api/v3
+      CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Dependencias
+        run: pip install -r requirements.txt
+
+      - name: Claude Code
+        run: |
+          if [ -z "$CLAUDE_CODE_OAUTH_TOKEN" ]; then
+            echo "::error::Falta el secret CLAUDE_CODE_OAUTH_TOKEN (Settings → Secrets and variables → Actions)."
+            exit 1
+          fi
+          curl -fsSL https://claude.ai/install.sh | bash
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+
+      - name: Generar
+        run: |
+          QUE="${{ github.event.inputs.que }}"
+          if [ -z "$QUE" ]; then
+            if [ "${{ github.event.schedule }}" = "40 14 * * 1-5" ]; then QUE=grids; else QUE=informe; fi
+            EXTRA="--si-falta"
+          fi
+          set +e
+          if [ "$QUE" = "grids" ]; then python main.py --solo grids $EXTRA; else python main.py $EXTRA; fi
+          RC=$?
+          set -e
+          if [ "$RC" = "3" ]; then echo "Nada que hacer (ya estaba generado o es fin de semana)."; exit 0; fi
+          exit $RC
+
+      - name: Publicar
+        run: |
+          git config user.name "radar-macro-bot"
+          git config user.email "radar-macro-bot@users.noreply.github.com"
+          git add docs
+          if git diff --cached --quiet; then echo "Sin cambios."; exit 0; fi
+          git commit -q -m "Informe $(date '+%d/%m/%Y %H:%M')"
+          for i in 1 2 3; do
+            git pull -q --rebase -X theirs origin main && git push -q origin main && exit 0
+            sleep 5
+          done
+          exit 1
