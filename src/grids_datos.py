@@ -23,6 +23,7 @@ SPOT = os.getenv("BINANCE_SPOT_URL", "https://api.binance.com/api/v3")
 FUT = "https://fapi.binance.com"
 HL = "https://api.hyperliquid.xyz/info"
 T = 20
+FUT_BLOQUEADO = {"si": False}  # se marca en _ticks si Binance futuros no responde
 # Monedas: config.yaml → grids.monedas (lista) y grids.info (nombre, sector, apalancamiento máximo por moneda).
 # Una moneda sin datos en grids.info se trata como altcoin volátil: nombre = símbolo, máximo 2x.
 MONEDAS_DEFECTO = ["BTC", "HYPE", "ZEC", "NEAR"]
@@ -108,13 +109,35 @@ def _ticks(monedas):
     # un solo pedido con todos los símbolos falla entero si alguno no existe en spot: se pide uno por uno
     spot = [x for c in monedas for x in ((_suave(lambda s=c: _get(f"{SPOT}/exchangeInfo", symbol=s + "USDT")) or {})
                                           .get("symbols", []))]
-    for clave, simbolos in (("spot", spot),
-                            ("fut", (_suave(lambda: _get(f"{FUT}/fapi/v1/exchangeInfo")) or {}).get("symbols", []))):
+    fut = _suave(lambda: _get(f"{FUT}/fapi/v1/exchangeInfo"))
+    for clave, simbolos in (("spot", spot), ("fut", (fut or {}).get("symbols", []))):
         for s in simbolos:
             if s["symbol"] in syms and s["status"] == "TRADING":
                 for f in s["filters"]:
                     if f["filterType"] == "PRICE_FILTER":
                         out.setdefault(s["symbol"], {})[clave] = float(f["tickSize"])
+    FUT_BLOQUEADO["si"] = fut is None
+    if fut is None:  # Binance futuros bloqueado (ej.: GitHub Actions en EE. UU.): los futuros salen de Hyperliquid
+        for coin, x in (_suave(_hl_universo) or {}).items():
+            if coin in monedas:
+                out.setdefault(coin + "USDT", {})["fut_hl"] = x["tick"]
+    return out
+
+
+def _hl_universo():
+    """{coin: {tick, mark}} de los perpetuos de Hyperliquid (precio: 5 cifras significativas, 6 − szDecimals decimales)."""
+    r = requests.post(HL, timeout=T, json={"type": "metaAndAssetCtxs"})
+    r.raise_for_status()
+    meta, ctx = r.json()
+    out = {}
+    for a, c in zip(meta["universe"], ctx):
+        if a.get("isDelisted"):
+            continue
+        mark = float(c["markPx"] or 0)
+        if mark <= 0:
+            continue
+        tick = max(10 ** -(6 - a["szDecimals"]), 10 ** (math.floor(math.log10(mark)) - 4))
+        out[a["name"]] = {"tick": tick, "mark": mark}
     return out
 
 
@@ -325,26 +348,54 @@ def derivados(sym):
         hl = _suave(_hl_contexto, sym.removesuffix("USDT"))
         if hl:
             out.update(hl)
-            out["fuente"] = "Hyperliquid (respaldo)"
+            out["fuente"] = "Hyperliquid"
     return out, cambios
 
 
 def _hl_contexto(coin):
-    """Funding (pasado a 8 h, como Binance), mark y OI actual de Hyperliquid. Sin historia de OI ni ratios long/short."""
+    """Funding (pasado a 8 h, como Binance), mark, OI, prima y volumen de Hyperliquid. Sin historia de OI ni ratios long/short."""
     r = requests.post(HL, timeout=T, json={"type": "metaAndAssetCtxs"})
     r.raise_for_status()
     meta, ctx = r.json()
     x = ctx[[a["name"] for a in meta["universe"]].index(coin)]
-    return {"mark": float(x["markPx"]), "funding_%": float(x["funding"]) * 8 * 100,
-            "oi_usd": float(x["openInterest"]) * float(x["markPx"])}
+    out = {"mark": float(x["markPx"]), "funding_%": float(x["funding"]) * 8 * 100,
+           "oi_usd": float(x["openInterest"]) * float(x["markPx"])}
+    if x.get("premium") is not None:
+        out["prima_%"] = float(x["premium"]) * 100
+    if x.get("dayNtlVlm") is not None:
+        out["volumen_24h_usd"] = float(x["dayNtlVlm"])
+    hist = _suave(lambda: requests.post(HL, timeout=T, json={
+        "type": "fundingHistory", "coin": coin, "startTime": int(time.time() * 1000) - 86_400_000}).json())
+    if hist:
+        out["funding_24h_prom_%"] = sum(float(h["fundingRate"]) for h in hist) / len(hist) * 8 * 100
+    return out
 
 
-def _hl_libro(coin):
-    """Libro de Hyperliquid con el formato de Binance (solo 20 niveles por lado)."""
-    r = requests.post(HL, timeout=T, json={"type": "l2Book", "coin": coin})
+def _hl_libro(coin, cifras=None):
+    """Libro de Hyperliquid con el formato de Binance (20 niveles por lado; `cifras` agrupa el precio en menos cifras)."""
+    body = {"type": "l2Book", "coin": coin}
+    if cifras:
+        body["nSigFigs"] = cifras
+    r = requests.post(HL, timeout=T, json=body)
     r.raise_for_status()
     b, a = r.json()["levels"]
     return {"bids": [[x["px"], x["sz"]] for x in b], "asks": [[x["px"], x["sz"]] for x in a]}
+
+
+def _hl_libros(coin):
+    """Libro fino cerca del precio + libro agrupado (3 y 2 cifras) solo por fuera de lo que cubre el fino, sin contar dos veces."""
+    libros, hasta = [], {"bids": None, "asks": None}
+    for cifras in (None, 3, 2):
+        lb = _suave(_hl_libro, coin, cifras)
+        if not lb:
+            continue
+        for lado in ("bids", "asks"):
+            if hasta[lado] is not None:
+                lb[lado] = [x for x in lb[lado] if (float(x[0]) < hasta[lado] if lado == "bids" else float(x[0]) > hasta[lado])]
+            if lb[lado]:
+                hasta[lado] = float(lb[lado][-1][0])
+        libros.append(lb)
+    return libros
 
 
 # ---------- Liquidez estimada ----------
@@ -354,9 +405,12 @@ def muros(sym, precio):
     libros = [x for x in (_suave(lambda u=url, n=lim: _get(u, symbol=sym, limit=n))
                           for url, lim in ((f"{SPOT}/depth", 5000), (f"{FUT}/fapi/v1/depth", 1000))) if x]
     fuente = "Binance"
+    if len(libros) == 1 and FUT_BLOQUEADO["si"]:  # sin libro de futuros de Binance: se suma el de Hyperliquid
+        libros += _hl_libros(sym.removesuffix("USDT"))
+        fuente = "Binance spot + Hyperliquid"
     if not libros:  # ni spot ni futuros de Binance: respaldo en Hyperliquid
-        libros = [x for x in [_suave(_hl_libro, sym.removesuffix("USDT"))] if x]
-        fuente = "Hyperliquid (respaldo, 20 niveles)"
+        libros = _hl_libros(sym.removesuffix("USDT"))
+        fuente = "Hyperliquid"
     for libro in libros:
         for lado in ("bids", "asks"):
             for px, q in libro[lado]:
@@ -592,13 +646,17 @@ def moneda(coin, ticks):
     i = indicadores(v)
     der, cambios = derivados(sym)
     h1 = v["1h"]
-    if fuente == "Binance spot":  # el volumen de futuros pesa mejor las liquidaciones
-        h1 = next((x for x in [_suave(_binance, f"{FUT}/fapi/v1/klines", sym, "1h")] if x is not None), h1)
+    if fuente == "Binance spot":  # el volumen de futuros pesa mejor las liquidaciones (Binance; si no, Hyperliquid)
+        h1 = next((x for x in [_suave(_binance, f"{FUT}/fapi/v1/klines", sym, "1h"),
+                               _suave(_hyperliquid, coin, "1h")] if x is not None), h1)
     liq = {"muros": _suave(muros, sym, i["precio"]), "liquidaciones": liquidaciones(h1, cambios, i["precio"])}
-    tk = ticks.get(sym, {})
-    mercados = {"spot": "spot" in tk, "futuros": "fut" in tk}
+    tk = dict(ticks.get(sym, {}))
+    futuros_en = "Binance" if "fut" in tk else ("Hyperliquid" if "fut_hl" in tk else None)
+    if "fut_hl" in tk:
+        tk["fut"] = tk.pop("fut_hl")
+    mercados = {"spot": "spot" in tk, "futuros": "fut" in tk, "futuros_en": futuros_en}
     if not tk:  # no se pudo consultar: no se afirma nada y se asume el tick según el precio
-        mercados = {"spot": None, "futuros": None}
+        mercados = {"spot": None, "futuros": None, "futuros_en": None}
     tick = max(tk.values()) if tk else 10 ** (math.floor(math.log10(i["precio"])) - 4)
     reg = regimen(i)
     tipos = [t for t in TIPOS if mercados["spot" if t == "SPOT" else "futuros"] is not False]

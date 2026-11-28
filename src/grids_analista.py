@@ -17,6 +17,8 @@ Para cada moneda:
 - Si hoy queda un evento macro de alto impacto por salir, recomendá abrir después del dato (con la hora)
   o ampliar rango y SL, y decilo explícitamente. Los que tienen "ya_paso": true ya salieron.
   Si "macro" es null, el calendario no respondió: decilo, no asumas que no hay eventos.
+- Si mercados.futuros_en es "Hyperliquid", los datos de futuros (funding, OI, libro) vienen de Hyperliquid porque Binance futuros
+  no respondió: el grid igual se abre en Binance (los precios son casi iguales); usalos con normalidad, sin descartar FUTURES por eso.
 - Elegí el tipo: SPOT o FUTURES (NEUTRAL / LONG / SHORT), entre los que tienen propuesta, y el apalancamiento
   máximo: nunca más que "lev_max" de la moneda. BTC hasta 3x. HYPE, ZEC y NEAR son altcoins volátiles:
   máximo 2x (y cualquier moneda nueva sin "lev_max", también 2x). SPOT siempre 1x.
@@ -203,7 +205,59 @@ def validar(coin, m, g, clave="propuestas"):
         g["veredicto"] = "CON_CUIDADO"
         avisos.append(f"veredicto bajado: {g['prob']['tocar_sl']} % de tocar el stop")
     g["barra"] = barra(g, m)
+    g["escalera"] = escalera(g, m)
     return g
+
+
+def _repartir(ys, gap, lo=0.0, hi=100.0):
+    """Posiciones de etiquetas sin superponerse: separa en `gap` manteniendo el orden, dentro de [lo, hi]."""
+    out = []
+    for y in ys:
+        out.append(max(y, out[-1] + gap) if out else max(y, lo))
+    exceso = out[-1] - hi if out else 0
+    if exceso > 0:  # se pasó por abajo: se corre todo hacia arriba lo necesario
+        for k in range(len(out) - 1, -1, -1):
+            limite = hi if k == len(out) - 1 else out[k + 1] - gap
+            out[k] = min(out[k], limite)
+    return out
+
+
+def escalera(g, m):
+    """Gráfico grande del grid: cada nivel con su precio y distancia al precio actual (y: 0 = arriba = más caro)."""
+    precio = m["indicadores"]["precio"]
+    neutral = g["tipo"] == "FUTURES_NEUTRAL"
+    items = [("tp", "Stop sup." if neutral else "Take prof.", g.get("take_profit")),
+             ("sup", "Superior", g["superior"]), ("px", "Precio", precio),
+             ("inf", "Inferior", g["inferior"]), ("sl", "Stop inf." if neutral else "Stop loss", g["stop_loss"])]
+    items = [(t, e, float(x)) for t, e, x in items if x]
+    a, b = min(x for *_, x in items), max(x for *_, x in items)
+    margen = (b - a) * .08 or precio * .01
+    a, b = a - margen, b + margen
+    L = m["liquidez"]
+    for tipo, nombre, d in (("muro", "Muro", L.get("muros") or {}), ("liq", "Liquid.", L.get("liquidaciones") or {})):
+        for lado in ("arriba", "abajo"):
+            for x in (d.get(lado) or [])[:2]:
+                if a <= x["precio"] <= b:
+                    items.append((tipo, nombre, float(x["precio"])))
+    if m.get("semana"):
+        for nombre, x in (("Máx. sem.", m["semana"]["maximo"]), ("Mín. sem.", m["semana"]["minimo"])):
+            if a <= x <= b:
+                items.append(("sem", nombre, float(x)))
+
+    def y(x):
+        return round((b - x) / (b - a) * 100, 2)
+
+    items.sort(key=lambda t: -t[2])
+    ys = [y(x) for *_, x in items]
+    etiquetas = _repartir(ys, 7.2, 1.5, 98.5)
+    niv = gd.niveles(g["inferior"], g["superior"], int(g["grids"]), g["modo"])
+    paso = max(1, math.ceil(len(niv) / 60))
+    return {"items": [{"tipo": t, "nombre": e, "precio": x, "dist": round((x / precio - 1) * 100, 2), "y": yy, "ly": round(ly, 2)}
+                      for (t, e, x), yy, ly in zip(items, ys, etiquetas)],
+            "sup": y(g["superior"]), "inf": y(g["inferior"]), "precio": y(precio),
+            "niveles": [y(x) for x in niv[::paso]], "n": int(g["grids"]),
+            "paso_%": round(((g["superior"] / g["inferior"]) ** (1 / int(g["grids"])) - 1) * 100, 3) if g["modo"] == "geométrico"
+                      else round((g["superior"] - g["inferior"]) / int(g["grids"]) / precio * 100, 3)}
 
 
 def barra(g, m):

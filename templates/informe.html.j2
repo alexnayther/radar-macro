@@ -136,6 +136,19 @@ footer .arch a{margin:0 .25rem}
 .g-barra .e{position:absolute;font-size:.7rem;transform:translateX(-50%);white-space:nowrap;color:var(--texto)}
 .g-barra .e.ar{top:12px}.g-barra .e.ab{top:62px}
 .g-barra .sl{color:var(--baja)}.g-barra .tp{color:var(--sube)}.g-barra .px{color:var(--fuerte);font-weight:700}
+.g-mapa{background:var(--panel2);border:1px solid var(--borde);border-radius:12px;padding:.6rem .5rem .2rem;margin:.7rem 0}
+.g-mapa svg{width:100%;height:auto;max-height:560px;display:block}
+.gm-pista{fill:var(--borde)}.gm-rango{fill:var(--acento);opacity:.35}
+.gm-nivel{stroke:var(--acento);stroke-width:1;opacity:.55}
+.gm-l{stroke-width:2.5}.gm-l.px{stroke:var(--fuerte);stroke-width:3}.gm-l.sup,.gm-l.inf{stroke:var(--acento);stroke-width:3}
+.gm-l.sl{stroke:var(--baja);stroke-width:3;stroke-dasharray:6 3}.gm-l.tp{stroke:var(--sube);stroke-width:3;stroke-dasharray:6 3}
+.gm-l.muro{stroke:var(--link)}.gm-l.liq{stroke:var(--naranja)}.gm-l.sem{stroke:var(--tenue);stroke-dasharray:3 3}
+.gm-guia{fill:none;stroke:var(--tenue);stroke-width:1;opacity:.6}
+.gm-t{font-size:15px;fill:var(--texto)}.gm-n{font-size:16px;font-weight:700;fill:var(--texto);font-variant-numeric:tabular-nums}
+.gm-d{font-size:14px;fill:var(--tenue);font-variant-numeric:tabular-nums}
+.gm-t.px,.gm-n.px{fill:var(--fuerte);font-weight:700}.gm-n.sl,.gm-t.sl{fill:var(--baja)}.gm-n.tp,.gm-t.tp{fill:var(--sube)}
+.gm-n.muro,.gm-t.muro{fill:var(--link)}.gm-n.liq,.gm-t.liq{fill:var(--naranja)}.gm-t.sem,.gm-n.sem{fill:var(--tenue)}
+.gm-punto{fill:var(--fuerte);stroke:var(--panel);stroke-width:3}
 .g-ley{font-size:.75rem;color:var(--tenue);margin:0 0 .5rem}
 .g-ley i{display:inline-block;width:9px;height:9px;border-radius:2px;margin:0 .25rem 0 .5rem}
 .g-bloque{border-top:1px solid var(--borde);margin-top:.7rem;padding-top:.5rem}
@@ -439,6 +452,23 @@ footer .arch a{margin:0 .25rem}
   <p class="t-dato">Ganancia neta por grid: <b>{{ "%.2f"|format(g.neta_min) }}%{% if g.neta_max - g.neta_min >= 0.01 %} a {{ "%.2f"|format(g.neta_max) }}%{% endif %}</b> · Distancia al SL: <b>{{ "%+.1f"|format(g.dist_sl) }}%</b> · Pérdida máx. si toca el stop: <b>−{{ g.perdida_max }}%</b> del capital (estimada, sin contar deslizamiento)</p>
   {% if g.prob %}<p class="t-dato">🎲 Probabilidad en {{ g.prob.horas }} h ({% if g.prob.fuente == 'Deribit' %}opciones de Deribit{% else %}estimada con volatilidad histórica, no es de mercado: {{ m.probabilidades.motivo }}{% endif %}): tocar el rango inferior <b>{{ g.prob.tocar_inferior|pct }}%</b> · superior <b>{{ g.prob.tocar_superior|pct }}%</b> · {{ 'stop inferior' if neutral else 'stop loss' }} <b>{{ g.prob.tocar_sl|pct }}%</b>{% if g.prob.tocar_tp is not none %} · {{ 'stop superior' if neutral else 'take profit' }} <b>{{ g.prob.tocar_tp|pct }}%</b>{% endif %} · quedarse en el rango: al menos <b>{{ [g.prob.quedarse_minimo, 99]|min|pct }}%</b></p>
   {% if clave == 'diario' %}<p class="t-dato">Movimiento esperado 24 h: ±{{ "%.1f"|format(m.probabilidades.horizontes['24']['sigma_%']) }}% · 72 h: ±{{ "%.1f"|format(m.probabilidades.horizontes['72']['sigma_%']) }}%</p>{% endif %}{% endif %}
+  {% set E = g.escalera %}{% if E %}
+  <div class="g-mapa">
+    <svg viewBox="0 0 400 460" role="img" aria-label="Mapa del grid: stop {{ g.stop_loss|usd }}, rango {{ g.inferior|usd }} a {{ g.superior|usd }}, precio {{ m.indicadores.precio|usd }}">
+      <rect x="18" y="20" width="54" height="420" rx="6" class="gm-pista"/>
+      <rect x="18" y="{{ 20 + E.sup * 4.2 }}" width="54" height="{{ (E.inf - E.sup) * 4.2 }}" class="gm-rango"/>
+      {% for n in E.niveles %}<line x1="22" x2="68" y1="{{ 20 + n * 4.2 }}" y2="{{ 20 + n * 4.2 }}" class="gm-nivel"/>{% endfor %}
+      {% for it in E['items'] %}
+      <line x1="{{ 10 if it.tipo in ('muro','liq','sem') else 6 }}" x2="{{ 80 if it.tipo in ('muro','liq','sem') else 84 }}" y1="{{ 20 + it.y * 4.2 }}" y2="{{ 20 + it.y * 4.2 }}" class="gm-l {{ it.tipo }}"/>
+      <polyline points="86,{{ 20 + it.y * 4.2 }} 104,{{ 20 + it.ly * 4.2 }} 112,{{ 20 + it.ly * 4.2 }}" class="gm-guia"/>
+      <text x="114" y="{{ 25 + it.ly * 4.2 }}" class="gm-t {{ it.tipo }}">{{ it.nombre }}</text>
+      <text x="212" y="{{ 25 + it.ly * 4.2 }}" class="gm-n {{ it.tipo }}">{{ it.precio|usd }}</text>
+      <text x="392" y="{{ 25 + it.ly * 4.2 }}" class="gm-d" text-anchor="end">{% if it.tipo != 'px' %}{{ "%+.2f"|format(it.dist) }}%{% else %}ahora{% endif %}</text>
+      {% endfor %}
+      <circle cx="45" cy="{{ 20 + E.precio * 4.2 }}" r="7" class="gm-punto"/>
+    </svg>
+    <p class="g-ley"><i style="background:var(--acento)"></i>rango del grid ({{ E.n }} grids, {{ "%.2f"|format(E['paso_%']) }}% entre niveles)<i style="background:var(--link)"></i>muro del libro<i style="background:var(--naranja)"></i>liquidaciones<i style="background:var(--tenue)"></i>semana anterior</p>
+  </div>{% elif b %}
   <div class="g-barra" role="img" aria-label="Stop {{ g.stop_loss }}, rango {{ g.inferior }} a {{ g.superior }}, precio {{ m.indicadores.precio }}">
     <div class="pista"></div><div class="rango" style="left:{{ b.inf }}%;width:{{ b.sup - b.inf }}%"></div>
     {% for z in b.zonas %}<div class="zona {{ z.tipo }}" style="left:{{ z.pos }}%" title="{{ z.precio|usd }}"></div>{% endfor %}
@@ -449,6 +479,7 @@ footer .arch a{margin:0 .25rem}
     {% if b.tp is not none %}<div class="m" style="left:{{ b.tp }}%;background:var({{ '--baja' if neutral else '--sube' }})"></div><span class="e ar {{ 'sl' if neutral else 'tp' }}" style="left:{{ b.tp }}%">{{ 'SL' if neutral else 'TP' }}</span>{% endif %}
   </div>
   <p class="g-ley"><i style="background:var(--acento)"></i>rango<i style="background:var(--link)"></i>muro del libro<i style="background:var(--naranja)"></i>liquidaciones</p>
+  {% endif %}
   <p class="c-vigilar">🚪 Cerrar si: {{ g.cerrar_si }}</p>
   {% endmacro %}
   <p class="aviso-legal">Herramienta informativa. Los grids pierden en tendencias fuertes. No es recomendación de inversión.</p>
@@ -505,8 +536,8 @@ footer .arch a{margin:0 .25rem}
         {% if w.s_min is not none %}<div class="rango ant" style="left:{{ w.s_min }}%;width:{{ w.s_max - w.s_min }}%"></div>{% endif %}
         <div class="rango proy" style="left:{{ w.p_inf }}%;width:{{ w.p_sup - w.p_inf }}%"></div>
         {% for z in w.muros %}<div class="zona muro" style="left:{{ z.pos }}%" title="{{ z.precio|usd }}"></div>{% endfor %}
-        <div class="punto" style="left:{{ w.precio }}%"></div><span class="e ar px" style="left:{{ w.precio }}%">Precio</span>
-        {% if w.s_min is not none %}<span class="e ab" style="left:{{ [w.s_min, 8]|max }}%">Mín. sem.</span><span class="e ab" style="left:{{ [w.s_max, 92]|min }}%">Máx. sem.</span>{% endif %}
+        <div class="punto" style="left:{{ w.precio }}%"></div><span class="e ar px" style="left:{{ w.precio }}%">Precio {{ i.precio|usd }}</span>
+        {% if w.s_min is not none %}<span class="e ab" style="left:{{ [w.s_min, 14]|max }}%">Mín. {{ s.minimo|usd }}</span><span class="e ab" style="left:{{ [w.s_max, 86]|min }}%">Máx. {{ s.maximo|usd }}</span>{% endif %}
       </div>
       <p class="g-ley"><i style="background:var(--tenue)"></i>semana anterior<i style="background:var(--link)"></i>proyección<i style="background:var(--fuerte);border-radius:50%"></i>precio<i style="background:var(--naranja)"></i>muro del libro</p>
       {% endif %}
@@ -526,7 +557,7 @@ footer .arch a{margin:0 .25rem}
     <p class="t-dato">{% if L.muros %}El libro de Binance cubre −{{ L.muros['cobertura_%'].abajo }}% / +{{ L.muros['cobertura_%'].arriba }}%. {% endif %}<a href="https://www.coinglass.com/pro/futures/LiquidationHeatMap" target="_blank" rel="noopener">Verificar en CoinGlass ↗</a></p>
     <p class="t-dato">Régimen: {{ m.regimen|replace('_', ' ') }} · ADX 4h {{ "%.1f"|format(i.adx_4h) }} · ATR 1d ${{ i.atr_1d|usd }} ({{ "%.1f"|format(i.atr_1d / i.precio * 100) }}%) · Funding {% if dv['funding_%'] is defined %}{{ "%+.4f"|format(dv['funding_%']) }}%{% else %}sin dato{% endif %} · Long/short {% if dv.ls_cuentas is defined %}{{ "%.2f"|format(dv.ls_cuentas) }}{% else %}sin dato{% endif %}{% if not m.fuentes %} · Velas: {{ m.fuente }}{% endif %}</p>
     {% if m.fuentes %}{% set F = m.fuentes %}<p class="t-dato">Fuentes: velas {{ F.velas }} · semana {{ F.semana }} · derivados {{ F.derivados }} · libro {{ F.libro }} · {{ F.volatilidad_implicita }}</p>
-    {% if 'respaldo' in (F.values()|join(' ')) %}<p class="g-aviso">ℹ️ Binance no tiene algunos datos de {{ sym }}: se usó Hyperliquid como respaldo (marcado arriba). Sin historia de OI ni ratios long/short.</p>{% endif %}{% endif %}
+    {% if 'Hyperliquid' in (F.values()|join(' ')) %}<p class="g-aviso">ℹ️ Algunos datos de {{ sym }} salen de Hyperliquid (marcado arriba){% if m.mercados.futuros_en == 'Hyperliquid' %}: Binance futuros no responde desde la nube; el grid se abre igual en Binance (precios casi iguales){% endif %}. Sin historia de OI ni ratios long/short.</p>{% endif %}{% endif %}
     {% set S = (D.sectores or {}).get(m.sector) if m.sector else none %}{% if S %}<p class="t-dato">🧠 Sector {{ m.sector }}{% if S.categoria %} ({{ S.categoria }}, CoinGecko){% endif %}: {% if S['cambio_24h_%'] is not none %}<b class="{{ 'sube' if S['cambio_24h_%'] >= 0 else 'baja' }}">{{ "%+.1f"|format(S['cambio_24h_%']) }}%</b> en 24 h{% else %}sin dato{% endif %} · {{ S.titulares_hoy|length }} titular(es) del sector hoy</p>{% endif %}
     {% for clave, x in (('diario', g), ('semanal', g2)) if x %}<div class="g-panel" data-g="{{ clave }}"{% if clave == 'semanal' %} hidden{% endif %}>
       {% if x.porque %}<p><b>Por qué{% if g2 %} ({{ clave }}){% endif %}:</b> {{ x.porque }}</p>{% endif %}
