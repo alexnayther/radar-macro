@@ -4,15 +4,17 @@ name: Informe diario
 # Necesita el secret CLAUDE_CODE_OAUTH_TOKEN (se crea con `claude setup-token`).
 on:
   schedule:
-    - cron: "5 10 * * 1-5"    # 7:05 Montevideo: informe completo
-    - cron: "40 14 * * 1-5"   # 11:40 Montevideo: solo la pestaña Grids
+    - cron: "5 10 * * 1-5"    # 7:05 Montevideo (lun-vie): informe completo
+    - cron: "40 14 * * *"     # 11:40 Montevideo: grids (después de la apertura de Nueva York)
+    - cron: "40 19 * * *"     # 16:40 Montevideo: grids (cerca del cierre de Wall Street)
+    - cron: "10 1 * * *"      # 22:10 Montevideo: grids (apertura de Asia)
   workflow_dispatch:
     inputs:
       que:
         description: "Qué generar"
         type: choice
         options: [informe, grids]
-        default: informe
+        default: grids
 
 permissions:
   contents: write
@@ -55,12 +57,12 @@ jobs:
       - name: Generar
         run: |
           QUE="${{ github.event.inputs.que }}"
+          EXTRA=""
           if [ -z "$QUE" ]; then
-            if [ "${{ github.event.schedule }}" = "40 14 * * 1-5" ]; then QUE=grids; else QUE=informe; fi
-            EXTRA="--si-falta"
+            if [ "${{ github.event.schedule }}" = "5 10 * * 1-5" ]; then QUE=informe; EXTRA="--si-falta"; else QUE=grids; fi
           fi
           set +e
-          if [ "$QUE" = "grids" ]; then python main.py --solo grids $EXTRA; else python main.py $EXTRA; fi
+          if [ "$QUE" = "grids" ]; then python main.py --solo grids; else python main.py $EXTRA; fi
           RC=$?
           set -e
           if [ "$RC" = "3" ]; then echo "Nada que hacer (ya estaba generado o es fin de semana)."; exit 0; fi
