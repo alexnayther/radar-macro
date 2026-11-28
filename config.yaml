@@ -1,0 +1,85 @@
+# Configuración de Radar Macro
+
+# Modelo para `claude -p` (tu suscripción de Claude vía Claude Code): sonnet | opus | haiku
+modelo: sonnet
+zona_horaria: America/Montevideo
+horas_atras: 18          # ventana de noticias RSS
+
+# URL pública del sitio (GitHub Pages). También se puede pasar por la variable de entorno URL_PUBLICA.
+url_publica: "https://alexnayther.github.io/radar-macro/"
+
+# Pestaña "Lo que se habla": canales públicos de Telegram (los de cripto.telegram) + blogs de analistas.
+# Telegram: últimas 24 h · Blogs: últimos 7 días (son tesis, no breaking news). Verificados con curl el 2026-11-19.
+se_habla:
+  horas_telegram: 24
+  dias_blogs: 7
+  blogs_rss:
+    Vitalik Buterin: https://vitalik.eth.limo/feed.xml
+    Lyn Alden: https://www.lynalden.com/feed/
+    Checkmatey: https://checkonchain.substack.com/feed
+    Raoul Pal: https://raoulpal.substack.com/feed
+
+calendario:
+  url: https://nfs.faireconomy.media/ff_calendar_thisweek.json
+  paises: [USD, EUR, JPY, GBP, CNY]
+  impacto_minimo: Medium     # Low | Medium | High
+
+mercados:
+  DXY: "DX-Y.NYB"
+  "Bono 10 años EE.UU.": "^TNX"
+  "S&P 500 (fut.)": "ES=F"
+  "Nasdaq 100 (fut.)": "NQ=F"
+  VIX: "^VIX"
+  Bitcoin: "BTC-USD"
+  Ethereum: "ETH-USD"
+  Oro: "GC=F"
+  "Petróleo WTI": "CL=F"
+  "EUR/USD": "EURUSD=X"
+  "USD/JPY": "JPY=X"
+
+# Feeds verificados con curl el 2026-11-19
+fuentes_rss:
+  Fed: https://www.federalreserve.gov/feeds/press_all.xml
+  BCE: https://www.ecb.europa.eu/rss/press.html
+  CNBC: https://www.cnbc.com/id/100003114/device/rss/rss.html
+  MarketWatch: https://feeds.content.dowjones.io/public/rss/mw_topstories
+  FT: https://www.ft.com/markets?format=rss
+  Investing.com: https://www.investing.com/rss/news_25.rss
+  Yahoo Finance: https://feeds.finance.yahoo.com/rss/2.0/headline?s=%5EGSPC&region=US&lang=en-US
+  CoinDesk: https://www.coindesk.com/arc/outboundfeeds/rss/
+
+# Pestaña Cripto: agregá o quitá monedas en "activos" (símbolo de Hyperliquid; si falla se usa Binance <símbolo>USDT).
+# info (opcional): nombre, sector y de dónde sacar el fundamental (endpoints verificados el 2026-11-26):
+#   hashrate: true        → hashrate de mempool.space (solo BTC)
+#   tvl_chain: <nombre>   → DefiLlama /v2/historicalChainTvl/<nombre> (TVL actual y variación 30 d)
+#   fees: <slug>          → DefiLlama /summary/fees/<slug> (fees e ingresos de la red)
+#   fees_ecosistema: <slug> → idem, del ecosistema entero (ej.: NEAR + NEAR Intents)
+#   github: <dueño/repo>  → commits de las últimas 4 semanas (GitHub; CoinGecko ya no publica developer_data)
+cripto:
+  activos: [BTC, ETH, HYPE, NEAR]
+  # canales públicos de Telegram (24 h): los usan Cripto, Tendencia y "Lo que se habla"
+  telegram: [watcherguru, wublockchainenglish, whale_alert_io, cointelegraph, investigations, lookonchainchannel]
+  info:
+    BTC:  {nombre: Bitcoin,       onchain: {hashrate: true}}
+    ETH:  {nombre: Ethereum,      onchain: {tvl_chain: Ethereum}}
+    HYPE: {nombre: Hyperliquid,   onchain: {fees: hyperliquid}}
+    NEAR: {nombre: NEAR Protocol, sector: IA,
+           onchain: {tvl_chain: Near, fees: near, fees_ecosistema: near-protocol, github: nearprotocol/nearcore}}
+
+# Pestaña Grids: agregá o quitá monedas acá (símbolo de Binance sin "USDT").
+# info es opcional: una moneda sin info se trata como altcoin volátil (nombre = símbolo, máximo 2x).
+# lev_max: apalancamiento máximo del grid (1 a 3). sector: se le pasa a Claude para el veredicto.
+grids:
+  monedas: [BTC, HYPE, ZEC, NEAR]
+  info:
+    BTC:  {nombre: Bitcoin,       sector: reserva de valor,        lev_max: 3}
+    HYPE: {nombre: Hyperliquid,   sector: DeFi / exchange on-chain, lev_max: 2}
+    ZEC:  {nombre: Zcash,         sector: privacidad,              lev_max: 2}
+    NEAR: {nombre: NEAR Protocol, sector: IA,                      lev_max: 2}
+
+# Sectores (los usan Cripto y Grids): ánimo del sector (categoría de CoinGecko, cambio 24 h)
+# y palabras para buscar sus titulares del día, para Claude.
+sectores:
+  IA:
+    coingecko: artificial-intelligence
+    palabras: [AI, IA, artificial intelligence, inteligencia artificial, OpenAI, Nvidia, Anthropic, NEAR, NEAR AI, Bittensor, AI agent]

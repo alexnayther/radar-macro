@@ -1,0 +1,754 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0d1117">
+<title>Radar Macro · 21/11/2026</title>
+<style>
+:root{
+  --bg:#0d1117; --panel:#161b22; --panel2:#1c2330; --borde:#30363d;
+  --texto:#c9d1d9; --fuerte:#f0f6fc; --tenue:#8b949e; --acento:#1f6feb; --link:#58a6ff;
+  --sube:#3fb950; --baja:#f85149; --alerta:#d29922; --naranja:#db6d28; --verde2:#2ea043;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--texto);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--link);text-decoration:none}
+main{max-width:760px;margin:0 auto;padding:0 16px 3rem}
+h1,h2,h3,h4{color:var(--fuerte)}
+h2{font-size:1.1rem;margin:1.8rem 0 .7rem;padding-bottom:.35rem;border-bottom:1px solid var(--borde)}
+.cab{padding:1rem 0 .4rem}
+.cab h1{margin:0;font-size:1.35rem}
+.cab .meta{color:var(--tenue);font-size:.85rem}
+.demo{display:inline-block;background:var(--alerta);color:#000;font-weight:700;font-size:.75rem;padding:.1rem .45rem;border-radius:6px;margin-left:.4rem;vertical-align:middle}
+.aviso-legal{font-size:.8rem;color:var(--tenue);border:1px dashed var(--borde);border-radius:10px;padding:.5rem .8rem;margin:.6rem 0}
+.tarjeta{background:var(--panel);border:1px solid var(--borde);border-radius:12px;padding:1rem;margin-bottom:.8rem}
+.titular{font-size:1.1rem;font-weight:600;color:var(--fuerte);margin:0 0 .5rem}
+.sesgo{display:inline-block;font-size:.78rem;font-weight:700;text-transform:uppercase;padding:.15rem .5rem;border-radius:6px;background:var(--panel2);border:1px solid var(--borde)}
+.sesgo.risk-on{color:var(--sube)}.sesgo.risk-off{color:var(--baja)}.sesgo.mixto,.sesgo.neutral{color:var(--alerta)}
+.mueve{display:flex;gap:.7rem;align-items:flex-start}
+.fuego{flex:none;width:2.2rem;height:2.2rem;border-radius:10px;display:grid;place-items:center;font-weight:800;color:#000}
+.p5{background:var(--baja)}.p4{background:var(--naranja)}.p3{background:var(--alerta)}.p2{background:#6e7681}.p1{background:#484f58;color:var(--texto)}
+.mueve h3{margin:0;font-size:1rem}
+.mueve p{margin:.25rem 0 0;font-size:.92rem}
+.tenue{color:var(--tenue)}
+.dato h3{margin:0 0 .3rem;font-size:1rem}
+.dato .fila{display:flex;flex-wrap:wrap;gap:.4rem .9rem;font-size:.88rem;color:var(--tenue);margin-bottom:.4rem}
+.dato .fila b{color:var(--texto)}
+.sorpresas{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;margin:.5rem 0}
+.sorpresas div{background:var(--panel2);border-radius:8px;padding:.45rem .6rem;font-size:.85rem}
+.reac{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+.reac div{font-size:.85rem;border-left:3px solid var(--acento);padding-left:.5rem}
+.reac b{display:block;color:var(--fuerte);font-size:.78rem;text-transform:uppercase}
+.mercados{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:.5rem}
+.mercado{background:var(--panel);border:1px solid var(--borde);border-radius:10px;padding:.6rem .7rem}
+.mercado .n{font-size:.78rem;color:var(--tenue)}
+.mercado .p{font-size:1.05rem;font-weight:700;color:var(--fuerte);font-variant-numeric:tabular-nums}
+.mercado .v{font-size:.8rem;font-variant-numeric:tabular-nums}
+.sube{color:var(--sube)}.baja{color:var(--baja)}
+table{width:100%;border-collapse:collapse;font-size:.86rem}
+th,td{text-align:left;padding:.45rem .35rem;border-bottom:1px solid var(--borde);vertical-align:top}
+th{color:var(--tenue);font-weight:600;font-size:.78rem}
+.imp-High{color:var(--baja);font-weight:700}.imp-Medium{color:var(--alerta)}.imp-Low{color:var(--tenue)}
+.tabla-scroll{overflow-x:auto}
+.noticia{padding:.5rem 0;border-bottom:1px solid var(--borde);font-size:.92rem}
+.noticia .f{font-size:.75rem;color:var(--tenue)}
+ul.ruido{padding-left:1.1rem;margin:.3rem 0;font-size:.9rem;color:var(--tenue)}
+.fallos{font-size:.8rem;color:var(--alerta)}
+footer{margin-top:2rem;font-size:.8rem;color:var(--tenue);text-align:center}
+footer .arch a{margin:0 .25rem}
+@media (max-width:480px){.sorpresas,.reac{grid-template-columns:1fr}}
+
+/* --- Pestañas --- */
+.tabs{position:sticky;top:0;z-index:10;display:flex;gap:.5rem;padding:.6rem 16px;background:var(--bg);border-bottom:1px solid var(--borde);overflow-x:auto;white-space:nowrap;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:1 0 auto;padding:.6rem .9rem;border:0;border-radius:10px;background:var(--panel);color:var(--texto);font-weight:600;font-size:.95rem;cursor:pointer;white-space:nowrap}
+.tab.activo{background:var(--acento);color:#fff}
+@media (max-width:480px){.tab{font-size:.85rem;padding:.55rem .7rem}}
+
+/* --- Tendencia --- */
+.t-titulo{margin:1.2rem 0 .6rem;font-size:1.2rem;border:0;padding:0}
+.t-sub{margin:1rem 0 .5rem;font-size:1rem;color:var(--texto)}
+.t-lider{background:linear-gradient(135deg,#1f2a1f,var(--panel));border:1px solid var(--verde2);border-radius:12px;padding:1rem;margin-bottom:.9rem}
+.t-etq{font-size:.8rem;color:var(--sube);font-weight:600;text-transform:uppercase}
+.t-cab{display:flex;align-items:center;gap:.5rem;justify-content:space-between;flex-wrap:wrap}
+.t-cab img{width:28px;height:28px;border-radius:50%}
+.t-cab h3{margin:.3rem 0;flex:1}.t-cab small{color:var(--tenue);font-weight:400}
+.t-sube{color:var(--sube);font-weight:700;font-size:1.2rem;font-variant-numeric:tabular-nums}
+.t-baja{color:var(--baja);font-weight:700;font-size:1.2rem;font-variant-numeric:tabular-nums}
+.t-dato{font-size:.85rem;color:var(--tenue);margin:.3rem 0}
+.t-riesgo{font-size:.85rem;color:var(--alerta)}
+.t-nota{font-size:.8rem;color:var(--tenue);margin-top:-.3rem}
+.t-accion{background:var(--panel);border:1px solid var(--borde);border-radius:12px;padding:1rem;margin-bottom:.8rem}
+
+/* --- Lo que se habla --- */
+.x-estado{color:var(--tenue);font-size:.85rem}
+.x-titular{background:var(--panel);border:1px solid var(--borde);border-radius:12px;padding:1rem;margin-bottom:.8rem}
+.x-titular h3{margin:.5rem 0 0;line-height:1.35}
+.x-sent{font-size:.85rem;font-weight:600}
+.x-alertas{background:#3d1d1d;border:1px solid var(--baja);border-radius:12px;padding:.8rem 1rem;margin-bottom:.8rem}
+.x-alertas ul{margin:.4rem 0 0;padding-left:1.2rem}
+.x-tema{background:var(--panel);border:1px solid var(--borde);border-radius:12px;padding:1rem;margin-bottom:.8rem}
+.x-tema-cab{display:flex;justify-content:space-between;gap:.5rem;align-items:baseline}
+.x-tema h4{margin:0;font-size:1.05rem}
+.x-rel{color:var(--alerta);letter-spacing:1px;white-space:nowrap}
+.x-tipo{display:inline-block;font-size:.75rem;text-transform:uppercase;color:var(--tenue);margin:.3rem 0}
+.x-tema p{line-height:1.45;margin:.4rem 0}
+.x-cuentas{font-size:.85rem;color:var(--link)}
+
+/* --- Cripto --- */
+.c-resumen{color:var(--texto);line-height:1.45}
+.c-fg{font-size:.85rem;color:var(--tenue);margin-top:-.3rem}
+.c-activo{background:var(--panel);border:1px solid var(--borde);border-radius:12px;padding:1rem;margin-bottom:.9rem}
+.c-cab{display:flex;justify-content:space-between;align-items:baseline;gap:.5rem;flex-wrap:wrap}
+.c-cab h3{margin:0}.c-cab small{color:var(--tenue)}
+.c-precio{font-weight:600;font-variant-numeric:tabular-nums}
+.c-general{display:flex;align-items:center;gap:.5rem;margin:.6rem 0}
+.c-nota{font-size:1.8rem;font-weight:700}
+.c-fila{margin:.6rem 0}
+.c-fila-cab{display:flex;justify-content:space-between;font-size:.9rem}
+.c-barra{height:8px;background:var(--borde);border-radius:4px;overflow:hidden;margin:.3rem 0}
+.c-relleno{height:100%}
+.c-fila p{margin:.2rem 0;font-size:.88rem;color:var(--tenue)}
+.n1,.n2{color:var(--baja);background:var(--baja)}.n3,.n4{color:var(--naranja);background:var(--naranja)}
+.n5,.n6{color:var(--alerta);background:var(--alerta)}.n7,.n8{color:var(--sube);background:var(--sube)}.n9,.n10{color:var(--verde2);background:var(--verde2)}
+.c-nota.n1,.c-nota.n2,.c-nota.n3,.c-nota.n4,.c-nota.n5,.c-nota.n6,.c-nota.n7,.c-nota.n8,.c-nota.n9,.c-nota.n10{background:none}
+.c-niveles,.c-vigilar{font-size:.9rem;margin:.4rem 0}
+.c-nota-legal{font-size:.75rem;color:var(--tenue);text-align:center}
+</style>
+</head>
+<body>
+
+<nav class="tabs" role="tablist">
+  <button class="tab activo" data-tab="noticias" role="tab">📰 Noticias</button>
+  <button class="tab" data-tab="x" role="tab">🗣️ Lo que se habla</button>
+  <button class="tab" data-tab="cripto" role="tab">₿ Cripto</button>
+  <button class="tab" data-tab="tendencia" role="tab">📈 Tendencia</button>
+</nav>
+
+<main>
+<header class="cab">
+  <h1>📡 Radar Macro</h1>
+  <div class="meta">21/11/2026 · generado 21/11/2026 01:02 (Montevideo)</div>
+</header>
+<p class="aviso-legal">Herramienta de análisis informativo, no recomendación de inversión.</p>
+
+<!-- ===================== NOTICIAS ===================== -->
+<section id="tab-noticias" class="panel">
+
+  
+  <div class="tarjeta">
+    <p class="titular">Rout tecnológico: Nasdaq 100 en bear market, S&amp;P 500 en corrección y Bitcoin cerca de USD 57.000, con el VIX en 36</p>
+    <span class="sesgo risk-off">Sesgo: risk-off</span>
+    <p>Los futuros siguen cayendo después de la peor semana del Nasdaq desde 2020 (NQ -9,1% semanal, -4,9% en el día) y del S&amp;P 500 en corrección (-7,7% semanal). El detonante es la liquidación del trade de IA: Nvidia se hundió 14% y acumula su peor racha semanal desde 2008, los chips perdieron USD 2,3 billones en la semana y Anthropic cae tras su IPO. Hay huida al cash: el VIX subió 26% en el día y 80% en la semana, Bitcoin -8% y Ether -11%, y hasta el oro cae (-4%), señal de liquidación forzada y no de refugio. El 10 años baja a 4,91% (-2,8% en el día) pero sigue arriba en la semana, y el DXY casi no se mueve. Hoy es sábado en Uruguay: los futuros de acciones tienen liquidez reducida o están cerrados, así que el precio que ves puede ser el cierre del viernes.</p>
+  </div>
+
+  <h2>🔥 Lo que mueve el mercado</h2>
+  
+  <div class="tarjeta mueve">
+    <div class="fuego p5">5</div>
+    <div>
+      <h3>Liquidación del trade de IA (Nvidia, chips, Anthropic)</h3>
+      <p>Nvidia -14% en el día y la peor racha semanal desde 2008; chips con USD 2,3 billones evaporados. El Nasdaq 100 entró en bear market y arrastró al S&amp;P 500 a corrección.</p>
+      <p class="tenue">↳ Nasdaq a la baja con volatilidad extrema; el riesgo de continuidad sigue alto si la semana próxima no aparece un piso. Bitcoin sigue correlacionado con tech.</p>
+    </div>
+  </div>
+  
+  <div class="tarjeta mueve">
+    <div class="fuego p5">5</div>
+    <div>
+      <h3>Volatilidad y huida al cash</h3>
+      <p>VIX en 35,9 (+80% semanal). Caen en simultáneo acciones, cripto y oro: patrón de liquidación forzada/margin calls.</p>
+      <p class="tenue">↳ Bitcoin y ETH bajo presión (BTC nuevos mínimos del ciclo en juego); oro cede pese a ser refugio; dólar y bonos como destino parcial.</p>
+    </div>
+  </div>
+  
+  <div class="tarjeta mueve">
+    <div class="fuego p4">4</div>
+    <div>
+      <h3>Bitcoin cerca de mínimos de bear market</h3>
+      <p>BTC perdió USD 59.000 el viernes, -20% semanal, tercer día de caída, con &#39;nuevos mínimos de bear market&#39; en juego según CoinDesk.</p>
+      <p class="tenue">↳ Un quiebre de los mínimos previos puede acelerar la caída; ETH más débil aún (-22% semanal).</p>
+    </div>
+  </div>
+  
+  <div class="tarjeta mueve">
+    <div class="fuego p3">3</div>
+    <div>
+      <h3>Trump: amenaza de impuesto a data centers de empresas de EE.UU. en el exterior; Nvidia/China</h3>
+      <p>Suma incertidumbre política al sector IA. Bessent dice que la política de exportación de chips de Nvidia no cambia; Jensen Huang declarará ante el Senado.</p>
+      <p class="tenue">↳ Nasdaq y chips sensibles a los titulares; impacto directo limitado al sector.</p>
+    </div>
+  </div>
+  
+  <div class="tarjeta mueve">
+    <div class="fuego p3">3</div>
+    <div>
+      <h3>Bonos del Tesoro: 10 años en 4,91%</h3>
+      <p>Baja en el día por demanda de refugio, pero sigue con tasa alta y arriba en la semana. No hay calendario para confirmar qué lo mueve.</p>
+      <p class="tenue">↳ Si sigue la huida a calidad, rendimiento a la baja; si el mercado vuelve a mirar inflación/oferta, el rendimiento sube y presiona más a tech.</p>
+    </div>
+  </div>
+  
+  <div class="tarjeta mueve">
+    <div class="fuego p2">2</div>
+    <div>
+      <h3>Fed: Warsh quiere que los funcionarios hablen menos</h3>
+      <p>Tema de comunicación de la Fed, sin dato concreto sobre tasas en los titulares que me pasaste.</p>
+      <p class="tenue">↳ Impacto menor salvo que traiga cambios de guía.</p>
+    </div>
+  </div>
+  
+  <div class="tarjeta mueve">
+    <div class="fuego p2">2</div>
+    <div>
+      <h3>Consumo en Black Friday</h3>
+      <p>Es lo próximo que el mercado mira para ver si el consumo aguanta con el shock de IA.</p>
+      <p class="tenue">↳ Un consumo fuerte ayudaría al rebote de acciones; uno flojo agrega presión.</p>
+    </div>
+  </div>
+  
+
+  
+
+  
+  <h2>🔇 Ruido</h2>
+  <ul class="ruido"><li>Notas de dividendos, VOO, Dave Ramsey y &#39;qué hacer cuando caen las acciones&#39;: contenido para minoristas, sin efecto en precios</li><li>Waymo, Bayer/Roundup, demanda de automotrices contra Nueva Jersey, Grubhub, Gap/Athleta, Ford/GM: noticias de empresas puntuales, no mueven el agregado</li><li>Kalshi/CFTC y mercados de predicción, Senado y apuestas sobre guerra: regulatorio sectorial</li><li>Fairmint, Hong Kong, Lagarde y tokenización, Coinbase, Hyperliquid: cripto estructural, sin impacto en precio hoy</li><li>Gasolina más barata en Thanksgiving, carbon removal, Salt Typhoon, extradición por insider trading: sin relevancia para operar</li><li>Goldman prevé S&amp;P +26% a 12 meses: opinión de largo plazo, no contradice el movimiento de corto</li><li>Zscaler +18% por posible compra de CrowdStrike: caso puntual, útil solo si operás esos nombres</li><li>Re:Invent de Amazon y bancos ganando comisiones con IPOs: color, sin impacto de mercado</li></ul>
+  
+  
+
+  <h2>📊 Mercados</h2>
+  
+  <div class="mercados">
+    
+    <div class="mercado">
+      <div class="n">DXY</div>
+      <div class="p">103.84</div>
+      <div class="v"><span class="baja">-0.06%</span> <span class="tenue">· sem +1.6%</span></div>
+    </div>
+    
+    <div class="mercado">
+      <div class="n">Bono 10 años EE.UU.</div>
+      <div class="p">4.9120</div>
+      <div class="v"><span class="baja">-2.77%</span> <span class="tenue">· sem +1.0%</span></div>
+    </div>
+    
+    <div class="mercado">
+      <div class="n">S&amp;P 500 (fut.)</div>
+      <div class="p">6,966.75</div>
+      <div class="v"><span class="baja">-3.20%</span> <span class="tenue">· sem -7.7%</span></div>
+    </div>
+    
+    <div class="mercado">
+      <div class="n">Nasdaq 100 (fut.)</div>
+      <div class="p">25,291.00</div>
+      <div class="v"><span class="baja">-4.92%</span> <span class="tenue">· sem -9.1%</span></div>
+    </div>
+    
+    <div class="mercado">
+      <div class="n">VIX</div>
+      <div class="p">35.89</div>
+      <div class="v"><span class="sube">+26.20%</span> <span class="tenue">· sem +80.2%</span></div>
+    </div>
+    
+    <div class="mercado">
+      <div class="n">Bitcoin</div>
+      <div class="p">56,791.75</div>
+      <div class="v"><span class="baja">-8.26%</span> <span class="tenue">· sem -20.4%</span></div>
+    </div>
+    
+    <div class="mercado">
+      <div class="n">Ethereum</div>
+      <div class="p">1,569.44</div>
+      <div class="v"><span class="baja">-10.58%</span> <span class="tenue">· sem -22.2%</span></div>
+    </div>
+    
+    <div class="mercado">
+      <div class="n">Oro</div>
+      <div class="p">3,539.00</div>
+      <div class="v"><span class="baja">-3.98%</span> <span class="tenue">· sem -12.2%</span></div>
+    </div>
+    
+    <div class="mercado">
+      <div class="n">Petróleo WTI</div>
+      <div class="p">83.62</div>
+      <div class="v"><span class="sube">+0.49%</span> <span class="tenue">· sem -2.8%</span></div>
+    </div>
+    
+    <div class="mercado">
+      <div class="n">EUR/USD</div>
+      <div class="p">1.0970</div>
+      <div class="v"><span class="baja">-0.02%</span> <span class="tenue">· sem -1.6%</span></div>
+    </div>
+    
+    <div class="mercado">
+      <div class="n">USD/JPY</div>
+      <div class="p">159.71</div>
+      <div class="v"><span class="sube">+0.20%</span> <span class="tenue">· sem +0.9%</span></div>
+    </div>
+    
+  </div>
+  
+
+  <h2>🗓️ Calendario económico</h2>
+  <p class="tenue">Sin eventos relevantes hoy y mañana (o el calendario no respondió).</p>
+
+  <h2>📰 Noticias</h2>
+  
+  <div class="noticia"><div class="f">MarketWatch · 21/11 03:20 UTC</div><a href="https://www.marketwatch.com/story/why-are-these-tech-outages-rattling-americans-so-much-that-theyre-stockpiling-cash-and-supplies-07516bdd?mod=mw_rss_topstories" target="_blank" rel="noopener">Tech outages are rattling Americans so much that they’re stockpiling cash and supplies</a></div>
+  
+  <div class="noticia"><div class="f">Yahoo Finance · 21/11 03:14 UTC</div><a href="https://finance.yahoo.com/markets/stocks/articles/3-dividend-stocks-least-2-031439959.html?.tsrc=rss" target="_blank" rel="noopener">3 Dividend Stocks With At Least 2% Yield</a></div>
+  
+  <div class="noticia"><div class="f">Yahoo Finance · 21/11 02:25 UTC</div><a href="https://www.cbsnews.com/news/stocks-enter-correction-territory-ai-fears/?.tsrc=rss" target="_blank" rel="noopener">Stocks enter correction territory, driven by deepening tech rout</a></div>
+  
+  <div class="noticia"><div class="f">Yahoo Finance · 21/11 02:19 UTC</div><a href="https://finance.yahoo.com/m/9ef9da98-bccf-3565-9a30-9bc3e57ad4b9/dow-jones-futures%3A-market-has.html?.tsrc=rss" target="_blank" rel="noopener">Dow Jones Futures: Market Has Worst Week Since Covid Amid Nvidia, Anthropic. Does Fear Gauge Offer Hope?</a></div>
+  
+  <div class="noticia"><div class="f">Investing.com · 21/11 02:12 UTC</div><a href="https://www.investing.com/news/stock-market-news/analysiswall-street-banks-set-for-banner-year-as-anthropic-spacex-ipos-generate-1-billion-in-fees-5042444" target="_blank" rel="noopener">Analysis-Wall Street banks set for banner year as Anthropic, SpaceX IPOs generate $1 billion in fees</a></div>
+  
+  <div class="noticia"><div class="f">Yahoo Finance · 21/11 02:12 UTC</div><a href="https://www.fool.com/investing/2026/11/20/amazon-s-re-invent-conference-starts-nov-30-here-s-what-the-stock-did-in-the-month-after-the-last-10/?.tsrc=rss" target="_blank" rel="noopener">Amazon&#39;s re:Invent Conference Starts Nov. 30. Here&#39;s What the Stock Did in the Month After the Last 10.</a></div>
+  
+  <div class="noticia"><div class="f">Yahoo Finance · 21/11 02:10 UTC</div><a href="https://finance.yahoo.com/markets/stocks/articles/why-lpl-financial-stock-could-021022373.html?.tsrc=rss" target="_blank" rel="noopener">Why LPL Financial Stock Could Gain From Rising Client Cash Balances</a></div>
+  
+  <div class="noticia"><div class="f">Investing.com · 21/11 02:06 UTC</div><a href="https://www.investing.com/news/stock-market-news/singaporean-extradited-to-face-us-charges-over-global-insider-trading-scheme-5042823" target="_blank" rel="noopener">Singaporean extradited to face US charges over global insider trading scheme</a></div>
+  
+  <div class="noticia"><div class="f">Investing.com · 21/11 01:54 UTC</div><a href="https://www.investing.com/news/stock-market-news/us-was-warned-of-telecom-security-risks-years-before-salt-typhoon-5043030" target="_blank" rel="noopener">US was warned of telecom security risks years before Salt Typhoon</a></div>
+  
+  <div class="noticia"><div class="f">Yahoo Finance · 21/11 01:30 UTC</div><a href="https://stocktwits.com/news-articles/markets/equity/nasdaq-100-ends-worst-week-since-2020-s-and-p-500-in-correction-territory-as-ai-rout-sours-sentiment-ant-nvda-ttwo-zs-crwd-in-focus/cNbm3xQR91W?.tsrc=rss" target="_blank" rel="noopener">Nasdaq 100 Ends Worst Week Since 2020, S&amp;P 500 In Correction Territory As AI Rout Sours Sentiment —   ANT, NVDA, TTWO, ZS, CRWD In Focus</a></div>
+  
+  <div class="noticia"><div class="f">Yahoo Finance · 21/11 01:28 UTC</div><a href="https://www.foxbusiness.com/markets/wall-street-suffers-historic-losses-dow-sp-500-plunge-correction-territory?.tsrc=rss" target="_blank" rel="noopener">Wall Street suffers historic losses as Dow, S&amp;P 500 plunge into correction territory</a></div>
+  
+  <div class="noticia"><div class="f">Investing.com · 21/11 01:28 UTC</div><a href="https://www.investing.com/news/stock-market-news/ubs-flags-resilient-commodity-investment-case-despite-easing-oil-supply-premium-5043001" target="_blank" rel="noopener">UBS flags resilient commodity investment case despite easing oil supply premium</a></div>
+  
+  <div class="noticia"><div class="f">Yahoo Finance · 21/11 01:04 UTC</div><a href="https://www.fool.com/investing/2026/11/20/report-goldman-sachs-predicts-the-s-and-p-500-will-gain-26-in-12-months/?.tsrc=rss" target="_blank" rel="noopener">Report: Goldman Sachs Predicts the S&amp;P 500 Will Gain 26% in 12 Months</a></div>
+  
+  <div class="noticia"><div class="f">Yahoo Finance · 21/11 01:04 UTC</div><a href="https://www.cbsnews.com/news/why-stocks-are-falling-ai-fears/?.tsrc=rss" target="_blank" rel="noopener">6 reasons stocks are falling, and what you should do about it</a></div>
+  
+  <div class="noticia"><div class="f">Yahoo Finance · 21/11 00:55 UTC</div><a href="https://finance.yahoo.com/m/7f9bf2d2-c34f-310e-9971-12201d455bb0/review-%26-preview%3A-hype-halted.html?.tsrc=rss" target="_blank" rel="noopener">Review &amp; Preview: Hype Halted</a></div>
+  
+  <div class="noticia"><div class="f">Yahoo Finance · 21/11 00:43 UTC</div><a href="https://www.fool.com/investing/2026/11/20/s-and-p-500-tripled-10-years-even-after-latest-pullback-what-usd1-000-in-voo-could-have-become/?.tsrc=rss" target="_blank" rel="noopener">The S&amp;P 500 Has More Than Tripled in 10 Years, Even After Its Latest Pullback. Here’s What $1,000 in VOO Could Have Become.</a></div>
+  
+  <div class="noticia"><div class="f">Yahoo Finance · 21/11 00:35 UTC</div><a href="https://www.fool.com/investing/2026/11/20/bristol-myers-squibbs-growth-portfolio-just-hit-77-billion-is-this-cheap-pharma-stock-a-no-brainer-buy/?.tsrc=rss" target="_blank" rel="noopener">Bristol Myers Squibb&#39;s Growth Portfolio Just Hit $7.7 Billion. Is This Cheap Pharma Stock a No-Brainer Buy?</a></div>
+  
+  <div class="noticia"><div class="f">Investing.com · 21/11 00:24 UTC</div><a href="https://www.investing.com/news/stock-market-news/waymo-recalls-selfdriving-cars-over-closed-freeway-lanes-manual-traffic-control-5042522" target="_blank" rel="noopener">Waymo recalls self-driving cars over closed freeway lanes, manual traffic control</a></div>
+  
+  <div class="noticia"><div class="f">Investing.com · 21/11 00:24 UTC</div><a href="https://www.investing.com/news/stock-market-news/black-friday-brings-consumer-spending-into-focus-for-airocked-market-5041258" target="_blank" rel="noopener">’Black Friday’ brings consumer spending into focus for AI-rocked market</a></div>
+  
+  <div class="noticia"><div class="f">Investing.com · 21/11 00:12 UTC</div><a href="https://www.investing.com/news/stock-market-news/missouri-judge-approves-bayers-725-billion-roundup-settlement-5042643" target="_blank" rel="noopener">Missouri judge approves Bayer’s $7.25 billion Roundup settlement</a></div>
+  
+  <div class="noticia"><div class="f">Investing.com · 21/11 00:06 UTC</div><a href="https://www.investing.com/news/stock-market-news/ford-honda-stellantis-vw-sue-new-jersey-to-blockvehicle-repair-law-5042513" target="_blank" rel="noopener">Ford, Honda, Stellantis, VW sue New Jersey to block ’extortionate’ vehicle repair law</a></div>
+  
+  <div class="noticia"><div class="f">Investing.com · 21/11 00:00 UTC</div><a href="https://www.investing.com/news/stock-market-news/wonder-explores-sale-of-grubhub-wall-street-journal-reports-5042912" target="_blank" rel="noopener">Wonder explores sale of Grubhub, Wall Street Journal reports</a></div>
+  
+  <div class="noticia"><div class="f">Yahoo Finance · 21/11 00:00 UTC</div><a href="https://finance.yahoo.com/markets/stocks/articles/veteran-41-put-500k-p-000006174.html?.tsrc=rss" target="_blank" rel="noopener">Veteran, 41, Put $500K Into The S&amp;P 500. Dave Ramsey Says It Could Hit $8 By Age 69 ‘If You Just Don’t Touch It’</a></div>
+  
+  <div class="noticia"><div class="f">Investing.com · 20/11 23:54 UTC</div><a href="https://www.investing.com/news/stock-market-news/us-judge-rejects-cftc-emergency-bid-to-block-new-york-from-policing-kalshi-5042918" target="_blank" rel="noopener">US judge rejects CFTC emergency bid to block New York from policing Kalshi</a></div>
+  
+  <div class="noticia"><div class="f">Yahoo Finance · 20/11 23:33 UTC</div><a href="https://www.thestreet.com/investing/stocks/goldman-sachs-sp500-outlook?.tsrc=rss" target="_blank" rel="noopener">Goldman Sachs issues sobering verdict on S&amp;P 500 year-end rally</a></div>
+  
+  <div class="noticia"><div class="f">Yahoo Finance · 20/11 23:17 UTC</div><a href="https://www.thestreet.com/investing/oleary-canadian-etf-beats-sp500?.tsrc=rss" target="_blank" rel="noopener">Kevin O&#39;Leary doubles down on unusual ETF outperforming S&amp;P 500</a></div>
+  
+  <div class="noticia"><div class="f">CNBC · 20/11 22:59 UTC</div><a href="https://www.cnbc.com/2026/11/20/nvidias-7-week-losing-streak-is-longest-since-2008-financial-crisis.html" target="_blank" rel="noopener">Nvidia stock plunges 14%, wraps up longest weekly losing streak since 2008 financial crisis</a></div>
+  
+  <div class="noticia"><div class="f">CoinDesk · 20/11 22:51 UTC</div><a href="https://www.coindesk.com/policy/2026/11/20/kalshi-races-to-get-ahead-of-new-york-order-that-could-shut-down-exchange" target="_blank" rel="noopener">Kalshi races to get ahead of New York order that could shut down exchange</a></div>
+  
+  <div class="noticia"><div class="f">MarketWatch · 20/11 22:46 UTC</div><a href="https://www.marketwatch.com/story/dow-s-p-500-enter-correction-as-nasdaq-suffers-worst-week-since-2020-bd74dadf?mod=mw_rss_topstories" target="_blank" rel="noopener">Dow, S&amp;P 500 enter correction as Nasdaq suffers worst week since 2020</a></div>
+  
+  <div class="noticia"><div class="f">MarketWatch · 20/11 22:44 UTC</div><a href="https://www.marketwatch.com/story/chip-stocks-see-2-3-trillion-weekly-wipeout-as-panic-grips-the-ai-trade-371f2f03?mod=mw_rss_topstories" target="_blank" rel="noopener">Chip stocks see $2.3 trillion weekly wipeout as panic grips the AI trade</a></div>
+  
+  <div class="noticia"><div class="f">MarketWatch · 20/11 22:44 UTC</div><a href="https://www.marketwatch.com/story/these-stocks-were-crushed-the-most-this-week-as-the-tech-wreck-accelerated-8d6f7323?mod=mw_rss_topstories" target="_blank" rel="noopener">These stocks were crushed the most this week as the tech wreck accelerated</a></div>
+  
+  <div class="noticia"><div class="f">CNBC · 20/11 22:08 UTC</div><a href="https://www.cnbc.com/2026/11/20/treasury-secretary-scott-bessent.html" target="_blank" rel="noopener">Trump says he discussed Jensen Huang with Xi; Bessent tells CNBC Nvidia chip export policy is unchanged</a></div>
+  
+  <div class="noticia"><div class="f">CoinDesk · 20/11 22:05 UTC</div><a href="https://www.coindesk.com/business/2026/11/20/fairmint-plans-tokenized-stock-venue-on-canton-ethereum-under-sec-experiment" target="_blank" rel="noopener">Fairmint plans tokenized stock venue on Canton, Ethereum under SEC experiment</a></div>
+  
+  <div class="noticia"><div class="f">MarketWatch · 20/11 21:58 UTC</div><a href="https://www.marketwatch.com/story/nvidias-stock-heads-for-a-stretch-of-weekly-losses-unseen-since-2008-91aba9a6?mod=mw_rss_topstories" target="_blank" rel="noopener">Nvidia’s stock clinches a stretch of weekly losses not seen since 2008</a></div>
+  
+  <div class="noticia"><div class="f">FT · 20/11 21:52 UTC</div><a href="https://www.ft.com/content/9f3c6ed6-c08f-4710-9683-ee2f5eb25841?syn-25a6b1a6=1" target="_blank" rel="noopener">US tech stocks plunge into bear market in worst week since Covid-19 crisis</a></div>
+  
+  <div class="noticia"><div class="f">MarketWatch · 20/11 21:39 UTC</div><a href="https://www.marketwatch.com/story/everyones-making-money-off-gta-6-this-week-except-investors-in-take-twos-stock-489ee01b?mod=mw_rss_topstories" target="_blank" rel="noopener">Everyone’s making money off ‘GTA 6’ this week — except investors in Take-Two’s stock</a></div>
+  
+  <div class="noticia"><div class="f">MarketWatch · 20/11 21:39 UTC</div><a href="https://www.marketwatch.com/story/the-hidden-catch-in-anthropics-ipo-billions-of-locked-up-shares-are-waiting-in-the-wings-279d33ce?mod=mw_rss_topstories" target="_blank" rel="noopener">The hidden catch in Anthropic’s IPO: Billions of locked-up shares are waiting in the wings</a></div>
+  
+  <div class="noticia"><div class="f">MarketWatch · 20/11 21:36 UTC</div><a href="https://www.marketwatch.com/story/micron-and-sandisk-stocks-might-look-like-bargains-but-analysts-say-thats-actually-a-red-flag-da1f1f5d?mod=mw_rss_topstories" target="_blank" rel="noopener">Micron and Sandisk stocks might look like bargains, but analysts say that’s actually a red flag</a></div>
+  
+  <div class="noticia"><div class="f">CNBC · 20/11 21:35 UTC</div><a href="https://www.cnbc.com/2026/11/20/zscaler-crowdstrike-deal.html" target="_blank" rel="noopener">Zscaler stock jumps 18% on report that CrowdStrike in talks to buy security vendor</a></div>
+  
+  <div class="noticia"><div class="f">MarketWatch · 20/11 21:34 UTC</div><a href="https://www.marketwatch.com/story/one-thing-thanksgiving-travelers-can-be-thankful-for-gas-prices-are-down-75-cents-from-this-years-peak-efac1809?mod=mw_rss_topstories" target="_blank" rel="noopener">One thing Thanksgiving travelers can be thankful for: Gas prices are down 75 cents from this year’s peak</a></div>
+  
+
+  
+</section>
+
+<!-- ===================== LO QUE SE HABLA ===================== -->
+<section id="tab-x" class="panel" hidden>
+  
+  
+  
+  <p class="x-estado">🕒 Generado el 21/11 00:50 (Montevideo) · 78 publicaciones (76 de Telegram en 24 h + 2 de blogs)</p>
+  <div class="x-titular">
+    <span class="x-sent">🔴 Bajista</span>
+    <h3>Se desploman las acciones tech por miedo a la burbuja de IA y Bitcoin se hunde con ellas: perdió los USD 59.000 y según WatcherGuru toca mínimos de más de 2 años (bajo USD 57.000), con ETFs en salida y liquidaciones fuertes.</h3>
+  </div>
+  
+  <div class="x-alertas"><b>⚠️ Alertas</b><ul><li>BTC habría perdido los USD 57.000 por primera vez en más de 2 años, con USD 385 M liquidados en 5 minutos: lo reporta solo WatcherGuru en este lote; otras fuentes lo ubicaban en ~59.000-60.000 antes.</li><li>La SEC investiga a Nvidia por posibles problemas contables (reportado por Cointelegraph y WatcherGuru; Whale Alert lo cita como &#39;según reportes&#39;).</li><li>Ledger confirmó dispositivos hardware wallet manipulados físicamente en Berlín, diseñados para capturar la frase de recuperación durante la configuración. Hay dos casos en Dubai en investigación y uno en el Sudeste Asiático.</li><li>Sonic informó tras una auditoría que el supply de S es 4.700 M, un 48% más de lo anunciado (3.175 M), por tokens FTM que no se bloquearon ni quemaron en 2019.</li><li>Ballena long de HYPE (1,38 M HYPE, USD 81 M) cerca de liquidación: precio de liquidación USD 54,55 (Lookonchain, dato on-chain).</li><li>Hacker de Binance sigue moviendo fondos: USD 594 M en ETH en dos días y 18.270 BTC aún sin mover.</li></ul></div>
+  
+  
+  
+  <article class="x-tema">
+    <div class="x-tema-cab">
+      <h4>Se cae Wall Street por las dudas con la IA (Nvidia en el centro)</h4>
+      <span class="x-rel">●●●●●</span>
+    </div>
+    <span class="x-tipo">mixto</span>
+    <p>Según Bloomberg (vía Wu), el S&amp;P 500 cayó 3,7% el 20/11, su séptima baja seguida y ya en corrección. El Nasdaq 100 tuvo su peor semana desde marzo 2020 y Nvidia se hundió 14% ese día. WatcherGuru suma datos más extremos: S&amp;P bajo 7.000, tech en bear market (-23%) y Nvidia -23% semanal. Cointelegraph y WatcherGuru confirman que la SEC investiga a Nvidia por posibles problemas contables. El KOSPI cayó 4,5% y la IPO de Anthropic no calmó nada: QCP dice que subió 34% en la apertura pero cerró +17%. Las cifras de capitalización perdida (USD 7 B en la semana según Cointelegraph, &#39;reportedly&#39;, y USD 8,9 B en 45 días según WatcherGuru) miden ventanas distintas. Que Jensen Huang haya renunciado como CEO y que Trump pida reinstalarlo aparece solo en WatcherGuru, sin confirmación en el resto. Opinión: QCP advierte riesgo de desapalancamiento y el peso de la deuda en la infraestructura de IA. Goldman dice que la liquidación no terminó (sin detalle) y Gensler (del 16/11, no es noticia fresca) ve un pinchazo tipo puntocom 2001, no 2008.</p>
+    <p class="x-impacto"><b>Impacto:</b> Bolsa (S&amp;P, Nasdaq, NVDA, semis) bajista. Es el principal driver de BTC y alts en este momento. QCP dice que sin estabilización tech no hay recuperación sostenida en BTC.</p>
+    <p class="x-cuentas">WatcherGuru · WuBlockchain (Bloomberg) · Cointelegraph · Whale Alert · QCP Capital · Gary Gensler (vía WuBlockchain)</p>
+  </article>
+  
+  
+  <article class="x-tema">
+    <div class="x-tema-cab">
+      <h4>Crash cripto: BTC y ETH en mínimos, liquidaciones y ETFs en salida</h4>
+      <span class="x-rel">●●●●●</span>
+    </div>
+    <span class="x-tipo">mixto</span>
+    <p>Binance mostraba BTC en ~USD 59.400 (mínimo 24 h de 58.769) y ETH en ~1.640. WatcherGuru dice que BTC perdió los 57.000 por primera vez en más de 2 años, con USD 385 M liquidados en 5 minutos (una sola fuente en este lote). Las liquidaciones en 24 h van de USD 1,09 B a 1,57 B según el momento (CoinGlass), casi todas longs. Los ETFs spot de BTC sacaron USD 582 M el 19/11 (tercer día seguido) y los de ETH USD 131 M (quinto día). Lookonchain reporta otros ~USD 600 M de salida en BTC el 20/11 y USD 1,27 B en 7 días. Según Coinbase Institucional, en 30 días solo el dólar subió (+2,5%), BTC cayó 24%, ETH 26,5%, el oro 10,2% y el Nasdaq 100 6,4%. WatcherGuru dice que las probabilidades de BTC bajo USD 55.000 este mes subieron a 47%, sin aclarar la plataforma. Strategy afirma que tiene USD 35.000 M de reserva neta y todo su BTC sin pignorar (declaración de la propia empresa). Los blogs de Checkmatey (&#39;Seatbelts Please&#39;, &#39;Red Weekend&#39;) van en la misma línea, como tesis de fondo: dólar fuerte, mercados débiles, riesgo creciente de un risk-off más amplio, y un sell-off más brutal de lo que esperaban los bajistas.</p>
+    <p class="x-impacto"><b>Impacto:</b> BTC y ETH bajistas a corto plazo, con soportes psicológicos en 57.000 y 55.000 en BTC. Las alts sufren más (ETH ~1.620, SOL ~69 según WatcherGuru). El dólar fuerte es viento en contra. La recuperación necesita que vuelvan los flujos institucionales a los ETFs.</p>
+    <p class="x-cuentas">WatcherGuru · WuBlockchain · Cointelegraph · Lookonchain · Coinbase Institutional · QCP Capital · Strategy · Checkmatey</p>
+  </article>
+  
+  
+  <article class="x-tema">
+    <div class="x-tema-cab">
+      <h4>Flujos on-chain: quién compra el dip y quién vende</h4>
+      <span class="x-rel">●●●●○</span>
+    </div>
+    <span class="x-tipo">mixto</span>
+    <p>Hechos on-chain: Abraxas Capital retiró 5.856 BTC (USD 343 M) de Binance y Kraken en 8 horas, mientras dos wallets depositaron 4.069 BTC (USD 239 M) en Binance, un posible lado vendedor. En ETH, &#39;7 Siblings&#39; (12.085 ETH a 1.655) y Chun (7.186 ETH) compraron la caída, y la ballena 0xaBbd vendió 15.349 ETH a 1.701 para repagar préstamos en Aave. Tether quemó USD 8.000 M de USDT en 20 días (Lookonchain y Cointelegraph). Hay minteos grandes de USDC (3 de USD 250 M según Whale Alert) y USD 200 M de USDT que volvieron a Tether Treasury. Lookonchain especula que Arthur Hayes compraría el dip tras mover 5,04 M USDC, pero eso no está confirmado. La mayor ballena long de HYPE (1,38 M HYPE) está al borde de la liquidación, con precio de liquidación en USD 54,55 tras depositar otros 5 M USDC.</p>
+    <p class="x-impacto"><b>Impacto:</b> ETH: hay compradores del dip pero también deleveraging forzado. BTC: señales cruzadas entre retiros y depósitos en exchanges. HYPE: riesgo de cascada de liquidaciones si se rompe el nivel de la ballena. Liquidez stablecoin: las quemas de USDT indican contracción, los minteos de USDC van en sentido contrario.</p>
+    <p class="x-cuentas">Lookonchain · Whale Alert · Cointelegraph</p>
+  </article>
+  
+  
+  <article class="x-tema">
+    <div class="x-tema-cab">
+      <h4>Hackeo a Binance: el lavado de fondos sigue y casi no hay recupero</h4>
+      <span class="x-rel">●●●○○</span>
+    </div>
+    <span class="x-tipo">hecho</span>
+    <p>Wallets del hacker movieron USD 594 M en ETH en dos días (incluidos 197.460 ETH el 20/11) y los pasan por Chainflip y THORChain (Onchain Lens, replicado por Wu y Cointelegraph, o sea una misma fuente de origen). Elliptic atribuye a hackers vinculados a Corea del Norte el lavado de al menos USD 149 M en BTC vía coinjoin, 90% desde el martes. SomaXBT calcula que a tres semanas del hackeo de USD 6.400 M hay USD 2.820 M congelados, USD 2.670 M aún bajo control de los atacantes y solo USD 32 M recuperados. Los atacantes todavía tienen 18.270 BTC sin tocar.</p>
+    <p class="x-impacto"><b>Impacto:</b> Riesgo de presión vendedora en ETH si los fondos terminan en exchanges, y un posible &#39;overhang&#39; en BTC por los 18.270 BTC sin mover. Presión regulatoria y reputacional sobre Binance, THORChain y Chainflip.</p>
+    <p class="x-cuentas">WuBlockchain · Cointelegraph · Onchain Lens · Elliptic · SomaXBT</p>
+  </article>
+  
+  
+  <article class="x-tema">
+    <div class="x-tema-cab">
+      <h4>Trump y macro: acuerdo IA con China, presión sobre la Fed</h4>
+      <span class="x-rel">●●●○○</span>
+    </div>
+    <span class="x-tipo">mixto</span>
+    <p>Trump dijo que EE.UU. y China fijarán &#39;guardrails&#39; conjuntos para la IA, sin detalles. También dijo que cerró dos acuerdos comerciales y espera diez más, que EE.UU. debería tener la tasa más baja del mundo, criticó a la Fed por mantenerla alta y calificó de inaceptables las condiciones de Irán. Sus afirmaciones de que el petróleo cayó 20% y la manufactura crece hace 10 meses son declaraciones suyas, no datos verificados acá. Aparte, Lagarde pidió reglas comunes para evitar la fragmentación del mercado de valores tokenizados en Europa.</p>
+    <p class="x-impacto"><b>Impacto:</b> Bolsa y tech: el acuerdo de IA con China podría aliviar algo, pero el mercado hoy lo ignora. Dólar y tasas: la presión de Trump a la Fed puede sumar volatilidad en tasas, que QCP marca como traba para BTC. Sin impacto directo claro en cripto, salvo por el efecto sobre el apetito de riesgo.</p>
+    <p class="x-cuentas">Cointelegraph · WatcherGuru</p>
+  </article>
+  
+  
+</section>
+
+<!-- ===================== CRIPTO ===================== -->
+<section id="tab-cripto" class="panel" hidden>
+  
+  <p class="c-resumen">Crash generalizado: las tecnológicas de EE.UU. entraron en bear market por el pánico en torno a la IA y cripto cae en bloque. F&amp;G en 12 (miedo extremo) y RSI en sobreventa profunda en los tres activos, con liquidaciones fuertes y volumen bajo.</p>
+  
+  <p class="c-fg">Fear &amp; Greed: <b>12</b> (Extreme Fear) · hace 7 días: 10</p>
+  
+  
+  
+  <article class="c-activo">
+    <div class="c-cab">
+      <h3>Bitcoin <small>BTC</small></h3>
+      <div class="c-precio">
+        $56,965.00
+        
+        <span class="baja">-3.32%</span>
+        
+      </div>
+    </div>
+    <div class="c-general">
+      <span class="c-nota n3">3.3</span>
+      <span>/10 · sesgo <b>bajista</b></span>
+    </div>
+    
+    <div class="c-fila">
+      <div class="c-fila-cab"><span>Fundamental</span><b>4/10</b></div>
+      <div class="c-barra"><div class="c-relleno n4" style="width: 40%"></div></div>
+      <p>Hashrate -10,7% en 30 días, ETFs spot con tres días seguidos de salidas ($582M el 19/11) y hackeo a Binance sin resolver; Strategy con reserva neta de $35.000M y sin BTC en garantía alivia algo.</p>
+    </div>
+    
+    <div class="c-fila">
+      <div class="c-fila-cab"><span>Técnico</span><b>2/10</b></div>
+      <div class="c-barra"><div class="c-relleno n2" style="width: 20%"></div></div>
+      <p>Precio bajo SMA20, SMA50 y SMA200, MACD con cruce bajista y RSI 15,7, pegado al mínimo de 30 días (56.502).</p>
+    </div>
+    
+    <div class="c-fila">
+      <div class="c-fila-cab"><span>Sentimiento</span><b>4/10</b></div>
+      <div class="c-barra"><div class="c-relleno n4" style="width: 40%"></div></div>
+      <p>F&amp;G 12 y funding casi plano (1,5% anual) indican capitulación sin apalancamiento excesivo, lo que puede ser oportunidad contraria, pero las noticias son negativas y el mercado de predicciones da 47% a caer bajo $55.000.</p>
+    </div>
+    
+    <p class="c-niveles">🟢 Soporte: <b>56502</b> · 🔴 Resistencia: <b>66134</b></p>
+    <p class="c-vigilar">👀 Que aguante el mínimo de 56.502; si lo pierde, el $55.000 queda a tiro. También las salidas de ETFs y el rumbo de las tecnológicas.</p>
+  </article>
+  
+  
+  <article class="c-activo">
+    <div class="c-cab">
+      <h3>Ethereum <small>ETH</small></h3>
+      <div class="c-precio">
+        $1,576.70
+        
+        <span class="baja">-2.79%</span>
+        
+      </div>
+    </div>
+    <div class="c-general">
+      <span class="c-nota n3">3.0</span>
+      <span>/10 · sesgo <b>bajista</b></span>
+    </div>
+    
+    <div class="c-fila">
+      <div class="c-fila-cab"><span>Fundamental</span><b>3/10</b></div>
+      <div class="c-barra"><div class="c-relleno n3" style="width: 30%"></div></div>
+      <p>TVL -27,1% en 30 días, salidas de ETFs spot por cinco días seguidos ($131M el 19/11) y el hacker de Binance moviendo $594M en ETH, con riesgo de venta.</p>
+    </div>
+    
+    <div class="c-fila">
+      <div class="c-fila-cab"><span>Técnico</span><b>2/10</b></div>
+      <div class="c-barra"><div class="c-relleno n2" style="width: 20%"></div></div>
+      <p>Bajo las tres medias, MACD bajista, RSI 18,1 y precio casi sobre el mínimo de 30 días (1.554,4).</p>
+    </div>
+    
+    <div class="c-fila">
+      <div class="c-fila-cab"><span>Sentimiento</span><b>4/10</b></div>
+      <div class="c-barra"><div class="c-relleno n4" style="width: 40%"></div></div>
+      <p>F&amp;G 12 y funding negativo (-25,1% anual) muestran shorts dominando; eso puede dar un rebote por short squeeze, pero el flujo de noticias sigue pesado.</p>
+    </div>
+    
+    <p class="c-niveles">🟢 Soporte: <b>1554.4</b> · 🔴 Resistencia: <b>1866.2</b></p>
+    <p class="c-vigilar">👀 Que sostenga 1.554,4 y las nuevas transferencias de ETH del hacker de Binance; el funding negativo podría alimentar un rebote técnico.</p>
+  </article>
+  
+  
+  <article class="c-activo">
+    <div class="c-cab">
+      <h3>Hyperliquid <small>HYPE</small></h3>
+      <div class="c-precio">
+        $57.44
+        
+        <span class="baja">-5.79%</span>
+        
+      </div>
+    </div>
+    <div class="c-general">
+      <span class="c-nota n4">4.0</span>
+      <span>/10 · sesgo <b>bajista</b></span>
+    </div>
+    
+    <div class="c-fila">
+      <div class="c-fila-cab"><span>Fundamental</span><b>6/10</b></div>
+      <div class="c-barra"><div class="c-relleno n6" style="width: 60%"></div></div>
+      <p>Fees de $5,7M en 24h (+37,9% diaria) y $28,9M en 7 días muestran actividad sólida; pesa que Hong Kong marcó a Hyperliquid, y no hay datos de buybacks.</p>
+    </div>
+    
+    <div class="c-fila">
+      <div class="c-fila-cab"><span>Técnico</span><b>2/10</b></div>
+      <div class="c-barra"><div class="c-relleno n2" style="width: 20%"></div></div>
+      <p>Bajo las tres medias, MACD bajista, RSI 25,9 y precio pegado al mínimo de 30 días (56,695).</p>
+    </div>
+    
+    <div class="c-fila">
+      <div class="c-fila-cab"><span>Sentimiento</span><b>4/10</b></div>
+      <div class="c-barra"><div class="c-relleno n4" style="width: 40%"></div></div>
+      <p>F&amp;G 12 y funding positivo moderado (11% anual) sin euforia; caída de 5,8% en 24h y mercado bajista, aunque Binance le sacó la etiqueta Seed.</p>
+    </div>
+    
+    <p class="c-niveles">🟢 Soporte: <b>56.695</b> · 🔴 Resistencia: <b>71.042</b></p>
+    <p class="c-vigilar">👀 Que el precio (57,44) no pierda el soporte de 56,695 y si los fees siguen subiendo pese a la caída.</p>
+  </article>
+  
+  <p class="c-nota-legal">Puntajes orientativos generados con datos públicos. No es recomendación de inversión.</p>
+  
+</section>
+
+<!-- ===================== TENDENCIA ===================== -->
+<section id="tab-tendencia" class="panel" hidden>
+  <h2 class="t-titulo">🪙 Cripto en tendencia</h2>
+
+  
+  
+  <article class="t-lider">
+    <div class="t-etq">🏆 Líder de las últimas 24 h</div>
+    <div class="t-cab">
+      <img src="https://coin-images.coingecko.com/coins/images/35491/large/Frame_1321318576.png?1708908626" alt="" loading="lazy">
+      <h3>HTX DAO <small>HTX</small></h3>
+      <span class="t-baja">-2.93%</span>
+    </div>
+    <p class="t-dato">Precio $1.45e-06 · 7 d -2.6% · Cap $1,293 M · Vol $91 M</p>
+    <p>HTX DAO no subió: cayó 2,93% en 24h, 2,61% en 7d y 11,43% en 30d. Sin noticia clara: posible movimiento técnico o especulativo. Aparece como &#39;líder&#39; solo porque cayó menos que el resto en un día de liquidaciones fuertes (BTC bajo USD 57.000, unos USD 1.000-1.500 millones liquidados).</p><p class="t-riesgo">⚠️ RSI en 29,9, por debajo de todas las medias, MACD bajista y 0% de votos positivos: tendencia débil y sin respaldo del público.</p>
+  </article>
+  
+
+  <h3 class="t-sub">🥇 Top 3: fundamentos + técnico + percepción</h3>
+  
+  
+  <article class="c-activo">
+    <div class="c-cab">
+      <h3>1. Pearl <small>PEARL</small></h3>
+      <span class="c-nota n6">6.0</span>
+    </div>
+    <p class="t-dato">$1.73 · 24 h -14.40% · 7 d +16.7% · 🔥 trending</p>
+    
+    <div class="c-fila">
+      <div class="c-fila-cab"><span>Fundamental</span><b>5/10</b></div>
+      <div class="c-barra"><div class="c-relleno n5" style="width: 50%"></div></div>
+      <p>Categorías de IA y L1 en el ecosistema NEAR, pero sin datos de DefiLlama ni de commits (vacío/null). Con datos insuficientes, neutral.</p>
+    </div>
+    
+    <div class="c-fila">
+      <div class="c-fila-cab"><span>Técnico</span><b>6/10</b></div>
+      <div class="c-barra"><div class="c-relleno n6" style="width: 60%"></div></div>
+      <p>RSI 49,8 neutral, MACD alcista, sobre SMA20 y SMA50, volumen 1,88 veces el promedio. Cayó 14,4% en 24h, está 30% bajo su máximo de 200 días y no hay dato de SMA200.</p>
+    </div>
+    
+    <div class="c-fila">
+      <div class="c-fila-cab"><span>Percepción del público</span><b>7/10</b></div>
+      <div class="c-barra"><div class="c-relleno n7" style="width: 70%"></div></div>
+      <p>65,3% de votos positivos, está en trending y tiene 13.242 usuarios en watchlist. Es poca gente para su capitalización.</p>
+    </div>
+    
+    <p class="c-vigilar">La mejor combinación del lote: técnico más sano y buena percepción, pero con fundamentales sin verificar y apenas 154 días de historia.</p>
+  </article>
+  
+  <article class="c-activo">
+    <div class="c-cab">
+      <h3>2. Venice Token <small>VVV</small></h3>
+      <span class="c-nota n5">5.3</span>
+    </div>
+    <p class="t-dato">$20.15 · 24 h -2.94% · 7 d +9.7%</p>
+    
+    <div class="c-fila">
+      <div class="c-fila-cab"><span>Fundamental</span><b>6/10</b></div>
+      <div class="c-barra"><div class="c-relleno n6" style="width: 60%"></div></div>
+      <p>Genera fees reales según DefiLlama: USD 24.082 en 24h y USD 1,15 millones en 30d. Categoría IA/agentes en Base. Sin dato de commits.</p>
+    </div>
+    
+    <div class="c-fila">
+      <div class="c-fila-cab"><span>Técnico</span><b>5/10</b></div>
+      <div class="c-barra"><div class="c-relleno n5" style="width: 50%"></div></div>
+      <p>RSI 44,8 neutral, MACD alcista y sobre SMA200, pero bajo SMA20 y SMA50. Está 37,3% bajo su máximo y el volumen es 1,53 veces el promedio.</p>
+    </div>
+    
+    <div class="c-fila">
+      <div class="c-fila-cab"><span>Percepción del público</span><b>5/10</b></div>
+      <div class="c-barra"><div class="c-relleno n5" style="width: 50%"></div></div>
+      <p>43,75% de votos positivos, aunque con 27.503 usuarios en watchlist. No está en trending.</p>
+    </div>
+    
+    <p class="c-vigilar">Equilibrada y con ingresos medibles, aunque sin señal técnica fuerte.</p>
+  </article>
+  
+  <article class="c-activo">
+    <div class="c-cab">
+      <h3>3. Hyperliquid <small>HYPE</small></h3>
+      <span class="c-nota n5">5.0</span>
+    </div>
+    <p class="t-dato">$57.31 · 24 h -13.04% · 7 d -16.8% · 🔥 trending</p>
+    
+    <div class="c-fila">
+      <div class="c-fila-cab"><span>Fundamental</span><b>8/10</b></div>
+      <div class="c-barra"><div class="c-relleno n8" style="width: 80%"></div></div>
+      <p>TVL de USD 7.270 millones (-6% en 7d) y fees de USD 5,7 millones en 24h y USD 99 millones en 30d. Es uso real fuerte. Hay un dato de ruido: la SFC de Hong Kong la marcó, y Binance le sacó la etiqueta Seed. Sin dato de commits.</p>
+    </div>
+    
+    <div class="c-fila">
+      <div class="c-fila-cab"><span>Técnico</span><b>2/10</b></div>
+      <div class="c-barra"><div class="c-relleno n2" style="width: 20%"></div></div>
+      <p>RSI 25,3 (sobreventa), MACD bajista, bajo las tres medias y 41,5% bajo su máximo. Cayó 13% en 24h, sin señal de giro.</p>
+    </div>
+    
+    <div class="c-fila">
+      <div class="c-fila-cab"><span>Percepción del público</span><b>5/10</b></div>
+      <div class="c-barra"><div class="c-relleno n5" style="width: 50%"></div></div>
+      <p>Solo 31,25% de votos positivos, pero 212.986 usuarios en watchlist y está en trending. El tono de las noticias es mixto.</p>
+    </div>
+    
+    <p class="c-vigilar">Los mejores fundamentales del lote, pero la tendencia sigue bajista: es candidata a seguir de cerca, no a comprar ya.</p>
+  </article>
+  
+  
+
+  <h2 class="t-titulo">📊 Acciones: top 3 de la última sesión</h2>
+  <p class="t-nota">Bolsa de EE. UU. · empresas de más de US$2.000 M · datos de la última sesión cerrada</p>
+  
+  
+  
+  <article class="t-accion">
+    <div class="t-cab">
+      <h3>1. GAP <small>The Gap, Inc.</small></h3>
+      <span class="t-sube">+11.44%</span>
+    </div>
+    <p class="t-dato">$20.94 · Cap $7.4 B · Consumer Cyclical</p>
+    <p>Los titulares apuntan a la estrategia de nostalgia del CEO (Happy Stripes), a señales de recuperación en Old Navy y a un nuevo CEO en Athleta. Subió aun con el recorte de la proyección anual por el clima cálido.</p>
+  </article>
+  
+  
+  <article class="t-accion">
+    <div class="t-cab">
+      <h3>2. GPN <small>Global Payments Inc.</small></h3>
+      <span class="t-sube">+9.95%</span>
+    </div>
+    <p class="t-dato">$91.83 · Cap $24.3 B · Industrials</p>
+    <p>Subió casi 10% por el reporte de que GTCR revivió las conversaciones de compra con una oferta de unos USD 50.000 millones.</p>
+  </article>
+  
+  
+  <article class="t-accion">
+    <div class="t-cab">
+      <h3>3. HTFL <small>Heartflow, Inc.</small></h3>
+      <span class="t-sube">+4.62%</span>
+    </div>
+    <p class="t-dato">$46.69 · Cap $4.1 B · Healthcare</p>
+    <p>Los ingresos del segundo trimestre superaron lo esperado, subió la proyección anual y los analistas se muestran más constructivos.</p>
+  </article>
+  
+  
+
+  <p class="c-nota-legal">Que algo haya subido fuerte no significa que siga subiendo. No es recomendación de inversión.</p>
+</section>
+
+<footer>
+  
+  <p>Radar Macro · Herramienta de análisis informativo, no recomendación de inversión.</p>
+</footer>
+</main>
+
+<script>
+  const TABS = ["noticias", "x", "cripto", "tendencia"];
+
+  function abrir(tab) {
+    if (!TABS.includes(tab)) tab = "noticias";
+    document.querySelectorAll(".tab").forEach(b => b.classList.toggle("activo", b.dataset.tab === tab));
+    TABS.forEach(id => document.getElementById("tab-" + id).hidden = tab !== id);
+    try { localStorage.setItem("radar_tab", tab); } catch (e) {}
+  }
+  document.querySelectorAll(".tab").forEach(b => b.onclick = () => abrir(b.dataset.tab));
+  let inicial = "noticias";
+  try { inicial = localStorage.getItem("radar_tab") || "noticias"; } catch (e) {}
+
+  abrir(inicial);
+</script>
+</body>
+</html>

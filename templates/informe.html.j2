@@ -1,0 +1,575 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0d1117">
+<title>Radar Macro · {{ fecha }}</title>
+<style>
+:root{
+  --bg:#0d1117; --panel:#161b22; --panel2:#1c2330; --borde:#30363d;
+  --texto:#c9d1d9; --fuerte:#f0f6fc; --tenue:#8b949e; --acento:#1f6feb; --link:#58a6ff;
+  --sube:#3fb950; --baja:#f85149; --alerta:#d29922; --naranja:#db6d28; --verde2:#2ea043;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--texto);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--link);text-decoration:none}
+main{max-width:760px;margin:0 auto;padding:0 16px 3rem}
+h1,h2,h3,h4{color:var(--fuerte)}
+h2{font-size:1.1rem;margin:1.8rem 0 .7rem;padding-bottom:.35rem;border-bottom:1px solid var(--borde)}
+.cab{padding:1rem 0 .4rem}
+.cab h1{margin:0;font-size:1.35rem}
+.cab .meta{color:var(--tenue);font-size:.85rem}
+.demo{display:inline-block;background:var(--alerta);color:#000;font-weight:700;font-size:.75rem;padding:.1rem .45rem;border-radius:6px;margin-left:.4rem;vertical-align:middle}
+.aviso-legal{font-size:.8rem;color:var(--tenue);border:1px dashed var(--borde);border-radius:10px;padding:.5rem .8rem;margin:.6rem 0}
+.tarjeta{background:var(--panel);border:1px solid var(--borde);border-radius:12px;padding:1rem;margin-bottom:.8rem}
+.titular{font-size:1.1rem;font-weight:600;color:var(--fuerte);margin:0 0 .5rem}
+.sesgo{display:inline-block;font-size:.78rem;font-weight:700;text-transform:uppercase;padding:.15rem .5rem;border-radius:6px;background:var(--panel2);border:1px solid var(--borde)}
+.sesgo.risk-on{color:var(--sube)}.sesgo.risk-off{color:var(--baja)}.sesgo.mixto,.sesgo.neutral{color:var(--alerta)}
+.mueve{display:flex;gap:.7rem;align-items:flex-start}
+.fuego{flex:none;width:2.2rem;height:2.2rem;border-radius:10px;display:grid;place-items:center;font-weight:800;color:#000}
+.p5{background:var(--baja)}.p4{background:var(--naranja)}.p3{background:var(--alerta)}.p2{background:#6e7681}.p1{background:#484f58;color:var(--texto)}
+.mueve h3{margin:0;font-size:1rem}
+.mueve p{margin:.25rem 0 0;font-size:.92rem}
+.tenue{color:var(--tenue)}
+.dato h3{margin:0 0 .3rem;font-size:1rem}
+.dato .fila{display:flex;flex-wrap:wrap;gap:.4rem .9rem;font-size:.88rem;color:var(--tenue);margin-bottom:.4rem}
+.dato .fila b{color:var(--texto)}
+.sorpresas{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;margin:.5rem 0}
+.sorpresas div{background:var(--panel2);border-radius:8px;padding:.45rem .6rem;font-size:.85rem}
+.reac{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+.reac div{font-size:.85rem;border-left:3px solid var(--acento);padding-left:.5rem}
+.reac b{display:block;color:var(--fuerte);font-size:.78rem;text-transform:uppercase}
+.mercados{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:.5rem}
+.mercado{background:var(--panel);border:1px solid var(--borde);border-radius:10px;padding:.6rem .7rem}
+.mercado .n{font-size:.78rem;color:var(--tenue)}
+.mercado .p{font-size:1.05rem;font-weight:700;color:var(--fuerte);font-variant-numeric:tabular-nums}
+.mercado .v{font-size:.8rem;font-variant-numeric:tabular-nums}
+.sube{color:var(--sube)}.baja{color:var(--baja)}
+table{width:100%;border-collapse:collapse;font-size:.86rem}
+th,td{text-align:left;padding:.45rem .35rem;border-bottom:1px solid var(--borde);vertical-align:top}
+th{color:var(--tenue);font-weight:600;font-size:.78rem}
+.imp-High{color:var(--baja);font-weight:700}.imp-Medium{color:var(--alerta)}.imp-Low{color:var(--tenue)}
+.tabla-scroll{overflow-x:auto}
+.noticia{padding:.5rem 0;border-bottom:1px solid var(--borde);font-size:.92rem}
+.noticia .f{font-size:.75rem;color:var(--tenue)}
+ul.ruido{padding-left:1.1rem;margin:.3rem 0;font-size:.9rem;color:var(--tenue)}
+.fallos{font-size:.8rem;color:var(--alerta)}
+footer{margin-top:2rem;font-size:.8rem;color:var(--tenue);text-align:center}
+footer .arch a{margin:0 .25rem}
+@media (max-width:480px){.sorpresas,.reac{grid-template-columns:1fr}}
+
+/* --- Pestañas --- */
+.tabs{position:sticky;top:0;z-index:10;display:flex;gap:.5rem;padding:.6rem 16px;background:var(--bg);border-bottom:1px solid var(--borde);overflow-x:auto;white-space:nowrap;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:1 0 auto;padding:.6rem .9rem;border:0;border-radius:10px;background:var(--panel);color:var(--texto);font-weight:600;font-size:.95rem;cursor:pointer;white-space:nowrap}
+.tab.activo{background:var(--acento);color:#fff}
+@media (max-width:480px){.tab{font-size:.85rem;padding:.55rem .7rem}}
+
+/* --- Tendencia --- */
+.t-titulo{margin:1.2rem 0 .6rem;font-size:1.2rem;border:0;padding:0}
+.t-sub{margin:1rem 0 .5rem;font-size:1rem;color:var(--texto)}
+.t-lider{background:linear-gradient(135deg,#1f2a1f,var(--panel));border:1px solid var(--verde2);border-radius:12px;padding:1rem;margin-bottom:.9rem}
+.t-etq{font-size:.8rem;color:var(--sube);font-weight:600;text-transform:uppercase}
+.t-cab{display:flex;align-items:center;gap:.5rem;justify-content:space-between;flex-wrap:wrap}
+.t-cab img{width:28px;height:28px;border-radius:50%}
+.t-cab h3{margin:.3rem 0;flex:1}.t-cab small{color:var(--tenue);font-weight:400}
+.t-sube{color:var(--sube);font-weight:700;font-size:1.2rem;font-variant-numeric:tabular-nums}
+.t-baja{color:var(--baja);font-weight:700;font-size:1.2rem;font-variant-numeric:tabular-nums}
+.t-dato{font-size:.85rem;color:var(--tenue);margin:.3rem 0}
+.t-riesgo{font-size:.85rem;color:var(--alerta)}
+.t-nota{font-size:.8rem;color:var(--tenue);margin-top:-.3rem}
+.t-accion{background:var(--panel);border:1px solid var(--borde);border-radius:12px;padding:1rem;margin-bottom:.8rem}
+
+/* --- Lo que se habla --- */
+.x-estado{color:var(--tenue);font-size:.85rem}
+.x-titular{background:var(--panel);border:1px solid var(--borde);border-radius:12px;padding:1rem;margin-bottom:.8rem}
+.x-titular h3{margin:.5rem 0 0;line-height:1.35}
+.x-sent{font-size:.85rem;font-weight:600}
+.x-alertas{background:#3d1d1d;border:1px solid var(--baja);border-radius:12px;padding:.8rem 1rem;margin-bottom:.8rem}
+.x-alertas ul{margin:.4rem 0 0;padding-left:1.2rem}
+.x-tema{background:var(--panel);border:1px solid var(--borde);border-radius:12px;padding:1rem;margin-bottom:.8rem}
+.x-tema-cab{display:flex;justify-content:space-between;gap:.5rem;align-items:baseline}
+.x-tema h4{margin:0;font-size:1.05rem}
+.x-rel{color:var(--alerta);letter-spacing:1px;white-space:nowrap}
+.x-tipo{display:inline-block;font-size:.75rem;text-transform:uppercase;color:var(--tenue);margin:.3rem 0}
+.x-tema p{line-height:1.45;margin:.4rem 0}
+.x-cuentas{font-size:.85rem;color:var(--link)}
+
+/* --- Cripto --- */
+.c-resumen{color:var(--texto);line-height:1.45}
+.c-fg{font-size:.85rem;color:var(--tenue);margin-top:-.3rem}
+.c-activo{background:var(--panel);border:1px solid var(--borde);border-radius:12px;padding:1rem;margin-bottom:.9rem}
+.c-cab{display:flex;justify-content:space-between;align-items:baseline;gap:.5rem;flex-wrap:wrap}
+.c-cab h3{margin:0}.c-cab small{color:var(--tenue)}
+.c-precio{font-weight:600;font-variant-numeric:tabular-nums}
+.c-general{display:flex;align-items:center;gap:.5rem;margin:.6rem 0}
+.c-nota{font-size:1.8rem;font-weight:700}
+.c-fila{margin:.6rem 0}
+.c-fila-cab{display:flex;justify-content:space-between;font-size:.9rem}
+.c-barra{height:8px;background:var(--borde);border-radius:4px;overflow:hidden;margin:.3rem 0}
+.c-relleno{height:100%}
+.c-fila p{margin:.2rem 0;font-size:.88rem;color:var(--tenue)}
+.n1,.n2{color:var(--baja);background:var(--baja)}.n3,.n4{color:var(--naranja);background:var(--naranja)}
+.n5,.n6{color:var(--alerta);background:var(--alerta)}.n7,.n8{color:var(--sube);background:var(--sube)}.n9,.n10{color:var(--verde2);background:var(--verde2)}
+.c-nota.n1,.c-nota.n2,.c-nota.n3,.c-nota.n4,.c-nota.n5,.c-nota.n6,.c-nota.n7,.c-nota.n8,.c-nota.n9,.c-nota.n10{background:none}
+.c-niveles,.c-vigilar{font-size:.9rem;margin:.4rem 0}
+.c-nota-legal{font-size:.75rem;color:var(--tenue);text-align:center}
+/* --- Grids --- */
+.g-info{background:var(--panel);border:1px solid var(--borde);border-radius:12px;padding:.8rem 1rem;margin:1rem 0 .9rem}
+.g-info p{margin:.3rem 0}
+.g-info ul{margin:.3rem 0;padding-left:1.2rem;font-size:.9rem}
+.g-ver{display:inline-block;font-weight:700;padding:.25rem .7rem;border-radius:8px;border:1px solid;margin:.5rem 0}
+.g-ver.ABRIR{color:var(--sube)}.g-ver.CON_CUIDADO{color:var(--alerta)}.g-ver.NO_ABRIR{color:var(--baja)}
+.g-aviso{font-size:.85rem;color:var(--alerta);margin:.3rem 0}
+.g-par{table-layout:auto;margin:.4rem 0}
+.g-par th{width:45%;font-size:.86rem}
+.g-par td{font-weight:600;font-variant-numeric:tabular-nums}
+.g-cop{border:1px solid var(--borde);background:var(--panel2);color:var(--texto);border-radius:6px;padding:.2rem .5rem;margin-left:.4rem;cursor:pointer;font-size:.85rem}
+.g-barra{position:relative;height:88px;margin:.6rem 0 .2rem}
+.g-barra .pista{position:absolute;left:0;right:0;top:40px;height:10px;border-radius:5px;background:var(--borde)}
+.g-barra .rango{position:absolute;top:40px;height:10px;background:var(--acento)}
+.g-barra .zona{position:absolute;top:36px;width:3px;height:18px;margin-left:-1px;opacity:.9}
+.g-barra .zona.muro{background:var(--link)}.g-barra .zona.liq{background:var(--naranja)}
+.g-barra .m{position:absolute;top:32px;width:2px;height:26px;margin-left:-1px;background:var(--fuerte)}
+.g-barra .e{position:absolute;font-size:.7rem;transform:translateX(-50%);white-space:nowrap;color:var(--texto)}
+.g-barra .e.ar{top:12px}.g-barra .e.ab{top:62px}
+.g-barra .sl{color:var(--baja)}.g-barra .tp{color:var(--sube)}.g-barra .px{color:var(--fuerte);font-weight:700}
+.g-ley{font-size:.75rem;color:var(--tenue);margin:0 0 .5rem}
+.g-ley i{display:inline-block;width:9px;height:9px;border-radius:2px;margin:0 .25rem 0 .5rem}
+.g-bloque{border-top:1px solid var(--borde);margin-top:.7rem;padding-top:.5rem}
+.g-bloque h4{margin:.1rem 0 .3rem}.g-bloque h4 small{color:var(--tenue);font-weight:400}
+.g-sem .rango.ant{background:var(--tenue);opacity:.55;top:36px;height:18px;border-radius:3px}
+.g-sem .rango.proy{background:var(--link);opacity:.75}
+.g-sem .zona.muro{background:var(--naranja)}
+.g-sem .punto{position:absolute;top:38px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--fuerte);border:2px solid var(--panel)}
+.g-tabs{display:flex;gap:.4rem;margin:.9rem 0 .3rem;border-bottom:1px solid var(--borde)}
+.g-tab{border:1px solid var(--borde);border-bottom:none;background:var(--panel2);color:var(--tenue);border-radius:8px 8px 0 0;padding:.35rem .8rem;cursor:pointer;font-size:.9rem}
+.g-tab.activo{background:var(--panel);color:var(--texto);font-weight:600}
+.g-tab small{color:var(--tenue);font-weight:400}
+</style>
+<link rel="manifest" href="{{ prefijo }}manifest.json">
+<link rel="icon" href="{{ prefijo }}icono.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{{ prefijo }}icono.svg">
+<meta name="theme-color" content="#0d1117">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<script>
+  try {
+    if ("serviceWorker" in navigator && location.protocol === "https:") {
+      navigator.serviceWorker.register("{{ prefijo }}sw.js").catch(function () {});
+    }
+    window.addEventListener("load", function () {
+      function aviso() {
+        var b = document.getElementById("sin-conexion");
+        if (b) b.hidden = navigator.onLine;
+      }
+      window.addEventListener("online", aviso);
+      window.addEventListener("offline", aviso);
+      aviso();
+    });
+  } catch (e) {}
+</script>
+</head>
+<body>
+<div id="sin-conexion" hidden style="background:#3d2e00;color:#e3b341;text-align:center;padding:.5rem;font-size:.85rem">Sin conexión: mostrando el último informe guardado ({{ generado }}).</div>
+
+<nav class="tabs" role="tablist">
+  <button class="tab activo" data-tab="noticias" role="tab">📰 Noticias</button>
+  <button class="tab" data-tab="x" role="tab">🗣️ Lo que se habla</button>
+  <button class="tab" data-tab="cripto" role="tab">₿ Cripto</button>
+  <button class="tab" data-tab="tendencia" role="tab">📈 Tendencia</button>
+  <button class="tab" data-tab="grids" role="tab">🧮 Grids</button>
+</nav>
+
+<main>
+<header class="cab">
+  <h1>📡 Radar Macro{% if demo %}<span class="demo">DEMO</span>{% endif %}</h1>
+  <div class="meta">{{ fecha }} · generado {{ generado }} (Montevideo)</div>
+</header>
+<p class="aviso-legal">Herramienta de análisis informativo, no recomendación de inversión.</p>
+
+<!-- ===================== NOTICIAS ===================== -->
+<section id="tab-noticias" class="panel">
+
+  {% if analisis %}
+  <div class="tarjeta">
+    <p class="titular">{{ analisis.titular }}</p>
+    {% if analisis.sesgo %}<span class="sesgo {{ analisis.sesgo }}">Sesgo: {{ analisis.sesgo }}</span>{% endif %}
+    <p>{{ analisis.resumen }}</p>
+  </div>
+
+  <h2>🔥 Lo que mueve el mercado</h2>
+  {% for m in analisis.mueve_mercado|sort(attribute='puntaje', reverse=true) %}
+  <div class="tarjeta mueve">
+    <div class="fuego p{{ m.puntaje }}">{{ m.puntaje }}</div>
+    <div>
+      <h3>{{ m.tema }}</h3>
+      <p>{{ m.por_que }}</p>
+      {% if m.activos %}<p class="tenue">↳ {{ m.activos }}</p>{% endif %}
+    </div>
+  </div>
+  {% endfor %}
+
+  {% if analisis.datos_clave %}
+  <h2>🎯 Datos clave: qué espera el mercado</h2>
+  {% for d in analisis.datos_clave %}
+  <div class="tarjeta dato">
+    <h3>{{ d.evento }}</h3>
+    <div class="fila"><span>🕒 <b>{{ d.cuando }}</b></span><span>Consenso <b>{{ d.consenso }}</b></span><span>Previo <b>{{ d.previo }}</b></span></div>
+    <p>{{ d.espera_mercado }}</p>
+    <div class="sorpresas">
+      <div>⬆️ Sorpresa al alza: <b>{{ d.sorpresa_alza }}</b></div>
+      <div>⬇️ Sorpresa a la baja: <b>{{ d.sorpresa_baja }}</b></div>
+    </div>
+    {% if d.reaccion %}
+    <div class="reac">
+      <div><b>💵 Dólar</b>{{ d.reaccion.dolar }}</div>
+      <div><b>📉 Bonos</b>{{ d.reaccion.bonos }}</div>
+      <div><b>💻 Nasdaq</b>{{ d.reaccion.nasdaq }}</div>
+      <div><b>₿ Bitcoin</b>{{ d.reaccion.bitcoin }}</div>
+    </div>
+    {% endif %}
+  </div>
+  {% endfor %}
+  {% endif %}
+
+  {% if analisis.ruido %}
+  <h2>🔇 Ruido</h2>
+  <ul class="ruido">{% for r in analisis.ruido %}<li>{{ r }}</li>{% endfor %}</ul>
+  {% endif %}
+  {% else %}
+  <div class="tarjeta"><p class="titular">Análisis de Claude no disponible hoy.</p><p class="tenue">Abajo están los datos crudos.</p></div>
+  {% endif %}
+
+  <h2>📊 Mercados</h2>
+  {% if mercados %}
+  <div class="mercados">
+    {% for m in mercados %}
+    <div class="mercado">
+      <div class="n">{{ m.nombre }}</div>
+      <div class="p">{{ "{:,.2f}".format(m.precio) if m.precio >= 10 else "{:,.4f}".format(m.precio) }}</div>
+      <div class="v"><span class="{{ 'sube' if m.var_1d >= 0 else 'baja' }}">{{ "%+.2f"|format(m.var_1d) }}%</span> <span class="tenue">· sem {{ "%+.1f"|format(m.var_semana) }}%</span></div>
+    </div>
+    {% endfor %}
+  </div>
+  {% else %}<p class="tenue">Sin datos de mercado.</p>{% endif %}
+
+  <h2>🗓️ Calendario económico</h2>
+  {% if calendario %}
+  <div class="tabla-scroll"><table>
+    <tr><th>Cuándo</th><th>País</th><th>Evento</th><th>Cons.</th><th>Prev.</th></tr>
+    {% for e in calendario %}
+    <tr><td>{{ e.dia }} {{ e.hora }}</td><td>{{ e.pais }}</td><td class="imp-{{ e.impacto }}">{{ e.evento }}</td><td>{{ e.consenso }}</td><td>{{ e.previo }}</td></tr>
+    {% endfor %}
+  </table></div>
+  {% else %}<p class="tenue">Sin eventos relevantes hoy y mañana (o el calendario no respondió).</p>{% endif %}
+
+  <h2>📰 Noticias</h2>
+  {% for n in noticias[:40] %}
+  <div class="noticia"><div class="f">{{ n.fuente }} · {{ n.hora }}</div><a href="{{ n.link }}" target="_blank" rel="noopener">{{ n.titulo }}</a></div>
+  {% else %}<p class="tenue">Sin noticias en la ventana.</p>{% endfor %}
+
+  {% if fallos %}
+  <h2>⚠️ Fuentes con problemas</h2>
+  <ul class="fallos">{% for f in fallos %}<li>{{ f }}</li>{% endfor %}</ul>
+  {% endif %}
+</section>
+
+<!-- ===================== LO QUE SE HABLA ===================== -->
+<section id="tab-x" class="panel" hidden>
+  {% if x and x.resumen %}
+  {% set R = x.resumen %}
+  {% set SENT = {'alcista': '🟢 Alcista', 'bajista': '🔴 Bajista', 'neutral': '⚪ Neutral', 'mixto': '🟡 Mixto'} %}
+  <p class="x-estado">🕒 Generado el {{ x_generado }} (Montevideo) · {{ x.publicaciones_leidas }} publicaciones{% if x.telegram is defined %} ({{ x.telegram }} de Telegram en {{ x.ventana_horas }} h + {{ x.blogs }} de blogs){% endif %}{% if demo %} · DEMO{% endif %}</p>
+  <div class="x-titular">
+    <span class="x-sent">{{ SENT.get(R.sentimiento, R.sentimiento) }}</span>
+    <h3>{{ R.titular }}</h3>
+  </div>
+  {% if R.alertas %}
+  <div class="x-alertas"><b>⚠️ Alertas</b><ul>{% for a in R.alertas %}<li>{{ a }}</li>{% endfor %}</ul></div>
+  {% endif %}
+  {% for t in R.temas or [] %}
+  {% set n = [[(t.relevancia or 1)|int, 1]|max, 5]|min %}
+  <article class="x-tema">
+    <div class="x-tema-cab">
+      <h4>{{ t.titulo }}</h4>
+      <span class="x-rel">{{ "●" * n }}{{ "○" * (5 - n) }}</span>
+    </div>
+    <span class="x-tipo">{{ t.tipo }}</span>
+    <p>{{ t.resumen }}</p>
+    <p class="x-impacto"><b>Impacto:</b> {{ t.impacto }}</p>
+    <p class="x-cuentas">{{ (t.fuentes or []) | join(" · ") }}</p>
+  </article>
+  {% endfor %}
+  {% else %}
+  <p class="tenue">No disponible hoy.</p>
+  {% endif %}
+</section>
+
+<!-- ===================== CRIPTO ===================== -->
+<section id="tab-cripto" class="panel" hidden>
+  {% if cripto %}
+  <p class="c-resumen">{{ cripto.resumen_dia }}</p>
+  {% if datos_cripto and datos_cripto.fear_greed and datos_cripto.fear_greed.hoy is defined %}
+  <p class="c-fg">Fear &amp; Greed: <b>{{ datos_cripto.fear_greed.hoy }}</b> ({{ datos_cripto.fear_greed.clasificacion }}) · hace 7 días: {{ datos_cripto.fear_greed.hace_7d }}</p>
+  {% endif %}
+  {% for sym, a in cripto.activos.items() %}
+  {% set t = datos_cripto.activos[sym].tecnico if datos_cripto and datos_cripto.activos and sym in datos_cripto.activos else {} %}
+  <article class="c-activo">
+    <div class="c-cab">
+      {% set dA = datos_cripto.activos[sym] if datos_cripto and datos_cripto.activos and sym in datos_cripto.activos else {} %}
+      <h3>{{ dA.nombre or {'BTC':'Bitcoin','ETH':'Ethereum','HYPE':'Hyperliquid'}.get(sym, sym) }} <small>{{ sym }}{% if dA.sector %} · sector {{ dA.sector }}{% endif %}</small></h3>
+      <div class="c-precio">
+        ${{ t.precio|usd if t.precio else "—" }}
+        {% if t['var_24h_%'] is not none and t['var_24h_%'] is defined %}
+        <span class="{{ 'sube' if t['var_24h_%'] >= 0 else 'baja' }}">{{ "%+.2f"|format(t['var_24h_%']) }}%</span>
+        {% endif %}
+      </div>
+    </div>
+    <div class="c-general">
+      <span class="c-nota n{{ a.general|round|int }}">{{ a.general }}</span>
+      <span>/10 · sesgo <b>{{ a.sesgo }}</b></span>
+    </div>
+    {% for clave, etiqueta in [('fundamental','Fundamental'),('tecnico','Técnico'),('sentimiento','Sentimiento')] %}
+    <div class="c-fila">
+      <div class="c-fila-cab"><span>{{ etiqueta }}</span><b>{{ a[clave].puntaje }}/10</b></div>
+      <div class="c-barra"><div class="c-relleno n{{ a[clave].puntaje }}" style="width: {{ a[clave].puntaje * 10 }}%"></div></div>
+      <p>{{ a[clave].porque }}</p>
+    </div>
+    {% endfor %}
+    {% if a.niveles %}<p class="c-niveles">🟢 Soporte: <b>{{ a.niveles.soporte }}</b> · 🔴 Resistencia: <b>{{ a.niveles.resistencia }}</b></p>{% endif %}
+    <p class="c-vigilar">👀 {{ a.vigilar }}</p>
+    {% set oc = (datos_cripto.onchain or {}).get(sym) if datos_cripto and datos_cripto.onchain is mapping else none %}
+    {% set dv = (datos_cripto.derivados or {}).get(sym) if datos_cripto and datos_cripto.derivados is mapping else none %}
+    {% set sc = (datos_cripto.sectores or {}).get(dA.sector) if dA.sector and datos_cripto.sectores is mapping else none %}
+    {% if oc or dv or sc %}<p class="t-dato">
+      {% if oc and oc.tvl_usd %}TVL ${{ "{:,.0f}".format(oc.tvl_usd / 1e6) }} M ({{ "%+.1f"|format(oc['tvl_var_30d_%']) }}% 30 d) · {% endif %}
+      {% if oc and oc.fees_24h_usd is not none and oc.fees_24h_usd is defined %}Fees red 24 h ${{ "{:,.0f}".format(oc.fees_24h_usd) }}{% if oc.ingresos_24h_usd %} (ingresos ${{ "{:,.0f}".format(oc.ingresos_24h_usd) }}){% endif %} · {% endif %}
+      {% if oc and oc.fees_ecosistema_24h_usd %}Fees ecosistema 24 h ${{ "{:,.0f}".format(oc.fees_ecosistema_24h_usd) }} · {% endif %}
+      {% if oc and oc.commits_4sem is defined %}Commits 4 sem.: {{ oc.commits_4sem }} (antes {{ oc.commits_4sem_previas }}) · {% endif %}
+      {% if dv and dv['funding_anual_%'] is defined %}Funding anual {{ "%+.1f"|format(dv['funding_anual_%']) }}% · OI ${{ "{:,.0f}".format(dv.open_interest_usd / 1e6) }} M{% if dv.fuente and dv.fuente != 'Hyperliquid' %} ({{ dv.fuente }}){% endif %}{% endif %}
+      {% if sc and sc['cambio_24h_%'] is not none %} · Sector {{ dA.sector }}: <span class="{{ 'sube' if sc['cambio_24h_%'] >= 0 else 'baja' }}">{{ "%+.1f"|format(sc['cambio_24h_%']) }}%</span> 24 h{% endif %}
+      {% if dA.fuente_velas and dA.fuente_velas != 'Hyperliquid' %} · Velas: {{ dA.fuente_velas }} (respaldo){% endif %}
+    </p>{% endif %}
+  </article>
+  {% endfor %}
+  <p class="c-nota-legal">Puntajes orientativos generados con datos públicos. No es recomendación de inversión.</p>
+  {% else %}
+  <p class="tenue">No disponible hoy.</p>
+  {% endif %}
+</section>
+
+<!-- ===================== TENDENCIA ===================== -->
+<section id="tab-tendencia" class="panel" hidden>
+  <h2 class="t-titulo">🪙 Cripto en tendencia</h2>
+
+  {% if datos_tend.lider %}
+  {% set L = datos_tend.lider %}
+  <article class="t-lider">
+    <div class="t-etq">🏆 Líder de las últimas 24 h</div>
+    <div class="t-cab">
+      {% if L.imagen %}<img src="{{ L.imagen }}" alt="" loading="lazy">{% endif %}
+      <h3>{{ L.nombre }} <small>{{ L.simbolo }}</small></h3>
+      <span class="{{ 't-sube' if L['var_24h_%'] >= 0 else 't-baja' }}">{{ "%+.2f"|format(L['var_24h_%']) }}%</span>
+    </div>
+    <p class="t-dato">Precio ${{ L.precio|usd }} · 7 d {{ "%+.1f"|format(L['var_7d_%']) }}% · Cap ${{ "{:,.0f}".format(L.cap/1e6) }} M · Vol ${{ "{:,.0f}".format(L.volumen/1e6) }} M</p>
+    {% if tendencia and tendencia.lider %}<p>{{ tendencia.lider.porque }}</p>{% if tendencia.lider.riesgo %}<p class="t-riesgo">⚠️ {{ tendencia.lider.riesgo }}</p>{% endif %}{% endif %}
+  </article>
+  {% else %}<p class="tenue">Líder: no disponible hoy.</p>{% endif %}
+
+  <h3 class="t-sub">🥇 Top 3: fundamentos + técnico + percepción</h3>
+  {% if tendencia and tendencia.top3 %}
+  {% for c in tendencia.top3 %}
+  <article class="c-activo">
+    <div class="c-cab">
+      <h3>{{ loop.index }}. {{ c.mercado.nombre }} <small>{{ c.mercado.simbolo }}</small></h3>
+      <span class="c-nota n{{ c.general|round|int }}">{{ c.general }}</span>
+    </div>
+    <p class="t-dato">${{ c.mercado.precio|usd }} · 24 h {{ "%+.2f"|format(c.mercado['var_24h_%']) }}% · 7 d {{ "%+.1f"|format(c.mercado['var_7d_%']) }}%{% if c.mercado.en_trending %} · 🔥 trending{% endif %}</p>
+    {% for clave, etiqueta in [('fundamental','Fundamental'),('tecnico','Técnico'),('percepcion','Percepción del público')] %}
+    <div class="c-fila">
+      <div class="c-fila-cab"><span>{{ etiqueta }}</span><b>{{ c[clave].puntaje }}/10</b></div>
+      <div class="c-barra"><div class="c-relleno n{{ c[clave].puntaje }}" style="width: {{ c[clave].puntaje * 10 }}%"></div></div>
+      <p>{{ c[clave].porque }}</p>
+    </div>
+    {% endfor %}
+    <p class="c-vigilar">{{ c.resumen }}</p>
+  </article>
+  {% endfor %}
+  {% else %}<p class="tenue">Top 3: no disponible hoy.</p>{% endif %}
+
+  <h2 class="t-titulo">📊 Acciones: top 3 de la última sesión</h2>
+  <p class="t-nota">Bolsa de EE. UU. · empresas de más de US$2.000 M · datos de la última sesión cerrada</p>
+  {% if datos_tend.acciones %}
+  {% for a in datos_tend.acciones %}
+  {% set exp = (tendencia.acciones | selectattr('ticker','equalto',a.ticker) | list | first) if tendencia and tendencia.acciones else none %}
+  <article class="t-accion">
+    <div class="t-cab">
+      <h3>{{ loop.index }}. {{ a.ticker }} <small>{{ a.empresa }}</small></h3>
+      <span class="t-sube">{{ "%+.2f"|format(a['var_%']) }}%</span>
+    </div>
+    <p class="t-dato">${{ "{:,.2f}".format(a.precio) }} · Cap ${{ "{:,.1f}".format(a.cap/1e9) }} B{% if a.sector %} · {{ a.sector }}{% endif %}</p>
+    {% if exp %}<p>{{ exp.porque }}</p>{% endif %}
+  </article>
+  {% endfor %}
+  {% else %}<p class="tenue">No disponible hoy.</p>{% endif %}
+
+  <p class="c-nota-legal">Que algo haya subido fuerte no significa que siga subiendo. No es recomendación de inversión.</p>
+</section>
+
+<!-- ===================== GRIDS ===================== -->
+<section id="tab-grids" class="panel" hidden>
+  {% macro copiable(v) %}{{ v|usd }}<button class="g-cop" type="button" data-copiar="{{ v }}" aria-label="Copiar {{ v }}">📋</button>{% endmacro %}
+  {% macro zonas(xs) %}{% for z in xs or [] %}${{ z.precio|usd }}{% if not loop.last %} / {% endif %}{% else %}sin dato{% endfor %}{% endmacro %}
+  {% macro tabla_grid(g, m, clave) %}{% set b = g.barra %}{% set neutral = g.tipo == 'FUTURES_NEUTRAL' %}
+  {% if clave == 'semanal' %}<span class="g-ver {{ g.veredicto }}">{{ {'ABRIR':'✅ Abrir','CON_CUIDADO':'⚠️ Abrir con cuidado','NO_ABRIR':'❌ No abrir esta semana'}[g.veredicto] }}</span>{% endif %}
+  {% if g.avisos %}<p class="g-aviso">🔧 Ajustado automáticamente: {{ g.avisos|join(' · ') }}.</p>{% endif %}
+  <table class="g-par">
+    <tr><th>Tipo</th><td>{{ {'SPOT':'Spot grid','FUTURES_NEUTRAL':'Futures Neutral','FUTURES_LONG':'Futures Long','FUTURES_SHORT':'Futures Short'}[g.tipo] }}</td></tr>
+    <tr><th>Rango inferior</th><td>{{ copiable(g.inferior) }}</td></tr>
+    <tr><th>Rango superior</th><td>{{ copiable(g.superior) }}</td></tr>
+    <tr><th>Grids</th><td>{{ g.grids }}<button class="g-cop" type="button" data-copiar="{{ g.grids }}" aria-label="Copiar grids">📋</button></td></tr>
+    <tr><th>Modo</th><td>{{ g.modo }}</td></tr>
+    <tr><th>{{ 'Stop inferior' if neutral else 'Stop loss' }}</th><td>{{ copiable(g.stop_loss) }}</td></tr>
+    <tr><th>{{ 'Stop superior' if neutral else 'Take profit' }}</th><td>{% if g.take_profit %}{{ copiable(g.take_profit) }}{% else %}—{% endif %}</td></tr>
+    <tr><th>Apalancamiento máx.</th><td>{{ g.apalancamiento }}</td></tr>
+    <tr><th>Duración</th><td>{{ g.duracion }}</td></tr>
+  </table>
+  <p class="t-dato">Ganancia neta por grid: <b>{{ "%.2f"|format(g.neta_min) }}%{% if g.neta_max - g.neta_min >= 0.01 %} a {{ "%.2f"|format(g.neta_max) }}%{% endif %}</b> · Distancia al SL: <b>{{ "%+.1f"|format(g.dist_sl) }}%</b> · Pérdida máx. si toca el stop: <b>−{{ g.perdida_max }}%</b> del capital (estimada, sin contar deslizamiento)</p>
+  {% if g.prob %}<p class="t-dato">🎲 Probabilidad en {{ g.prob.horas }} h ({% if g.prob.fuente == 'Deribit' %}opciones de Deribit{% else %}estimada con volatilidad histórica, no es de mercado: {{ m.probabilidades.motivo }}{% endif %}): tocar el rango inferior <b>{{ g.prob.tocar_inferior|pct }}%</b> · superior <b>{{ g.prob.tocar_superior|pct }}%</b> · {{ 'stop inferior' if neutral else 'stop loss' }} <b>{{ g.prob.tocar_sl|pct }}%</b>{% if g.prob.tocar_tp is not none %} · {{ 'stop superior' if neutral else 'take profit' }} <b>{{ g.prob.tocar_tp|pct }}%</b>{% endif %} · quedarse en el rango: al menos <b>{{ [g.prob.quedarse_minimo, 99]|min|pct }}%</b></p>
+  {% if clave == 'diario' %}<p class="t-dato">Movimiento esperado 24 h: ±{{ "%.1f"|format(m.probabilidades.horizontes['24']['sigma_%']) }}% · 72 h: ±{{ "%.1f"|format(m.probabilidades.horizontes['72']['sigma_%']) }}%</p>{% endif %}{% endif %}
+  <div class="g-barra" role="img" aria-label="Stop {{ g.stop_loss }}, rango {{ g.inferior }} a {{ g.superior }}, precio {{ m.indicadores.precio }}">
+    <div class="pista"></div><div class="rango" style="left:{{ b.inf }}%;width:{{ b.sup - b.inf }}%"></div>
+    {% for z in b.zonas %}<div class="zona {{ z.tipo }}" style="left:{{ z.pos }}%" title="{{ z.precio|usd }}"></div>{% endfor %}
+    <div class="m" style="left:{{ b.precio }}%"></div>
+    <span class="e ar px" style="left:{{ b.precio }}%">Precio</span>
+    <span class="e ab" style="left:{{ [b.inf, 20]|max }}%">Inf.</span><span class="e ab" style="left:{{ [b.sup, 80]|min }}%">Sup.</span>
+    <div class="m" style="left:{{ b.sl }}%;background:var(--baja)"></div><span class="e ar sl" style="left:{{ b.sl }}%">SL</span>
+    {% if b.tp is not none %}<div class="m" style="left:{{ b.tp }}%;background:var({{ '--baja' if neutral else '--sube' }})"></div><span class="e ar {{ 'sl' if neutral else 'tp' }}" style="left:{{ b.tp }}%">{{ 'SL' if neutral else 'TP' }}</span>{% endif %}
+  </div>
+  <p class="g-ley"><i style="background:var(--acento)"></i>rango<i style="background:var(--link)"></i>muro del libro<i style="background:var(--naranja)"></i>liquidaciones</p>
+  <p class="c-vigilar">🚪 Cerrar si: {{ g.cerrar_si }}</p>
+  {% endmacro %}
+  <p class="aviso-legal">Herramienta informativa. Los grids pierden en tendencias fuertes. No es recomendación de inversión.</p>
+  {% if grids %}
+  {% set D = grids.datos %}{% set A = grids.analisis %}
+  <div class="g-info">
+    {% if A.contexto %}<p>{{ A.contexto }}</p>{% endif %}
+    <p><b>🔔 {% if D.apertura_ny %}Apertura NY hoy: {{ D.apertura_ny }} (Montevideo){% else %}Nueva York no abre hoy (fin de semana){% endif %}</b>{% if D.macro and D.macro.feriado_eeuu %} · ⚠️ feriado en EE. UU.: confirmá si la bolsa abre{% endif %}</p>
+    {% if D.macro is none %}<p class="g-aviso">⚠️ Calendario no disponible: revisá los eventos macro antes de abrir.</p>
+    {% elif D.macro.eventos %}<p>🗓️ Eventos de alto impacto hoy:</p>
+    <ul>{% for e in D.macro.eventos %}<li><b>{{ e.hora }}</b> {{ e.pais }} · {{ e.evento }} (cons. {{ e.consenso }}, prev. {{ e.previo }}){% if e.ya_paso %} · ya salió{% endif %}</li>{% endfor %}</ul>
+    {% else %}<p>🗓️ Sin eventos de alto impacto hoy.</p>{% endif %}
+    {% if D.fear_greed %}<p class="t-dato">Fear &amp; Greed: {{ D.fear_greed.hoy }} ({{ D.fear_greed.clasificacion }})</p>{% endif %}
+    <p class="t-dato">🕒 Generado: {{ grids.generado }}{% if grids.fecha %} ({{ grids.fecha }}){% endif %}{% if grids.origen == 'informe' %} · Se actualiza a las 11:35{% endif %} · Para recalcular: doble clic en generar_grids.bat</p>
+  </div>
+  {% if A.error %}<p class="g-aviso">⚠️ Claude no pudo revisar los grids hoy: se muestran los cálculos de Python.</p>{% endif %}
+  {% for sym, m in D.monedas.items() %}
+  {% set g = A.monedas.get(sym) %}
+  <article class="c-activo">
+  {% if m.error or not g %}
+    <h3>{{ m.nombre }} <small>{{ sym }}</small></h3><p class="tenue">No disponible.</p>
+  {% else %}
+    {% set i = m.indicadores %}{% set b = g.barra %}{% set dv = m.derivados %}{% set L = m.liquidez %}
+    {% set neutral = g.tipo == 'FUTURES_NEUTRAL' %}
+    <div class="c-cab">
+      <h3>{{ m.nombre }} <small>{{ sym }}{% if m.sector %} · sector {{ m.sector }}{% endif %}{% if m.lev_max %} · máx. {{ m.lev_max }}x{% endif %}</small></h3>
+      <div class="c-precio">${{ i.precio|usd }} <span class="{{ 'sube' if i['var_24h_%'] >= 0 else 'baja' }}">{{ "%+.2f"|format(i['var_24h_%']) }}%</span></div>
+    </div>
+    <span class="g-ver {{ g.veredicto }}">{{ {'ABRIR':'✅ Abrir','CON_CUIDADO':'⚠️ Abrir con cuidado','NO_ABRIR':'❌ No abrir hoy'}[g.veredicto] }}</span>
+    {% if m.mercados.spot == false %}<p class="g-aviso">Grid solo disponible en Futures.</p>{% endif %}
+    {% set s = m.semana %}{% set P = (A.proyeccion or {}).get(sym) %}{% set g2 = (A.semanal or {}).get(sym) %}
+
+    {% if s %}<div class="g-bloque">
+      <h4>📅 Semana anterior <small>{{ s.fechas }}</small></h4>
+      <p class="t-dato">Mín. <b>${{ s.minimo|usd }}</b> · Máx. <b>${{ s.maximo|usd }}</b> · Apertura ${{ s.apertura|usd }} · Cierre ${{ s.cierre|usd }}</p>
+      <p class="t-dato">Rango <b>{{ "%.1f"|format(s['rango_%']) }}%</b> · Subida máx. <b class="sube">{{ "%+.1f"|format(s['subida_%']) }}%</b> · Caída máx. <b class="baja">{{ "%+.1f"|format(s['caida_%']) }}%</b> · Cambio <b class="{{ 'sube' if s['cambio_%'] >= 0 else 'baja' }}">{{ "%+.1f"|format(s['cambio_%']) }}%</b>{% if s.lateral %} · semana lateral{% endif %}</p>
+      <p class="t-dato">Hoy: {% if s.posicion.estado == 'dentro' %}<b>{{ "%.0f"|format(s.posicion.pct) }}%</b> dentro del rango (0 % = mínimo, 100 % = máximo){% elif s.posicion.estado == 'arriba' %}<b class="sube">rompió por arriba ({{ "%+.1f"|format(s.posicion.pct) }}% sobre el máximo)</b>: el máximo pasa a ser soporte{% else %}<b class="baja">rompió por abajo ({{ "%+.1f"|format(s.posicion.pct) }}% bajo el mínimo)</b>: el mínimo pasa a ser resistencia{% endif %}</p>
+      <p class="t-dato">Promedio {{ s.semanas_prom }} semanas: rango {{ "%.1f"|format(s.prom['rango_%']) }}% · subida {{ "%+.1f"|format(s.prom['subida_%']) }}% · caída {{ "%+.1f"|format(s.prom['caida_%']) }}% → {% if s.comparacion == 'más movida' %}<b>↑ más movida</b> que lo normal{% elif s.comparacion == 'más tranquila' %}<b>↓ más tranquila</b> que lo normal{% else %}normal{% endif %} · Velas: {{ s.fuente }}</p>
+    </div>{% endif %}
+
+    {% if P %}{% set E = P.estimaciones %}<div class="g-bloque">
+      <h4>🔮 Próxima semana</h4>
+      <p>Rango probable: <b>${{ P.inferior|usd }} – ${{ P.superior|usd }}</b> (±{{ "%.1f"|format(P['mas_menos_%']) }}%) · Sesgo <b class="{{ {'alcista':'sube','bajista':'baja'}.get(P.sesgo, '') }}">{{ P.sesgo }}</b> · ≈ {{ P['prob_%'] }}% de probabilidad{% if P.de_claude %} · ajustado por Claude{% endif %}</p>
+      <p class="t-dato">Histórica (mediana 8 sem.): {% if E.historica %}${{ E.historica.inferior|usd }} – ${{ E.historica.superior|usd }} (±{{ "%.1f"|format(E.historica['mas_menos_%']) }}%){% else %}sin dato{% endif %}
+        · Vol. realizada 30 d: ${{ E.realizada.inferior|usd }} – ${{ E.realizada.superior|usd }} (±{{ "%.1f"|format(E.realizada['mas_menos_%']) }}%)
+        · Implícita (DVOL): {% if E.implicita %}${{ E.implicita.inferior|usd }} – ${{ E.implicita.superior|usd }} (±{{ "%.1f"|format(E.implicita['mas_menos_%']) }}%, DVOL {{ "%.0f"|format(E.implicita.dvol) }}){% else %}<b>sin volatilidad implícita</b> (Deribit no tiene DVOL de {{ sym }}){% endif %}</p>
+      <p class="t-dato">Sesgo calculado: {{ P.motivo_sesgo }}.</p>
+      {% for lado, xs in P.coincidencias.items() if xs %}<p class="t-dato">🧱 Borde {{ lado }} cerca de: {% for x in xs %}{{ x.tipo }} (${{ x.precio|usd }}){% if not loop.last %}, {% endif %}{% endfor %} → puede actuar como {{ 'soporte' if lado == 'inferior' else 'resistencia' }}.</p>{% endfor %}
+      {% if P.comentario %}<p><b>Claude:</b> {{ P.comentario }}</p>{% endif %}
+      {% if P.avisos %}<p class="g-aviso">🔧 {{ P.avisos|join(' · ') }}: se muestra el rango calculado.</p>{% endif %}
+      {% set w = P.barra %}{% if w %}
+      <div class="g-barra g-sem" role="img" aria-label="Semana anterior {{ s.minimo if s else '' }} a {{ s.maximo if s else '' }}, proyección {{ P.inferior }} a {{ P.superior }}, precio {{ i.precio }}">
+        <div class="pista"></div>
+        {% if w.s_min is not none %}<div class="rango ant" style="left:{{ w.s_min }}%;width:{{ w.s_max - w.s_min }}%"></div>{% endif %}
+        <div class="rango proy" style="left:{{ w.p_inf }}%;width:{{ w.p_sup - w.p_inf }}%"></div>
+        {% for z in w.muros %}<div class="zona muro" style="left:{{ z.pos }}%" title="{{ z.precio|usd }}"></div>{% endfor %}
+        <div class="punto" style="left:{{ w.precio }}%"></div><span class="e ar px" style="left:{{ w.precio }}%">Precio</span>
+        {% if w.s_min is not none %}<span class="e ab" style="left:{{ [w.s_min, 8]|max }}%">Mín. sem.</span><span class="e ab" style="left:{{ [w.s_max, 92]|min }}%">Máx. sem.</span>{% endif %}
+      </div>
+      <p class="g-ley"><i style="background:var(--tenue)"></i>semana anterior<i style="background:var(--link)"></i>proyección<i style="background:var(--fuerte);border-radius:50%"></i>precio<i style="background:var(--naranja)"></i>muro del libro</p>
+      {% endif %}
+    </div>{% endif %}
+
+
+    <div class="g-tabs" role="tablist">
+      <button class="g-tab activo" type="button" data-g="diario">Grid diario <small>{{ g.duracion }}</small></button>
+      {% if g2 %}<button class="g-tab" type="button" data-g="semanal">Grid semanal <small>7 días</small></button>{% endif %}
+    </div>
+    <div class="g-panel" data-g="diario">{{ tabla_grid(g, m, 'diario') }}</div>
+    {% if g2 %}<div class="g-panel" data-g="semanal" hidden>{{ tabla_grid(g2, m, 'semanal') }}</div>{% endif %}
+
+    {% set mu = L.muros or {} %}
+    <p class="t-dato">Liquidez arriba (estimado): muros {{ zonas(mu.arriba) }} · liquidaciones {{ zonas(L.liquidaciones.arriba) }}</p>
+    <p class="t-dato">Liquidez abajo (estimado): muros {{ zonas(mu.abajo) }} · liquidaciones {{ zonas(L.liquidaciones.abajo) }}</p>
+    <p class="t-dato">{% if L.muros %}El libro de Binance cubre −{{ L.muros['cobertura_%'].abajo }}% / +{{ L.muros['cobertura_%'].arriba }}%. {% endif %}<a href="https://www.coinglass.com/pro/futures/LiquidationHeatMap" target="_blank" rel="noopener">Verificar en CoinGlass ↗</a></p>
+    <p class="t-dato">Régimen: {{ m.regimen|replace('_', ' ') }} · ADX 4h {{ "%.1f"|format(i.adx_4h) }} · ATR 1d ${{ i.atr_1d|usd }} ({{ "%.1f"|format(i.atr_1d / i.precio * 100) }}%) · Funding {% if dv['funding_%'] is defined %}{{ "%+.4f"|format(dv['funding_%']) }}%{% else %}sin dato{% endif %} · Long/short {% if dv.ls_cuentas is defined %}{{ "%.2f"|format(dv.ls_cuentas) }}{% else %}sin dato{% endif %}{% if not m.fuentes %} · Velas: {{ m.fuente }}{% endif %}</p>
+    {% if m.fuentes %}{% set F = m.fuentes %}<p class="t-dato">Fuentes: velas {{ F.velas }} · semana {{ F.semana }} · derivados {{ F.derivados }} · libro {{ F.libro }} · {{ F.volatilidad_implicita }}</p>
+    {% if 'respaldo' in (F.values()|join(' ')) %}<p class="g-aviso">ℹ️ Binance no tiene algunos datos de {{ sym }}: se usó Hyperliquid como respaldo (marcado arriba). Sin historia de OI ni ratios long/short.</p>{% endif %}{% endif %}
+    {% set S = (D.sectores or {}).get(m.sector) if m.sector else none %}{% if S %}<p class="t-dato">🧠 Sector {{ m.sector }}{% if S.categoria %} ({{ S.categoria }}, CoinGecko){% endif %}: {% if S['cambio_24h_%'] is not none %}<b class="{{ 'sube' if S['cambio_24h_%'] >= 0 else 'baja' }}">{{ "%+.1f"|format(S['cambio_24h_%']) }}%</b> en 24 h{% else %}sin dato{% endif %} · {{ S.titulares_hoy|length }} titular(es) del sector hoy</p>{% endif %}
+    {% for clave, x in (('diario', g), ('semanal', g2)) if x %}<div class="g-panel" data-g="{{ clave }}"{% if clave == 'semanal' %} hidden{% endif %}>
+      {% if x.porque %}<p><b>Por qué{% if g2 %} ({{ clave }}){% endif %}:</b> {{ x.porque }}</p>{% endif %}
+      {% if x.riesgos %}<p><b>Riesgos:</b></p><ul class="ruido">{% for r in x.riesgos %}<li>{{ r }}</li>{% endfor %}</ul>{% endif %}
+    </div>{% endfor %}
+  {% endif %}
+  </article>
+  {% endfor %}
+  <p class="c-nota-legal">La proyección es estadística (≈ 68 % de probabilidad), no una predicción. Una noticia fuerte puede romper cualquier rango.</p>
+  {% else %}<p class="tenue">No disponible hoy.</p>{% endif %}
+</section>
+
+<footer>
+  {% if archivos %}<div class="arch">Archivo: {% for a in archivos %}<a href="{{ prefijo }}archivo/{{ a }}.html">{{ a }}</a>{% endfor %}</div>{% endif %}
+  <p>Radar Macro · Herramienta de análisis informativo, no recomendación de inversión.</p>
+</footer>
+</main>
+
+<script>
+  const TABS = ["noticias", "x", "cripto", "tendencia", "grids"];
+
+  function abrir(tab) {
+    if (!TABS.includes(tab)) tab = "noticias";
+    document.querySelectorAll(".tab").forEach(b => b.classList.toggle("activo", b.dataset.tab === tab));
+    TABS.forEach(id => document.getElementById("tab-" + id).hidden = tab !== id);
+    try { localStorage.setItem("radar_tab", tab); } catch (e) {}
+  }
+  document.querySelectorAll(".tab").forEach(b => b.onclick = () => abrir(b.dataset.tab));
+  let inicial = "noticias";
+  try { inicial = localStorage.getItem("radar_tab") || "noticias"; } catch (e) {}
+
+  document.querySelectorAll(".g-cop").forEach(b => b.onclick = async () => {
+    try { await navigator.clipboard.writeText(b.dataset.copiar); b.textContent = "✅"; }
+    catch (e) { b.textContent = "❌"; }
+    setTimeout(() => b.textContent = "📋", 1200);
+  });
+  // Grid diario / semanal, por tarjeta
+  document.querySelectorAll(".g-tab").forEach(b => b.onclick = () => {
+    const card = b.closest("article");
+    card.querySelectorAll(".g-tab").forEach(x => x.classList.toggle("activo", x === b));
+    card.querySelectorAll(".g-panel").forEach(p => p.hidden = p.dataset.g !== b.dataset.g);
+  });
+  abrir(inicial);
+</script>
+</body>
+</html>

@@ -1,0 +1,1406 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0d1117">
+<title>Radar Macro · 26/11/2026</title>
+<style>
+:root{
+  --bg:#0d1117; --panel:#161b22; --panel2:#1c2330; --borde:#30363d;
+  --texto:#c9d1d9; --fuerte:#f0f6fc; --tenue:#8b949e; --acento:#1f6feb; --link:#58a6ff;
+  --sube:#3fb950; --baja:#f85149; --alerta:#d29922; --naranja:#db6d28; --verde2:#2ea043;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--texto);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--link);text-decoration:none}
+main{max-width:760px;margin:0 auto;padding:0 16px 3rem}
+h1,h2,h3,h4{color:var(--fuerte)}
+h2{font-size:1.1rem;margin:1.8rem 0 .7rem;padding-bottom:.35rem;border-bottom:1px solid var(--borde)}
+.cab{padding:1rem 0 .4rem}
+.cab h1{margin:0;font-size:1.35rem}
+.cab .meta{color:var(--tenue);font-size:.85rem}
+.demo{display:inline-block;background:var(--alerta);color:#000;font-weight:700;font-size:.75rem;padding:.1rem .45rem;border-radius:6px;margin-left:.4rem;vertical-align:middle}
+.aviso-legal{font-size:.8rem;color:var(--tenue);border:1px dashed var(--borde);border-radius:10px;padding:.5rem .8rem;margin:.6rem 0}
+.tarjeta{background:var(--panel);border:1px solid var(--borde);border-radius:12px;padding:1rem;margin-bottom:.8rem}
+.titular{font-size:1.1rem;font-weight:600;color:var(--fuerte);margin:0 0 .5rem}
+.sesgo{display:inline-block;font-size:.78rem;font-weight:700;text-transform:uppercase;padding:.15rem .5rem;border-radius:6px;background:var(--panel2);border:1px solid var(--borde)}
+.sesgo.risk-on{color:var(--sube)}.sesgo.risk-off{color:var(--baja)}.sesgo.mixto,.sesgo.neutral{color:var(--alerta)}
+.mueve{display:flex;gap:.7rem;align-items:flex-start}
+.fuego{flex:none;width:2.2rem;height:2.2rem;border-radius:10px;display:grid;place-items:center;font-weight:800;color:#000}
+.p5{background:var(--baja)}.p4{background:var(--naranja)}.p3{background:var(--alerta)}.p2{background:#6e7681}.p1{background:#484f58;color:var(--texto)}
+.mueve h3{margin:0;font-size:1rem}
+.mueve p{margin:.25rem 0 0;font-size:.92rem}
+.tenue{color:var(--tenue)}
+.dato h3{margin:0 0 .3rem;font-size:1rem}
+.dato .fila{display:flex;flex-wrap:wrap;gap:.4rem .9rem;font-size:.88rem;color:var(--tenue);margin-bottom:.4rem}
+.dato .fila b{color:var(--texto)}
+.sorpresas{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;margin:.5rem 0}
+.sorpresas div{background:var(--panel2);border-radius:8px;padding:.45rem .6rem;font-size:.85rem}
+.reac{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+.reac div{font-size:.85rem;border-left:3px solid var(--acento);padding-left:.5rem}
+.reac b{display:block;color:var(--fuerte);font-size:.78rem;text-transform:uppercase}
+.mercados{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:.5rem}
+.mercado{background:var(--panel);border:1px solid var(--borde);border-radius:10px;padding:.6rem .7rem}
+.mercado .n{font-size:.78rem;color:var(--tenue)}
+.mercado .p{font-size:1.05rem;font-weight:700;color:var(--fuerte);font-variant-numeric:tabular-nums}
+.mercado .v{font-size:.8rem;font-variant-numeric:tabular-nums}
+.sube{color:var(--sube)}.baja{color:var(--baja)}
+table{width:100%;border-collapse:collapse;font-size:.86rem}
+th,td{text-align:left;padding:.45rem .35rem;border-bottom:1px solid var(--borde);vertical-align:top}
+th{color:var(--tenue);font-weight:600;font-size:.78rem}
+.imp-High{color:var(--baja);font-weight:700}.imp-Medium{color:var(--alerta)}.imp-Low{color:var(--tenue)}
+.tabla-scroll{overflow-x:auto}
+.noticia{padding:.5rem 0;border-bottom:1px solid var(--borde);font-size:.92rem}
+.noticia .f{font-size:.75rem;color:var(--tenue)}
+ul.ruido{padding-left:1.1rem;margin:.3rem 0;font-size:.9rem;color:var(--tenue)}
+.fallos{font-size:.8rem;color:var(--alerta)}
+footer{margin-top:2rem;font-size:.8rem;color:var(--tenue);text-align:center}
+footer .arch a{margin:0 .25rem}
+@media (max-width:480px){.sorpresas,.reac{grid-template-columns:1fr}}
+
+/* --- Pestañas --- */
+.tabs{position:sticky;top:0;z-index:10;display:flex;gap:.5rem;padding:.6rem 16px;background:var(--bg);border-bottom:1px solid var(--borde);overflow-x:auto;white-space:nowrap;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:1 0 auto;padding:.6rem .9rem;border:0;border-radius:10px;background:var(--panel);color:var(--texto);font-weight:600;font-size:.95rem;cursor:pointer;white-space:nowrap}
+.tab.activo{background:var(--acento);color:#fff}
+@media (max-width:480px){.tab{font-size:.85rem;padding:.55rem .7rem}}
+
+/* --- Tendencia --- */
+.t-titulo{margin:1.2rem 0 .6rem;font-size:1.2rem;border:0;padding:0}
+.t-sub{margin:1rem 0 .5rem;font-size:1rem;color:var(--texto)}
+.t-lider{background:linear-gradient(135deg,#1f2a1f,var(--panel));border:1px solid var(--verde2);border-radius:12px;padding:1rem;margin-bottom:.9rem}
+.t-etq{font-size:.8rem;color:var(--sube);font-weight:600;text-transform:uppercase}
+.t-cab{display:flex;align-items:center;gap:.5rem;justify-content:space-between;flex-wrap:wrap}
+.t-cab img{width:28px;height:28px;border-radius:50%}
+.t-cab h3{margin:.3rem 0;flex:1}.t-cab small{color:var(--tenue);font-weight:400}
+.t-sube{color:var(--sube);font-weight:700;font-size:1.2rem;font-variant-numeric:tabular-nums}
+.t-baja{color:var(--baja);font-weight:700;font-size:1.2rem;font-variant-numeric:tabular-nums}
+.t-dato{font-size:.85rem;color:var(--tenue);margin:.3rem 0}
+.t-riesgo{font-size:.85rem;color:var(--alerta)}
+.t-nota{font-size:.8rem;color:var(--tenue);margin-top:-.3rem}
+.t-accion{background:var(--panel);border:1px solid var(--borde);border-radius:12px;padding:1rem;margin-bottom:.8rem}
+
+/* --- Lo que se habla --- */
+.x-estado{color:var(--tenue);font-size:.85rem}
+.x-titular{background:var(--panel);border:1px solid var(--borde);border-radius:12px;padding:1rem;margin-bottom:.8rem}
+.x-titular h3{margin:.5rem 0 0;line-height:1.35}
+.x-sent{font-size:.85rem;font-weight:600}
+.x-alertas{background:#3d1d1d;border:1px solid var(--baja);border-radius:12px;padding:.8rem 1rem;margin-bottom:.8rem}
+.x-alertas ul{margin:.4rem 0 0;padding-left:1.2rem}
+.x-tema{background:var(--panel);border:1px solid var(--borde);border-radius:12px;padding:1rem;margin-bottom:.8rem}
+.x-tema-cab{display:flex;justify-content:space-between;gap:.5rem;align-items:baseline}
+.x-tema h4{margin:0;font-size:1.05rem}
+.x-rel{color:var(--alerta);letter-spacing:1px;white-space:nowrap}
+.x-tipo{display:inline-block;font-size:.75rem;text-transform:uppercase;color:var(--tenue);margin:.3rem 0}
+.x-tema p{line-height:1.45;margin:.4rem 0}
+.x-cuentas{font-size:.85rem;color:var(--link)}
+
+/* --- Cripto --- */
+.c-resumen{color:var(--texto);line-height:1.45}
+.c-fg{font-size:.85rem;color:var(--tenue);margin-top:-.3rem}
+.c-activo{background:var(--panel);border:1px solid var(--borde);border-radius:12px;padding:1rem;margin-bottom:.9rem}
+.c-cab{display:flex;justify-content:space-between;align-items:baseline;gap:.5rem;flex-wrap:wrap}
+.c-cab h3{margin:0}.c-cab small{color:var(--tenue)}
+.c-precio{font-weight:600;font-variant-numeric:tabular-nums}
+.c-general{display:flex;align-items:center;gap:.5rem;margin:.6rem 0}
+.c-nota{font-size:1.8rem;font-weight:700}
+.c-fila{margin:.6rem 0}
+.c-fila-cab{display:flex;justify-content:space-between;font-size:.9rem}
+.c-barra{height:8px;background:var(--borde);border-radius:4px;overflow:hidden;margin:.3rem 0}
+.c-relleno{height:100%}
+.c-fila p{margin:.2rem 0;font-size:.88rem;color:var(--tenue)}
+.n1,.n2{color:var(--baja);background:var(--baja)}.n3,.n4{color:var(--naranja);background:var(--naranja)}
+.n5,.n6{color:var(--alerta);background:var(--alerta)}.n7,.n8{color:var(--sube);background:var(--sube)}.n9,.n10{color:var(--verde2);background:var(--verde2)}
+.c-nota.n1,.c-nota.n2,.c-nota.n3,.c-nota.n4,.c-nota.n5,.c-nota.n6,.c-nota.n7,.c-nota.n8,.c-nota.n9,.c-nota.n10{background:none}
+.c-niveles,.c-vigilar{font-size:.9rem;margin:.4rem 0}
+.c-nota-legal{font-size:.75rem;color:var(--tenue);text-align:center}
+/* --- Grids --- */
+.g-info{background:var(--panel);border:1px solid var(--borde);border-radius:12px;padding:.8rem 1rem;margin:1rem 0 .9rem}
+.g-info p{margin:.3rem 0}
+.g-info ul{margin:.3rem 0;padding-left:1.2rem;font-size:.9rem}
+.g-ver{display:inline-block;font-weight:700;padding:.25rem .7rem;border-radius:8px;border:1px solid;margin:.5rem 0}
+.g-ver.ABRIR{color:var(--sube)}.g-ver.CON_CUIDADO{color:var(--alerta)}.g-ver.NO_ABRIR{color:var(--baja)}
+.g-aviso{font-size:.85rem;color:var(--alerta);margin:.3rem 0}
+.g-par{table-layout:auto;margin:.4rem 0}
+.g-par th{width:45%;font-size:.86rem}
+.g-par td{font-weight:600;font-variant-numeric:tabular-nums}
+.g-cop{border:1px solid var(--borde);background:var(--panel2);color:var(--texto);border-radius:6px;padding:.2rem .5rem;margin-left:.4rem;cursor:pointer;font-size:.85rem}
+.g-barra{position:relative;height:88px;margin:.6rem 0 .2rem}
+.g-barra .pista{position:absolute;left:0;right:0;top:40px;height:10px;border-radius:5px;background:var(--borde)}
+.g-barra .rango{position:absolute;top:40px;height:10px;background:var(--acento)}
+.g-barra .zona{position:absolute;top:36px;width:3px;height:18px;margin-left:-1px;opacity:.9}
+.g-barra .zona.muro{background:var(--link)}.g-barra .zona.liq{background:var(--naranja)}
+.g-barra .m{position:absolute;top:32px;width:2px;height:26px;margin-left:-1px;background:var(--fuerte)}
+.g-barra .e{position:absolute;font-size:.7rem;transform:translateX(-50%);white-space:nowrap;color:var(--texto)}
+.g-barra .e.ar{top:12px}.g-barra .e.ab{top:62px}
+.g-barra .sl{color:var(--baja)}.g-barra .tp{color:var(--sube)}.g-barra .px{color:var(--fuerte);font-weight:700}
+.g-ley{font-size:.75rem;color:var(--tenue);margin:0 0 .5rem}
+.g-ley i{display:inline-block;width:9px;height:9px;border-radius:2px;margin:0 .25rem 0 .5rem}
+.g-bloque{border-top:1px solid var(--borde);margin-top:.7rem;padding-top:.5rem}
+.g-bloque h4{margin:.1rem 0 .3rem}.g-bloque h4 small{color:var(--tenue);font-weight:400}
+.g-sem .rango.ant{background:var(--tenue);opacity:.55;top:36px;height:18px;border-radius:3px}
+.g-sem .rango.proy{background:var(--link);opacity:.75}
+.g-sem .zona.muro{background:var(--naranja)}
+.g-sem .punto{position:absolute;top:38px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--fuerte);border:2px solid var(--panel)}
+.g-tabs{display:flex;gap:.4rem;margin:.9rem 0 .3rem;border-bottom:1px solid var(--borde)}
+.g-tab{border:1px solid var(--borde);border-bottom:none;background:var(--panel2);color:var(--tenue);border-radius:8px 8px 0 0;padding:.35rem .8rem;cursor:pointer;font-size:.9rem}
+.g-tab.activo{background:var(--panel);color:var(--texto);font-weight:600}
+.g-tab small{color:var(--tenue);font-weight:400}
+</style>
+</head>
+<body>
+
+<nav class="tabs" role="tablist">
+  <button class="tab activo" data-tab="noticias" role="tab">📰 Noticias</button>
+  <button class="tab" data-tab="x" role="tab">🗣️ Lo que se habla</button>
+  <button class="tab" data-tab="cripto" role="tab">₿ Cripto</button>
+  <button class="tab" data-tab="tendencia" role="tab">📈 Tendencia</button>
+  <button class="tab" data-tab="grids" role="tab">🧮 Grids</button>
+</nav>
+
+<main>
+<header class="cab">
+  <h1>📡 Radar Macro</h1>
+  <div class="meta">26/11/2026 · generado 26/11/2026 19:12 (Montevideo)</div>
+</header>
+<p class="aviso-legal">Herramienta de análisis informativo, no recomendación de inversión.</p>
+
+<!-- ===================== NOTICIAS ===================== -->
+<section id="tab-noticias" class="panel">
+
+  
+  <div class="tarjeta">
+    <p class="titular">Jornada de baja liquidez (Thanksgiving) con calendario casi vacío: el único dato es el CPI core de Tokio; el mercado sigue atento a la volatilidad por IA, el Fed halcón y el petróleo.</p>
+    <span class="sesgo mixto">Sesgo: mixto</span>
+    <p>Wall Street cerró por Thanksgiving tras un día de swings fuertes por el temor a la IA (Nvidia, restricciones a chips), y los futuros rebotan: NQ +0,46%, ES +0,54%. El VIX en 26,8 (+38,9% en la semana) muestra que el miedo sigue alto aunque hoy cede. El rendimiento del 10 años en 4,848% cae 1,14% en el día y 5% en la semana, con un DXY casi plano en 103,78. Hay riesgo geopolítico/energético: WTI +1,5% y titulares de un ataque a una refinería saudita. Con EE.UU. cerrado, los movimientos pueden ser erráticos por poca liquidez.</p>
+  </div>
+
+  <h2>🔥 Lo que mueve el mercado</h2>
+  
+  <div class="tarjeta mueve">
+    <div class="fuego p4">4</div>
+    <div>
+      <h3>Fed halcón y posible suba de tasas pese a la turbulencia bursátil (FT)</h3>
+      <p>Si el Fed está por subir tasas con acciones cayendo, el piso de la renta variable pierde soporte. Es el principal riesgo macro de fondo, aunque hoy no hay dato que lo defina.</p>
+      <p class="tenue">↳ Más halcón: rendimiento 10 años y DXY suben, Nasdaq y BTC bajan. Tono más cauto: lo contrario.</p>
+    </div>
+  </div>
+  
+  <div class="tarjeta mueve">
+    <div class="fuego p4">4</div>
+    <div>
+      <h3>Nerviosismo por IA / Nvidia y restricciones a chips</h3>
+      <p>El Nasdaq Composite está en corrección (-3,9% semanal en NQ) y el VIX subió casi 39% en la semana. Hubo swings salvajes y el rebote de hoy es frágil.</p>
+      <p class="tenue">↳ Nasdaq y BTC siguen la dirección de Nvidia/semis; el VIX marca el tono.</p>
+    </div>
+  </div>
+  
+  <div class="tarjeta mueve">
+    <div class="fuego p3">3</div>
+    <div>
+      <h3>Energía y geopolítica: ataque a refinería saudita, Rusia/Ucrania</h3>
+      <p>Brent saltó 3,5% en el día por el reclamo del ataque y el WTI sube 1,5% hasta 84,91. Más petróleo alimenta la inflación y la presión sobre los bonos.</p>
+      <p class="tenue">↳ Petróleo arriba: presión alcista en rendimientos y DXY, negativo para Nasdaq.</p>
+    </div>
+  </div>
+  
+  <div class="tarjeta mueve">
+    <div class="fuego p3">3</div>
+    <div>
+      <h3>Revisión al alza del PBI del 3T en EE.UU. (Trump pide investigar)</h3>
+      <p>Una economía más fuerte respalda el argumento de un Fed halcón. Es noticia de ayer, pero condiciona las tasas.</p>
+      <p class="tenue">↳ Sostiene el dólar y los rendimientos a mediano plazo; limita el rally de bonos.</p>
+    </div>
+  </div>
+  
+  <div class="tarjeta mueve">
+    <div class="fuego p3">3</div>
+    <div>
+      <h3>Tokyo Core CPI y/y (20:30 hora Tokio/JPY)</h3>
+      <p>Es el único dato del calendario. Con USD/JPY en 159,27, una inflación fuerte reaviva apuestas a que el BoJ suba tasas y a una intervención.</p>
+      <p class="tenue">↳ USD/JPY, y por contagio rendimientos globales y activos de riesgo vía carry trade.</p>
+    </div>
+  </div>
+  
+  <div class="tarjeta mueve">
+    <div class="fuego p2">2</div>
+    <div>
+      <h3>Flujos cripto: ETFs de Bitcoin con salidas, vencimiento de opciones por US$7.000 M el viernes</h3>
+      <p>BTC en 60.749, -6,4% semanal. Las salidas de ETF pesan; el vencimiento puede generar volatilidad, y el vendedor de CoinDesk marca un posible piso por oferta dormida.</p>
+      <p class="tenue">↳ BTC: presión por flujos, posible imán de precios en el vencimiento.</p>
+    </div>
+  </div>
+  
+
+  
+  <h2>🎯 Datos clave: qué espera el mercado</h2>
+  
+  <div class="tarjeta dato">
+    <h3>Tokyo Core CPI y/y (JPY)</h3>
+    <div class="fila"><span>🕒 <b>Hoy 20:30 (hora del calendario; no aclara zona horaria)</b></span><span>Consenso <b>3.0%</b></span><span>Previo <b>2.6%</b></span></div>
+    <p>Aceleración de la inflación subyacente de Tokio, que respalda la normalización del BoJ.</p>
+    <div class="sorpresas">
+      <div>⬆️ Sorpresa al alza: <b>3,2% o más</b></div>
+      <div>⬇️ Sorpresa a la baja: <b>2,8% o menos</b></div>
+    </div>
+    
+    <div class="reac">
+      <div><b>💵 Dólar</b>Sorpresa alza: yen se fortalece, USD/JPY baja desde 159,27 y DXY algo más flojo. Sorpresa baja: USD/JPY sube hacia 160 y el DXY se firma.</div>
+      <div><b>📉 Bonos</b>Alza: suben rendimientos globales (JGB primero), leve presión sobre el 10 años de EE.UU. Baja: alivio moderado.</div>
+      <div><b>💻 Nasdaq</b>Alza: riesgo de desarme de carry trade, presión sobre tecnología. Baja: neutral a levemente positivo.</div>
+      <div><b>₿ Bitcoin</b>Alza: puede sufrir por menor liquidez global. Baja: sin impacto claro, sigue los flujos propios.</div>
+    </div>
+    
+  </div>
+  
+  
+
+  
+  <h2>🔇 Ruido</h2>
+  <ul class="ruido"><li>Notas de finanzas personales de MarketWatch (jubilación, rentas, herencias): sin impacto en precios.</li><li>Notas de acciones individuales (Disney, HP, AbbVie, Vertex, Abbott, ISRG, AstraZeneca, Netflix): ruido para un trader macro.</li><li>Cierres de bolsas de México, Colombia, Brasil, Canadá y Rusia: el +4,3% de Bovespa es llamativo pero no mueve tus activos.</li><li>Notas de opinión (Cramer, &#39;texture-maxxing&#39;, Taylor Swift, Buffett, microdramas): sin valor operativo.</li><li>Nombramiento de Hernández de Cos en el BCE y acta del BCE: dato de fondo, sin efecto hoy.</li><li>Brechas de seguridad cripto (Zodia, IP de wallets, mineros engañados), Zcash, Ripple y cierre de Auros: ruido salvo que escalen en contagio.</li><li>Datos del viernes (inventarios minoristas, balanza de bienes): menores y con mercado de EE.UU. con liquidez baja.</li></ul>
+  
+  
+
+  <h2>📊 Mercados</h2>
+  
+  <div class="mercados">
+    
+    <div class="mercado">
+      <div class="n">DXY</div>
+      <div class="p">103.78</div>
+      <div class="v"><span class="sube">+0.11%</span> <span class="tenue">· sem +0.2%</span></div>
+    </div>
+    
+    <div class="mercado">
+      <div class="n">Bono 10 años EE.UU.</div>
+      <div class="p">4.8480</div>
+      <div class="v"><span class="baja">-1.14%</span> <span class="tenue">· sem -5.0%</span></div>
+    </div>
+    
+    <div class="mercado">
+      <div class="n">S&amp;P 500 (fut.)</div>
+      <div class="p">7,234.50</div>
+      <div class="v"><span class="sube">+0.54%</span> <span class="tenue">· sem -2.8%</span></div>
+    </div>
+    
+    <div class="mercado">
+      <div class="n">Nasdaq 100 (fut.)</div>
+      <div class="p">26,221.25</div>
+      <div class="v"><span class="sube">+0.46%</span> <span class="tenue">· sem -3.9%</span></div>
+    </div>
+    
+    <div class="mercado">
+      <div class="n">VIX</div>
+      <div class="p">26.80</div>
+      <div class="v"><span class="baja">-5.27%</span> <span class="tenue">· sem +38.9%</span></div>
+    </div>
+    
+    <div class="mercado">
+      <div class="n">Bitcoin</div>
+      <div class="p">60,749.08</div>
+      <div class="v"><span class="sube">+0.61%</span> <span class="tenue">· sem -6.4%</span></div>
+    </div>
+    
+    <div class="mercado">
+      <div class="n">Ethereum</div>
+      <div class="p">1,702.85</div>
+      <div class="v"><span class="sube">+0.71%</span> <span class="tenue">· sem -6.6%</span></div>
+    </div>
+    
+    <div class="mercado">
+      <div class="n">Oro</div>
+      <div class="p">3,593.40</div>
+      <div class="v"><span class="sube">+1.63%</span> <span class="tenue">· sem -6.7%</span></div>
+    </div>
+    
+    <div class="mercado">
+      <div class="n">Petróleo WTI</div>
+      <div class="p">84.91</div>
+      <div class="v"><span class="sube">+1.47%</span> <span class="tenue">· sem -0.9%</span></div>
+    </div>
+    
+    <div class="mercado">
+      <div class="n">EUR/USD</div>
+      <div class="p">1.0972</div>
+      <div class="v"><span class="sube">+0.09%</span> <span class="tenue">· sem -0.7%</span></div>
+    </div>
+    
+    <div class="mercado">
+      <div class="n">USD/JPY</div>
+      <div class="p">159.27</div>
+      <div class="v"><span class="sube">+0.01%</span> <span class="tenue">· sem -0.4%</span></div>
+    </div>
+    
+  </div>
+  
+
+  <h2>🗓️ Calendario económico</h2>
+  
+  <div class="tabla-scroll"><table>
+    <tr><th>Cuándo</th><th>País</th><th>Evento</th><th>Cons.</th><th>Prev.</th></tr>
+    
+    <tr><td>Hoy 20:30</td><td>JPY</td><td class="imp-Medium">Tokyo Core CPI y/y</td><td>3.0%</td><td>2.6%</td></tr>
+    
+  </table></div>
+  
+
+  <h2>📰 Noticias</h2>
+  
+  <div class="noticia"><div class="f">MarketWatch · 26/11 21:45 UTC</div><a href="https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories" target="_blank" rel="noopener">I’m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?</a></div>
+  
+  <div class="noticia"><div class="f">Investing.com · 26/11 21:41 UTC</div><a href="https://www.investing.com/news/stock-market-news/canadian-bonds-extend-rally-amid-ai-jitters-macklem-comments-5052727" target="_blank" rel="noopener">Canadian bonds extend rally amid AI jitters, Macklem comments</a></div>
+  
+  <div class="noticia"><div class="f">Yahoo Finance · 26/11 21:33 UTC</div><a href="https://www.fool.com/investing/2026/11/26/the-nasdaq-composite-is-in-a-correction-but-these-3-dividend-stocks-are-near-52-week-highs-here-s-why-they-re-still-worth-buying-right-now/?.tsrc=rss" target="_blank" rel="noopener">The Nasdaq Composite Is in a Correction, but These 3 Dividend Stocks Are Near 52-Week Highs. Here&#39;s Why They&#39;re Still Worth Buying Right Now.</a></div>
+  
+  <div class="noticia"><div class="f">Investing.com · 26/11 21:30 UTC</div><a href="https://www.investing.com/news/stock-market-news/mexico-stocks-lower-at-close-of-trade-spbmv-ipc-down-133-5052726" target="_blank" rel="noopener">Mexico stocks lower at close of trade; S&amp;P/BMV IPC down 1.33%</a></div>
+  
+  <div class="noticia"><div class="f">Investing.com · 26/11 21:30 UTC</div><a href="https://www.investing.com/news/stock-market-news/canada-stocks-higher-at-close-of-trade-sptsx-composite-up-072-5052724" target="_blank" rel="noopener">Canada stocks higher at close of trade; S&amp;P/TSX Composite up 0.72%</a></div>
+  
+  <div class="noticia"><div class="f">MarketWatch · 26/11 21:30 UTC</div><a href="https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories" target="_blank" rel="noopener">I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?</a></div>
+  
+  <div class="noticia"><div class="f">Investing.com · 26/11 21:25 UTC</div><a href="https://www.investing.com/news/stock-market-news/colombia-stocks-higher-at-close-of-trade-colcap-up-097-5052723" target="_blank" rel="noopener">Colombia stocks higher at close of trade; COLCAP up 0.97%</a></div>
+  
+  <div class="noticia"><div class="f">Yahoo Finance · 26/11 21:22 UTC</div><a href="https://247wallst.com/investing/2026/11/26/disney-stock-just-closed-at-its-highest-level-since-april-2022/?.tsrc=rss" target="_blank" rel="noopener">Disney Stock Just Closed at Its Highest Level Since April 2022</a></div>
+  
+  <div class="noticia"><div class="f">Investing.com · 26/11 21:20 UTC</div><a href="https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-down-080-5052722" target="_blank" rel="noopener">Russia stocks lower at close of trade; MOEX Russia Index down 0.80%</a></div>
+  
+  <div class="noticia"><div class="f">CNBC · 26/11 21:13 UTC</div><a href="https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html" target="_blank" rel="noopener">Trump demands probe into ‘record setting error’ after third-quarter GDP data gets massive revision higher</a></div>
+  
+  <div class="noticia"><div class="f">Investing.com · 26/11 21:10 UTC</div><a href="https://www.investing.com/news/stock-market-news/canadas-tsx-futures-flat-in-holidaythinned-trade--and-macklems-warning-5052325" target="_blank" rel="noopener">TSX ends higher after whipsaw session, helped by battery metal stocks &amp; labor data</a></div>
+  
+  <div class="noticia"><div class="f">Yahoo Finance · 26/11 21:07 UTC</div><a href="https://www.thestreet.com/investing/stocks/jim-cramer-sends-strong-words-to-stock-market-investors?.tsrc=rss" target="_blank" rel="noopener">Jim Cramer sends strong words to stock market investors</a></div>
+  
+  <div class="noticia"><div class="f">Investing.com · 26/11 21:06 UTC</div><a href="https://www.investing.com/news/stock-market-news/us-malls-make-a-holiday-comeback-as-shoppers-seek-more-than-deals-5052721" target="_blank" rel="noopener">US malls make a holiday comeback as shoppers seek more than deals</a></div>
+  
+  <div class="noticia"><div class="f">Yahoo Finance · 26/11 20:50 UTC</div><a href="https://247wallst.com/investing/cryptocurrency/2026/11/26/is-bitcoin-a-good-investment-for-building-wealth-after-a-50-drop/?.tsrc=rss" target="_blank" rel="noopener">Is Bitcoin a Good Investment for Building Wealth After a 50% Drop?</a></div>
+  
+  <div class="noticia"><div class="f">Yahoo Finance · 26/11 20:37 UTC</div><a href="https://finance.yahoo.com/healthcare/articles/wall-street-sees-upside-astrazeneca-203743976.html?.tsrc=rss" target="_blank" rel="noopener">Wall Street Sees Upside in AstraZeneca PLC (AZN) as Shares Retreat</a></div>
+  
+  <div class="noticia"><div class="f">Investing.com · 26/11 20:37 UTC</div><a href="https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-whipsaw-session-on-wall-st-5051753" target="_blank" rel="noopener">U.S. stock futures rise on Thanksgiving a day after wild swings on Wall Street</a></div>
+  
+  <div class="noticia"><div class="f">Yahoo Finance · 26/11 20:37 UTC</div><a href="https://finance.yahoo.com/healthcare/articles/intuitive-surgical-inc-isrg-recurring-203717231.html?.tsrc=rss" target="_blank" rel="noopener">Intuitive Surgical, Inc. (ISRG)’s Recurring Revenue and da Vinci 5 Platform Support Its 2027 Outlook</a></div>
+  
+  <div class="noticia"><div class="f">Yahoo Finance · 26/11 20:36 UTC</div><a href="https://finance.yahoo.com/healthcare/articles/abbvie-inc-abbv-moving-beyond-203655398.html?.tsrc=rss" target="_blank" rel="noopener">AbbVie Inc. (ABBV) Is Moving Beyond Humira. Is ABBV Stock a Buy for 2027?</a></div>
+  
+  <div class="noticia"><div class="f">Yahoo Finance · 26/11 20:36 UTC</div><a href="https://finance.yahoo.com/healthcare/articles/vertex-pharmaceuticals-incorporated-vrtx-cf-203631967.html?.tsrc=rss" target="_blank" rel="noopener">Vertex Pharmaceuticals Incorporated (VRTX) CF Dominance and Pipeline Strengthen Investment Outlook</a></div>
+  
+  <div class="noticia"><div class="f">Yahoo Finance · 26/11 20:36 UTC</div><a href="https://finance.yahoo.com/healthcare/articles/abbott-laboratories-abt-offers-diversified-203603126.html?.tsrc=rss" target="_blank" rel="noopener">Abbott Laboratories (ABT) Offers Diversified Healthcare Exposure and Long-Term Growth Potential</a></div>
+  
+  <div class="noticia"><div class="f">Investing.com · 26/11 20:30 UTC</div><a href="https://www.investing.com/news/stock-market-news/brazil-stocks-higher-at-close-of-trade-bovespa-up-430-5052714" target="_blank" rel="noopener">Brazil stocks higher at close of trade; Bovespa up 4.30%</a></div>
+  
+  <div class="noticia"><div class="f">Yahoo Finance · 26/11 20:20 UTC</div><a href="https://www.fool.com/investing/2026/11/26/if-market-correction-around-corner-making-this-1-easy-move/?.tsrc=rss" target="_blank" rel="noopener">If a Market Correction Is Around the Corner, I&#39;m Making This 1 Easy Move</a></div>
+  
+  <div class="noticia"><div class="f">Yahoo Finance · 26/11 20:02 UTC</div><a href="https://247wallst.com/investing/2026/11/26/hp-stock-just-had-its-best-day-since-may-and-blew-past-wall-streets-price-target/?.tsrc=rss" target="_blank" rel="noopener">HP Stock Just Had Its Best Day Since May and Blew Past Wall Street’s Price Target</a></div>
+  
+  <div class="noticia"><div class="f">Yahoo Finance · 26/11 19:52 UTC</div><a href="https://247wallst.com/investing/2026/11/26/warren-buffetts-thanksgiving-message-names-a-teacher-most-investors-have-never-heard-of-at-63-he-bought-300-berkshire-shares-that-would-be-worth-260-million-today/?.tsrc=rss" target="_blank" rel="noopener">Warren Buffett’s Thanksgiving Message Names a Teacher Most Investors Have Never Heard Of. At 63 He Bought 300 Berkshire Shares That Would Be Worth $260 Million Today</a></div>
+  
+  <div class="noticia"><div class="f">Investing.com · 26/11 19:00 UTC</div><a href="https://www.investing.com/news/stock-market-news/retail-inventories-and-goods-trade-balance-among-economic-data-due-friday-93CH-5052685" target="_blank" rel="noopener">Retail inventories and goods trade balance among economic data due Friday</a></div>
+  
+  <div class="noticia"><div class="f">MarketWatch · 26/11 19:00 UTC</div><a href="https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories" target="_blank" rel="noopener">A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?</a></div>
+  
+  <div class="noticia"><div class="f">Yahoo Finance · 26/11 18:40 UTC</div><a href="https://finance.yahoo.com/energy/articles/chevron-stocks-rise-1-06-184046291.html?.tsrc=rss" target="_blank" rel="noopener">Chevron Stocks Rise 1.06% as Brent Jumps 3.5% on Saudi Refinery Attack Claim</a></div>
+  
+  <div class="noticia"><div class="f">Yahoo Finance · 26/11 18:31 UTC</div><a href="https://www.fool.com/investing/2026/11/26/2-growth-stocks-that-lagged-the-sp-500-in-2026-and-could-lead-in-2027/?.tsrc=rss" target="_blank" rel="noopener">2 Growth Stocks That Lagged the S&amp;P 500 in 2026 and Could Lead in 2027</a></div>
+  
+  <div class="noticia"><div class="f">MarketWatch · 26/11 18:30 UTC</div><a href="https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories" target="_blank" rel="noopener">I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?</a></div>
+  
+  <div class="noticia"><div class="f">CNBC · 26/11 18:27 UTC</div><a href="https://www.cnbc.com/2026/11/26/micro-drama-apps-hollywood-vertical-video.html" target="_blank" rel="noopener">Microdrama apps chase profits as Hollywood moves into short-form, vertical video</a></div>
+  
+  <div class="noticia"><div class="f">Yahoo Finance · 26/11 18:01 UTC</div><a href="https://www.fool.com/investing/2026/11/26/here-s-what-would-prove-me-wrong-about-netflix-stock/?.tsrc=rss" target="_blank" rel="noopener">Here&#39;s What Would Prove Me Wrong About Netflix Stock</a></div>
+  
+  <div class="noticia"><div class="f">CNBC · 26/11 17:52 UTC</div><a href="https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html" target="_blank" rel="noopener">Semiconductor chips are the new oil. Here&#39;s why</a></div>
+  
+  <div class="noticia"><div class="f">CoinDesk · 26/11 17:30 UTC</div><a href="https://www.coindesk.com/tech/2026/11/26/a-tiny-payment-can-expose-the-ip-address-behind-a-bitcoin-wallet-developer-finds" target="_blank" rel="noopener">A tiny payment can expose the IP address behind a bitcoin wallet, developer finds</a></div>
+  
+  <div class="noticia"><div class="f">FT · 26/11 17:13 UTC</div><a href="https://www.ft.com/content/450920b9-82b8-4a66-960b-5740aa7f94ae?syn-25a6b1a6=1" target="_blank" rel="noopener">Andrew Bailey says unreleased AI models have raised encryption concerns</a></div>
+  
+  <div class="noticia"><div class="f">CoinDesk · 26/11 16:50 UTC</div><a href="https://www.coindesk.com/markets/2026/11/26/bitcoin-s-dormant-supply-rises-a-behavior-seen-during-previous-bear-market-bottoming-phases" target="_blank" rel="noopener">Bitcoin’s dormant supply rises, a behavior seen during previous bear-market bottoming phases</a></div>
+  
+  <div class="noticia"><div class="f">FT · 26/11 16:49 UTC</div><a href="https://www.ft.com/content/6e217409-9fbb-456c-b405-2eb15bb69679?syn-25a6b1a6=1" target="_blank" rel="noopener">Global stocks climb after volatile US trading over AI risks</a></div>
+  
+  <div class="noticia"><div class="f">CNBC · 26/11 16:12 UTC</div><a href="https://www.cnbc.com/2026/11/26/trump-nato-rutte-russia-ukraine-war.html" target="_blank" rel="noopener">Trump, NATO chief caution Russia as attacks on Ukraine’s energy infrastructure intensify</a></div>
+  
+  <div class="noticia"><div class="f">CNBC · 26/11 16:00 UTC</div><a href="https://www.cnbc.com/2026/11/26/nvidias-volatile-swings-expose-risks-of-single-stock-etfs.html" target="_blank" rel="noopener">Buyer beware? Nvidia&#39;s volatile swings expose risks of single-stock ETFs</a></div>
+  
+  <div class="noticia"><div class="f">MarketWatch · 26/11 16:00 UTC</div><a href="https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories" target="_blank" rel="noopener">I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?</a></div>
+  
+  <div class="noticia"><div class="f">CoinDesk · 26/11 15:42 UTC</div><a href="https://www.coindesk.com/coindesk-indices/2026/11/26/crypto-for-advisors-four-questions-to-ask-before-trusting-a-crypto-exchange" target="_blank" rel="noopener">Crypto for Advisors: Four questions to ask before trusting a crypto exchange</a></div>
+  
+
+  
+</section>
+
+<!-- ===================== LO QUE SE HABLA ===================== -->
+<section id="tab-x" class="panel" hidden>
+  
+  
+  
+  <p class="x-estado">🕒 Generado el 26/11 19:00 (Montevideo) · 5 publicaciones (0 de Telegram en 24 h + 5 de blogs)</p>
+  <div class="x-titular">
+    <span class="x-sent">🔴 Bajista</span>
+    <h3>Bitcoin sufrió una capitulación fuerte tras perder el piso del ciclo, según Checkmatey; ojo que es lectura de un analista, no hay noticias de Telegram en esta ventana.</h3>
+  </div>
+  
+  
+  
+  <article class="x-tema">
+    <div class="x-tema-cab">
+      <h4>Capitulación de Bitcoin y ruptura del mínimo del ciclo</h4>
+      <span class="x-rel">●●●●●</span>
+    </div>
+    <span class="x-tipo">opinión</span>
+    <p>Checkmatey sostiene que BTC hizo un &#39;undercut&#39; del mínimo del ciclo y que la capitulación ya supera en magnitud a la venta de julio. En otro post habla de unas semanas &#39;salvajes&#39; en los mercados y de revisar cómo quedaron las métricas de rentabilidad de los inversores de Bitcoin. No se dan cifras en los textos que tengo.</p>
+    <p class="x-impacto"><b>Impacto:</b> BTC: presión bajista o fase de capitulación; históricamente estos eventos se miran como posible zona de fondo, pero acá no hay confirmación ni datos concretos. Alts: suelen amplificar el movimiento de BTC. Bolsa: el texto habla de turbulencia en &#39;mercados&#39; en general, sin detalle.</p>
+    <p class="x-cuentas">Checkmatey</p>
+  </article>
+  
+  
+  <article class="x-tema">
+    <div class="x-tema-cab">
+      <h4>Tesis de largo plazo de Raoul Pal: &#39;208 semanas&#39;</h4>
+      <span class="x-rel">●●○○○</span>
+    </div>
+    <span class="x-tipo">opinión</span>
+    <p>Pal plantea que los próximos cuatro años (208 semanas) lo cambian todo. Es una tesis de fondo, no una noticia del momento, y del extracto no surgen argumentos ni datos. Su otro post es solo una promo de Black Friday, sin valor para operar.</p>
+    <p class="x-impacto"><b>Impacto:</b> Sin impacto directo en precio hoy. Sirve como contexto alcista de largo plazo para cripto/macro si seguís su marco, pero el texto disponible es solo el título.</p>
+    <p class="x-cuentas">Raoul Pal</p>
+  </article>
+  
+  
+  <article class="x-tema">
+    <div class="x-tema-cab">
+      <h4>Diseño de chips open-source (Vitalik)</h4>
+      <span class="x-rel">●○○○○</span>
+    </div>
+    <span class="x-tipo">opinión</span>
+    <p>Vitalik publicó un repaso introductorio sobre diseño de chips de código abierto. Es contenido técnico de fondo; del extracto no surge ningún vínculo con el mercado.</p>
+    <p class="x-impacto"><b>Impacto:</b> Sin impacto operativo inmediato en BTC, ETH ni alts.</p>
+    <p class="x-cuentas">Vitalik Buterin</p>
+  </article>
+  
+  
+</section>
+
+<!-- ===================== CRIPTO ===================== -->
+<section id="tab-cripto" class="panel" hidden>
+  
+  <p class="c-resumen">Mercado cripto en miedo extremo (F&amp;G 11), con todo bajo sus medias y RSI en sobreventa. Rebote leve en 24 h con volumen flojo; ETFs de BTC con salidas y macro con Fed halcona.</p>
+  
+  <p class="c-fg">Fear &amp; Greed: <b>11</b> (Extreme Fear) · hace 7 días: 12</p>
+  
+  
+  
+  <article class="c-activo">
+    <div class="c-cab">
+      
+      <h3>Bitcoin <small>BTC</small></h3>
+      <div class="c-precio">
+        $60,731.00
+        
+        <span class="sube">+0.49%</span>
+        
+      </div>
+    </div>
+    <div class="c-general">
+      <span class="c-nota n4">4.3</span>
+      <span>/10 · sesgo <b>bajista</b></span>
+    </div>
+    
+    <div class="c-fila">
+      <div class="c-fila-cab"><span>Fundamental</span><b>4/10</b></div>
+      <div class="c-barra"><div class="c-relleno n4" style="width: 40%"></div></div>
+      <p>Hashrate cae 4,6% en 30 d y los ETFs sangran capital; compensa algo que el supply dormido sube, como en pisos previos.</p>
+    </div>
+    
+    <div class="c-fila">
+      <div class="c-fila-cab"><span>Técnico</span><b>3/10</b></div>
+      <div class="c-barra"><div class="c-relleno n3" style="width: 30%"></div></div>
+      <p>Precio bajo SMA20/50/200, MACD con cruce bajista y volumen 0,52x del promedio; RSI 28,5 en sobreventa limita la caída pero no da señal de giro.</p>
+    </div>
+    
+    <div class="c-fila">
+      <div class="c-fila-cab"><span>Sentimiento</span><b>6/10</b></div>
+      <div class="c-barra"><div class="c-relleno n6" style="width: 60%"></div></div>
+      <p>F&amp;G 11 es miedo extremo, posible oportunidad contraria; funding anual -7,9% indica shorts pagando, pero noticias de ETFs y Fed son negativas.</p>
+    </div>
+    
+    <p class="c-niveles">🟢 Soporte: <b>55170</b> · 🔴 Resistencia: <b>64575</b></p>
+    <p class="c-vigilar">👀 Que recupere 64.575 (resistencia 7 d) y flujos de los ETFs; perder 55.170 abre nuevos mínimos.</p>
+    
+    
+    
+    <p class="t-dato">
+      
+      
+      
+      
+      Funding anual -7.9% · OI $2,072 M
+      
+      
+    </p>
+  </article>
+  
+  
+  <article class="c-activo">
+    <div class="c-cab">
+      
+      <h3>Ethereum <small>ETH</small></h3>
+      <div class="c-precio">
+        $1,702.50
+        
+        <span class="sube">+0.63%</span>
+        
+      </div>
+    </div>
+    <div class="c-general">
+      <span class="c-nota n4">3.7</span>
+      <span>/10 · sesgo <b>bajista</b></span>
+    </div>
+    
+    <div class="c-fila">
+      <div class="c-fila-cab"><span>Fundamental</span><b>3/10</b></div>
+      <div class="c-barra"><div class="c-relleno n3" style="width: 30%"></div></div>
+      <p>TVL de 36.777 M USD cae 18,9% en 30 d y no hay noticias específicas de ETH en los datos.</p>
+    </div>
+    
+    <div class="c-fila">
+      <div class="c-fila-cab"><span>Técnico</span><b>3/10</b></div>
+      <div class="c-barra"><div class="c-relleno n3" style="width: 30%"></div></div>
+      <p>Bajo todas las medias, 39,8% bajo el máximo del período y volumen 0,43x; el MACD cruzó al alza y RSI 30,6 está en sobreventa, pero sin confirmación.</p>
+    </div>
+    
+    <div class="c-fila">
+      <div class="c-fila-cab"><span>Sentimiento</span><b>5/10</b></div>
+      <div class="c-barra"><div class="c-relleno n5" style="width: 50%"></div></div>
+      <p>Miedo extremo general puede ser contrario; funding de 2,8% anual es neutro y el tono de noticias es débil.</p>
+    </div>
+    
+    <p class="c-niveles">🟢 Soporte: <b>1536.7</b> · 🔴 Resistencia: <b>1844.6</b></p>
+    <p class="c-vigilar">👀 Ruptura de 1.844,6 para confirmar el cruce alcista del MACD; perder 1.536,7 sería muy negativo.</p>
+    
+    
+    
+    <p class="t-dato">
+      TVL $36,778 M (-18.9% 30 d) · 
+      
+      
+      
+      Funding anual +2.8% · OI $1,140 M
+      
+      
+    </p>
+  </article>
+  
+  
+  <article class="c-activo">
+    <div class="c-cab">
+      
+      <h3>Hyperliquid <small>HYPE</small></h3>
+      <div class="c-precio">
+        $62.90
+        
+        <span class="sube">+1.95%</span>
+        
+      </div>
+    </div>
+    <div class="c-general">
+      <span class="c-nota n5">5.0</span>
+      <span>/10 · sesgo <b>neutral</b></span>
+    </div>
+    
+    <div class="c-fila">
+      <div class="c-fila-cab"><span>Fundamental</span><b>7/10</b></div>
+      <div class="c-barra"><div class="c-relleno n7" style="width: 70%"></div></div>
+      <p>Fees 24 h de 4,27 M USD (+25,7% en el día) e ingresos de 80 M USD en 30 d muestran actividad sólida; no hay datos de buybacks.</p>
+    </div>
+    
+    <div class="c-fila">
+      <div class="c-fila-cab"><span>Técnico</span><b>3/10</b></div>
+      <div class="c-barra"><div class="c-relleno n3" style="width: 30%"></div></div>
+      <p>Bajo SMA20/50/200, MACD con cruce bajista, -22,5% en 30 d y volumen 0,68x; RSI 37,6 todavía no es sobreventa.</p>
+    </div>
+    
+    <div class="c-fila">
+      <div class="c-fila-cab"><span>Sentimiento</span><b>5/10</b></div>
+      <div class="c-barra"><div class="c-relleno n5" style="width: 50%"></div></div>
+      <p>Funding 11% anual moderado y open interest alto (1.190 M USD), pero con miedo extremo en el mercado y sin noticias propias.</p>
+    </div>
+    
+    <p class="c-niveles">🟢 Soporte: <b>55.737</b> · 🔴 Resistencia: <b>69.7</b></p>
+    <p class="c-vigilar">👀 Que recupere 69,7 y que las fees se sostengan; perder 55,7 rompería el mínimo de 30 d.</p>
+    
+    
+    
+    <p class="t-dato">
+      
+      Fees red 24 h $4,270,144 (ingresos $3,171,861) · 
+      
+      
+      Funding anual +11.0% · OI $1,190 M
+      
+      
+    </p>
+  </article>
+  
+  
+  <article class="c-activo">
+    <div class="c-cab">
+      
+      <h3>NEAR Protocol <small>NEAR · sector IA</small></h3>
+      <div class="c-precio">
+        $3.0788
+        
+        <span class="sube">+0.78%</span>
+        
+      </div>
+    </div>
+    <div class="c-general">
+      <span class="c-nota n4">4.3</span>
+      <span>/10 · sesgo <b>neutral</b></span>
+    </div>
+    
+    <div class="c-fila">
+      <div class="c-fila-cab"><span>Fundamental</span><b>4/10</b></div>
+      <div class="c-barra"><div class="c-relleno n4" style="width: 40%"></div></div>
+      <p>TVL cae 32,4% en 30 d y fees de la red son mínimas (2.738 USD en 24 h), pero los commits suben (272 vs 142) y el ecosistema genera 313 mil USD diarios en fees; no hay noticias de IA en los datos.</p>
+    </div>
+    
+    <div class="c-fila">
+      <div class="c-fila-cab"><span>Técnico</span><b>4/10</b></div>
+      <div class="c-barra"><div class="c-relleno n4" style="width: 40%"></div></div>
+      <p>Bajo SMA20 y SMA50 pero sobre SMA200; MACD con cruce alcista, RSI 40,3 y -48,8% desde el máximo; volumen 0,63x.</p>
+    </div>
+    
+    <div class="c-fila">
+      <div class="c-fila-cab"><span>Sentimiento</span><b>5/10</b></div>
+      <div class="c-barra"><div class="c-relleno n5" style="width: 50%"></div></div>
+      <p>Miedo extremo general, funding 11% anual moderado y categoría IA +1,08% en 24 h; sin noticias específicas de IA cripto (solo titulares de IA en bolsa, con nerviosismo).</p>
+    </div>
+    
+    <p class="c-niveles">🟢 Soporte: <b>2.5498</b> · 🔴 Resistencia: <b>3.277</b></p>
+    <p class="c-vigilar">👀 Ruptura de 3,277 con volumen y el TVL; perder 2,55 invalidaría el piso sobre la SMA200 cercana.</p>
+    
+    
+    
+    <p class="t-dato">
+      TVL $141 M (-32.4% 30 d) · 
+      Fees red 24 h $2,738 (ingresos $2,738) · 
+      Fees ecosistema 24 h $313,239 · 
+      Commits 4 sem.: 272 (antes 142) · 
+      Funding anual +11.0% · OI $108 M
+       · Sector IA: <span class="sube">+1.1%</span> 24 h
+      
+    </p>
+  </article>
+  
+  <p class="c-nota-legal">Puntajes orientativos generados con datos públicos. No es recomendación de inversión.</p>
+  
+</section>
+
+<!-- ===================== TENDENCIA ===================== -->
+<section id="tab-tendencia" class="panel" hidden>
+  <h2 class="t-titulo">🪙 Cripto en tendencia</h2>
+
+  
+  
+  <article class="t-lider">
+    <div class="t-etq">🏆 Líder de las últimas 24 h</div>
+    <div class="t-cab">
+      <img src="https://coin-images.coingecko.com/coins/images/39925/large/sky.jpg?1724827980" alt="" loading="lazy">
+      <h3>Sky <small>SKY</small></h3>
+      <span class="t-sube">+12.48%</span>
+    </div>
+    <p class="t-dato">Precio $0.046505 · 7 d -2.5% · Cap $1,083 M · Vol $34 M</p>
+    <p>Sin noticia clara: posible movimiento técnico o especulativo. Los titulares de CoinDesk hablan de que los tokens DeFi lideraron un rebote leve, pero no mencionan a Sky.</p><p class="t-riesgo">⚠️ Sube 12,48% en 24 h pero cae 28% en 30 días y 2,5% en 7 días: parece rebote dentro de una tendencia bajista, con capitalización mediana (~US$1.083 M).</p>
+  </article>
+  
+
+  <h3 class="t-sub">🥇 Top 3: fundamentos + técnico + percepción</h3>
+  
+  
+  <article class="c-activo">
+    <div class="c-cab">
+      <h3>1. Midnight <small>NIGHT</small></h3>
+      <span class="c-nota n7">7.0</span>
+    </div>
+    <p class="t-dato">$0.048502 · 24 h -1.24% · 7 d +9.0%</p>
+    
+    <div class="c-fila">
+      <div class="c-fila-cab"><span>Fundamental</span><b>6/10</b></div>
+      <div class="c-barra"><div class="c-relleno n6" style="width: 60%"></div></div>
+      <p>L1 de privacidad ligada al ecosistema Cardano, pero no hay datos de DefiLlama ni de commits (null). Sin esos datos y sin noticias de fondo, queda en neutral-positivo por la categoría.</p>
+    </div>
+    
+    <div class="c-fila">
+      <div class="c-fila-cab"><span>Técnico</span><b>7/10</b></div>
+      <div class="c-barra"><div class="c-relleno n7" style="width: 70%"></div></div>
+      <p>RSI 58,1 sin sobrecompra, MACD alcista, sobre las tres medias y a 7% del máximo. El volumen está algo flojo (0,79x el promedio).</p>
+    </div>
+    
+    <div class="c-fila">
+      <div class="c-fila-cab"><span>Percepción del público</span><b>8/10</b></div>
+      <div class="c-barra"><div class="c-relleno n8" style="width: 80%"></div></div>
+      <p>88,24% de votos positivos y 15.693 usuarios en watchlist. No está en trending y no hay datos de Telegram.</p>
+    </div>
+    
+    <p class="c-vigilar">Tendencia ordenada y buena imagen, aunque con fundamentales poco verificables.</p>
+  </article>
+  
+  <article class="c-activo">
+    <div class="c-cab">
+      <h3>2. Venice Token <small>VVV</small></h3>
+      <span class="c-nota n7">6.7</span>
+    </div>
+    <p class="t-dato">$26.86 · 24 h -7.61% · 7 d +20.9% · 🔥 trending</p>
+    
+    <div class="c-fila">
+      <div class="c-fila-cab"><span>Fundamental</span><b>6/10</b></div>
+      <div class="c-barra"><div class="c-relleno n6" style="width: 60%"></div></div>
+      <p>Categoría IA con tracción y fees en DefiLlama (24h: ~US$25 mil; 30d: ~US$1,16 M), lo que muestra uso real. Faltan commits (null) y TVL.</p>
+    </div>
+    
+    <div class="c-fila">
+      <div class="c-fila-cab"><span>Técnico</span><b>7/10</b></div>
+      <div class="c-barra"><div class="c-relleno n7" style="width: 70%"></div></div>
+      <p>RSI 59,2 sano, MACD alcista, sobre SMA20/50/200, volumen 2,13x el promedio y a 16% del máximo. Cae 7,6% hoy, pero la tendencia sigue firme.</p>
+    </div>
+    
+    <div class="c-fila">
+      <div class="c-fila-cab"><span>Percepción del público</span><b>7/10</b></div>
+      <div class="c-barra"><div class="c-relleno n7" style="width: 70%"></div></div>
+      <p>En trending y con 28.314 usuarios en watchlist. Los votos positivos son tibios (54,55%). No hay datos de Telegram.</p>
+    </div>
+    
+    <p class="c-vigilar">La más equilibrada: uso medible, técnico saludable y atención del público sin sobrecompra.</p>
+  </article>
+  
+  <article class="c-activo">
+    <div class="c-cab">
+      <h3>3. Pieverse <small>PIEVERSE</small></h3>
+      <span class="c-nota n5">5.0</span>
+    </div>
+    <p class="t-dato">$3.85 · 24 h +5.45% · 7 d +30.2%</p>
+    
+    <div class="c-fila">
+      <div class="c-fila-cab"><span>Fundamental</span><b>5/10</b></div>
+      <div class="c-barra"><div class="c-relleno n5" style="width: 50%"></div></div>
+      <p>Categorías de IA y varios ecosistemas, pero no hay DefiLlama ni commits (null), así que no se puede comprobar uso real. Sube 270% en 30 días sin respaldo visible.</p>
+    </div>
+    
+    <div class="c-fila">
+      <div class="c-fila-cab"><span>Técnico</span><b>6/10</b></div>
+      <div class="c-barra"><div class="c-relleno n6" style="width: 60%"></div></div>
+      <p>Tendencia fuerte: MACD alcista, sobre todas las medias, volumen 1,75x y en máximos (0%). Pero el RSI 71,8 tras una suba de 270% marca riesgo de sobrecompra, así que no suma.</p>
+    </div>
+    
+    <div class="c-fila">
+      <div class="c-fila-cab"><span>Percepción del público</span><b>4/10</b></div>
+      <div class="c-barra"><div class="c-relleno n4" style="width: 40%"></div></div>
+      <p>Solo 29,41% de votos positivos, 2.859 usuarios en watchlist y no está en trending. El precio sube más que el entusiasmo.</p>
+    </div>
+    
+    <p class="c-vigilar">Momentum fuerte pero sobreextendido y sin respaldo visible; entra al top por descarte, con cautela.</p>
+  </article>
+  
+  
+
+  <h2 class="t-titulo">📊 Acciones: top 3 de la última sesión</h2>
+  <p class="t-nota">Bolsa de EE. UU. · empresas de más de US$2.000 M · datos de la última sesión cerrada</p>
+  
+  
+  
+  <article class="t-accion">
+    <div class="t-cab">
+      <h3>1. BZ <small>Kanzhun Limited</small></h3>
+      <span class="t-sube">+12.56%</span>
+    </div>
+    <p class="t-dato">$14.34 · Cap $6.3 B · Communication Services</p>
+    <p>Reportó resultados del tercer trimestre mejores a lo esperado, con márgenes récord y un plan de recompra de US$500 M. Eso explica el salto, a pesar de una perspectiva algo débil.</p>
+  </article>
+  
+  
+  <article class="t-accion">
+    <div class="t-cab">
+      <h3>2. HPQ <small>HP Inc.</small></h3>
+      <span class="t-sube">+11.49%</span>
+    </div>
+    <p class="t-dato">$31.15 · Cap $28.1 B · Technology</p>
+    <p>Superó las estimaciones de ganancias y tuvo su mejor día desde mayo, por encima del precio objetivo de Wall Street. Los titulares apuntan a que el mercado lo ve subvaluado tras los resultados.</p>
+  </article>
+  
+  
+  <article class="t-accion">
+    <div class="t-cab">
+      <h3>3. LI <small>Li Auto Inc.</small></h3>
+      <span class="t-sube">+11.03%</span>
+    </div>
+    <p class="t-dato">$11.88 · Cap $11.6 B · Consumer Cyclical</p>
+    <p>Los resultados del tercer trimestre mostraron pérdidas más chicas, y eso impulsó el rally aunque la perspectiva de ventas es floja. También recibió mejoras de recomendación de analistas.</p>
+  </article>
+  
+  
+
+  <p class="c-nota-legal">Que algo haya subido fuerte no significa que siga subiendo. No es recomendación de inversión.</p>
+</section>
+
+<!-- ===================== GRIDS ===================== -->
+<section id="tab-grids" class="panel" hidden>
+  
+  
+  
+  <p class="aviso-legal">Herramienta informativa. Los grids pierden en tendencias fuertes. No es recomendación de inversión.</p>
+  
+  
+  <div class="g-info">
+    <p>Miedo extremo (10) y semana pasada más movida que el promedio en las cuatro monedas. El calendario macro respondió y no hay eventos hoy. Los diarios de 4 h están tranquilos, pero los diarios (1d) son bajistas, así que conviene ir con prudencia.</p>
+    <p><b>🔔 Apertura NY hoy: 11:30 (Montevideo)</b></p>
+    <p>🗓️ Sin eventos de alto impacto hoy.</p>
+    <p class="t-dato">Fear &amp; Greed: 10 (Extreme Fear)</p>
+    <p class="t-dato">🕒 Generado: 23:49 (2026-11-27) · Para recalcular: doble clic en generar_grids.bat</p>
+  </div>
+  
+  
+  
+  <article class="c-activo">
+  
+    
+    
+    <div class="c-cab">
+      <h3>Bitcoin <small>BTC · sector reserva de valor · máx. 3x</small></h3>
+      <div class="c-precio">$59,944.41 <span class="baja">-2.24%</span></div>
+    </div>
+    <span class="g-ver CON_CUIDADO">⚠️ Abrir con cuidado</span>
+    
+    
+
+    <div class="g-bloque">
+      <h4>📅 Semana anterior <small>Lun 16 – Dom 22 nov</small></h4>
+      <p class="t-dato">Mín. <b>$55,130.00</b> · Máx. <b>$65,696.16</b> · Apertura $65,351.05 · Cierre $61,271.08</p>
+      <p class="t-dato">Rango <b>19.2%</b> · Subida máx. <b class="sube">+0.5%</b> · Caída máx. <b class="baja">-15.6%</b> · Cambio <b class="baja">-6.2%</b> · semana lateral</p>
+      <p class="t-dato">Hoy: <b>46%</b> dentro del rango (0 % = mínimo, 100 % = máximo)</p>
+      <p class="t-dato">Promedio 8 semanas: rango 10.7% · subida +1.9% · caída -7.7% → <b>↑ más movida</b> que lo normal · Velas: Binance spot</p>
+    </div>
+
+    <div class="g-bloque">
+      <h4>🔮 Próxima semana</h4>
+      <p>Rango probable: <b>$55,101.23 – $62,099.69</b> (±5.8%) · Sesgo <b class="baja">bajista</b> · ≈ 68% de probabilidad</p>
+      <p class="t-dato">Histórica (mediana 8 sem.): $56,196.15 – $60,877.81 (±3.9%)
+        · Vol. realizada 30 d: $56,106.76 – $63,782.06 (±6.4%)
+        · Implícita (DVOL): $55,625.19 – $64,263.63 (±7.2%, DVOL 52)</p>
+      <p class="t-dato">Sesgo calculado: ADX diario 50, EMA20 &lt; EMA50, precio bajo la EMA20, OI 24 h -0.0 %.</p>
+      <p class="t-dato">🧱 Borde inferior cerca de: mínimo semana anterior ($55,130.00) → puede actuar como soporte.</p>
+      <p><b>Claude:</b> Es una estimación estadística, no una predicción: ADX diario 50 con EMAs bajistas, y el piso coincide con el mínimo de la semana anterior (55130). La implícita de Deribit es más ancha (55625 a 64264).</p>
+      
+      
+      <div class="g-barra g-sem" role="img" aria-label="Semana anterior 55130.0 a 65696.16, proyección 55101.22594389956 a 62099.69127555421, precio 59944.41">
+        <div class="pista"></div>
+        <div class="rango ant" style="left:5.6%;width:89.0%"></div>
+        <div class="rango proy" style="left:5.4%;width:58.9%"></div>
+        <div class="zona muro" style="left:50.6%" title="60,468.92"></div><div class="zona muro" style="left:48.1%" title="60,169.20"></div><div class="zona muro" style="left:55.6%" title="61,068.37"></div><div class="zona muro" style="left:44.3%" title="59,719.62"></div><div class="zona muro" style="left:36.7%" title="58,820.45"></div><div class="zona muro" style="left:35.4%" title="58,670.59"></div>
+        <div class="punto" style="left:46.2%"></div><span class="e ar px" style="left:46.2%">Precio</span>
+        <span class="e ab" style="left:8%">Mín. sem.</span><span class="e ab" style="left:92%">Máx. sem.</span>
+      </div>
+      <p class="g-ley"><i style="background:var(--tenue)"></i>semana anterior<i style="background:var(--link)"></i>proyección<i style="background:var(--fuerte);border-radius:50%"></i>precio<i style="background:var(--naranja)"></i>muro del libro</p>
+      
+    </div>
+
+
+    <div class="g-tabs" role="tablist">
+      <button class="g-tab activo" type="button" data-g="diario">Grid diario <small>72 h</small></button>
+      <button class="g-tab" type="button" data-g="semanal">Grid semanal <small>7 días</small></button>
+    </div>
+    <div class="g-panel" data-g="diario">
+  
+  
+  <table class="g-par">
+    <tr><th>Tipo</th><td>Futures Neutral</td></tr>
+    <tr><th>Rango inferior</th><td>56,186.60<button class="g-cop" type="button" data-copiar="56186.6" aria-label="Copiar 56186.6">📋</button></td></tr>
+    <tr><th>Rango superior</th><td>64,559.30<button class="g-cop" type="button" data-copiar="64559.3" aria-label="Copiar 64559.3">📋</button></td></tr>
+    <tr><th>Grids</th><td>35<button class="g-cop" type="button" data-copiar="35" aria-label="Copiar grids">📋</button></td></tr>
+    <tr><th>Modo</th><td>geométrico</td></tr>
+    <tr><th>Stop inferior</th><td>55,016.20<button class="g-cop" type="button" data-copiar="55016.2" aria-label="Copiar 55016.2">📋</button></td></tr>
+    <tr><th>Stop superior</th><td>65,128.20<button class="g-cop" type="button" data-copiar="65128.2" aria-label="Copiar 65128.2">📋</button></td></tr>
+    <tr><th>Apalancamiento máx.</th><td>2x</td></tr>
+    <tr><th>Duración</th><td>72 h</td></tr>
+  </table>
+  <p class="t-dato">Ganancia neta por grid: <b>0.30%</b> · Distancia al SL: <b>-8.2%</b> · Pérdida máx. si toca el stop: <b>−5.0%</b> del capital (estimada, sin contar deslizamiento)</p>
+  <p class="t-dato">🎲 Probabilidad en 72 h (opciones de Deribit): tocar el rango inferior <b>21%</b> · superior <b>8%</b> · stop inferior <b>14%</b> · stop superior <b>6%</b> · quedarse en el rango: al menos <b>70%</b></p>
+  <p class="t-dato">Movimiento esperado 24 h: ±1.5% · 72 h: ±3.7%</p>
+  <div class="g-barra" role="img" aria-label="Stop 55016.2, rango 56186.6 a 64559.3, precio 59944.41">
+    <div class="pista"></div><div class="rango" style="left:15.7%;width:73.89999999999999%"></div>
+    <div class="zona muro" style="left:53.5%" title="60,468.92"></div><div class="zona muro" style="left:50.9%" title="60,169.20"></div><div class="zona muro" style="left:58.8%" title="61,068.37"></div><div class="zona muro" style="left:46.9%" title="59,719.62"></div><div class="zona muro" style="left:38.9%" title="58,820.45"></div><div class="zona muro" style="left:37.6%" title="58,670.59"></div><div class="zona liq" style="left:89.9%" title="64,590.10"></div><div class="zona liq" style="left:76.7%" title="63,091.49"></div><div class="zona liq" style="left:92.5%" title="64,889.82"></div><div class="zona liq" style="left:18.4%" title="56,497.61"></div><div class="zona liq" style="left:15.8%" title="56,197.88"></div>
+    <div class="m" style="left:48.9%"></div>
+    <span class="e ar px" style="left:48.9%">Precio</span>
+    <span class="e ab" style="left:20%">Inf.</span><span class="e ab" style="left:80%">Sup.</span>
+    <div class="m" style="left:5.4%;background:var(--baja)"></div><span class="e ar sl" style="left:5.4%">SL</span>
+    <div class="m" style="left:94.6%;background:var(--baja)"></div><span class="e ar sl" style="left:94.6%">SL</span>
+  </div>
+  <p class="g-ley"><i style="background:var(--acento)"></i>rango<i style="background:var(--link)"></i>muro del libro<i style="background:var(--naranja)"></i>liquidaciones</p>
+  <p class="c-vigilar">🚪 Cerrar si: Cierra una vela de 4 h fuera del rango, o el funding supera ±0,05 %</p>
+  </div>
+    <div class="g-panel" data-g="semanal" hidden>
+  <span class="g-ver CON_CUIDADO">⚠️ Abrir con cuidado</span>
+  
+  <table class="g-par">
+    <tr><th>Tipo</th><td>Futures Neutral</td></tr>
+    <tr><th>Rango inferior</th><td>56,186.60<button class="g-cop" type="button" data-copiar="56186.6" aria-label="Copiar 56186.6">📋</button></td></tr>
+    <tr><th>Rango superior</th><td>62,205.10<button class="g-cop" type="button" data-copiar="62205.1" aria-label="Copiar 62205.1">📋</button></td></tr>
+    <tr><th>Grids</th><td>25<button class="g-cop" type="button" data-copiar="25" aria-label="Copiar grids">📋</button></td></tr>
+    <tr><th>Modo</th><td>geométrico</td></tr>
+    <tr><th>Stop inferior</th><td>54,685.20<button class="g-cop" type="button" data-copiar="54685.2" aria-label="Copiar 54685.2">📋</button></td></tr>
+    <tr><th>Stop superior</th><td>65,809.90<button class="g-cop" type="button" data-copiar="65809.9" aria-label="Copiar 65809.9">📋</button></td></tr>
+    <tr><th>Apalancamiento máx.</th><td>2x</td></tr>
+    <tr><th>Duración</th><td>7 días</td></tr>
+  </table>
+  <p class="t-dato">Ganancia neta por grid: <b>0.31%</b> · Distancia al SL: <b>-8.8%</b> · Pérdida máx. si toca el stop: <b>−7.1%</b> del capital (estimada, sin contar deslizamiento)</p>
+  <p class="t-dato">🎲 Probabilidad en 168 h (opciones de Deribit): tocar el rango inferior <b>42%</b> · superior <b>58%</b> · stop inferior <b>29%</b> · stop superior <b>17%</b> · quedarse en el rango: al menos <b>&lt;1%</b></p>
+  
+  <div class="g-barra" role="img" aria-label="Stop 54685.2, rango 56186.6 a 62205.1, precio 59944.41">
+    <div class="pista"></div><div class="rango" style="left:17.4%;width:48.300000000000004%"></div>
+    <div class="zona muro" style="left:51.8%" title="60,468.92"></div><div class="zona muro" style="left:49.4%" title="60,169.20"></div><div class="zona muro" style="left:56.6%" title="61,068.37"></div><div class="zona muro" style="left:45.8%" title="59,719.62"></div><div class="zona muro" style="left:38.5%" title="58,820.45"></div><div class="zona muro" style="left:37.3%" title="58,670.59"></div><div class="zona liq" style="left:84.9%" title="64,590.10"></div><div class="zona liq" style="left:72.8%" title="63,091.49"></div><div class="zona liq" style="left:87.3%" title="64,889.82"></div><div class="zona liq" style="left:19.9%" title="56,497.61"></div><div class="zona liq" style="left:17.5%" title="56,197.88"></div>
+    <div class="m" style="left:47.6%"></div>
+    <span class="e ar px" style="left:47.6%">Precio</span>
+    <span class="e ab" style="left:20%">Inf.</span><span class="e ab" style="left:65.7%">Sup.</span>
+    <div class="m" style="left:5.4%;background:var(--baja)"></div><span class="e ar sl" style="left:5.4%">SL</span>
+    <div class="m" style="left:94.6%;background:var(--baja)"></div><span class="e ar sl" style="left:94.6%">SL</span>
+  </div>
+  <p class="g-ley"><i style="background:var(--acento)"></i>rango<i style="background:var(--link)"></i>muro del libro<i style="background:var(--naranja)"></i>liquidaciones</p>
+  <p class="c-vigilar">🚪 Cerrar si: Cierra una vela diaria fuera del rango, o el funding supera ±0,05 %</p>
+  </div>
+
+    
+    <p class="t-dato">Liquidez arriba (estimado): muros $60,468.92 / $60,169.20 / $61,068.37 · liquidaciones $64,590.10 / $63,091.49 / $64,889.82</p>
+    <p class="t-dato">Liquidez abajo (estimado): muros $59,719.62 / $58,820.45 / $58,670.59 · liquidaciones $52,900.94 / $56,497.61 / $56,197.88</p>
+    <p class="t-dato">El libro de Binance cubre −2.3% / +2.3%. <a href="https://www.coinglass.com/pro/futures/LiquidationHeatMap" target="_blank" rel="noopener">Verificar en CoinGlass ↗</a></p>
+    <p class="t-dato">Régimen: lateral · ADX 4h 16.4 · ATR 1d $3,002.75 (5.0%) · Funding +0.0064% · Long/short 3.02</p>
+    <p class="t-dato">Fuentes: velas Binance spot · semana Binance spot · derivados Binance futuros · libro Binance · Deribit DVOL</p>
+    
+    
+    <div class="g-panel" data-g="diario">
+      <p><b>Por qué (diario):</b> Régimen lateral (ADX 4h 16) y sin eventos macro. Pero el ADX diario es 50 con EMA20 &lt; EMA50, por eso bajo a 2x. Con Deribit a 72 h, tocar el SL tiene 14,5 %, el piso del rango 21,4 % y el techo 8,5 %. El TP de arriba funciona como segundo stop.</p>
+      <p><b>Riesgos:</b></p><ul class="ruido"><li>Tendencia bajista diaria fuerte</li><li>Miedo extremo: puede haber barridos de liquidez</li><li>El mínimo semanal 55130 está cerca del SL</li></ul>
+    </div><div class="g-panel" data-g="semanal" hidden>
+      <p><b>Por qué (semanal):</b> Rango angosto para 7 días: Deribit da 58,0 % de tocar el techo, 42,1 % el piso y 29,2 % el SL, cerca del límite de 35 %. Sirve solo si vigilás de cerca. El sesgo semanal es bajista.</p>
+      <p><b>Riesgos:</b></p><ul class="ruido"><li>Probabilidad de SL alta para 7 días</li><li>Ruptura bajista de la semana</li><li>Funding extremo</li></ul>
+    </div>
+  
+  </article>
+  
+  
+  <article class="c-activo">
+  
+    
+    
+    <div class="c-cab">
+      <h3>Hyperliquid <small>HYPE · sector DeFi / exchange on-chain · máx. 2x</small></h3>
+      <div class="c-precio">$64.32 <span class="baja">-0.95%</span></div>
+    </div>
+    <span class="g-ver CON_CUIDADO">⚠️ Abrir con cuidado</span>
+    
+    
+
+    <div class="g-bloque">
+      <h4>📅 Semana anterior <small>Lun 16 – Dom 22 nov</small></h4>
+      <p class="t-dato">Mín. <b>$55.80</b> · Máx. <b>$71.05</b> · Apertura $68.14 · Cierre $63.13</p>
+      <p class="t-dato">Rango <b>27.3%</b> · Subida máx. <b class="sube">+4.3%</b> · Caída máx. <b class="baja">-18.1%</b> · Cambio <b class="baja">-7.3%</b> · semana lateral</p>
+      <p class="t-dato">Hoy: <b>56%</b> dentro del rango (0 % = mínimo, 100 % = máximo)</p>
+      <p class="t-dato">Promedio 8 semanas: rango 19.6% · subida +6.0% · caída -11.2% → <b>↑ más movida</b> que lo normal · Velas: Binance spot</p>
+    </div>
+
+    <div class="g-bloque">
+      <h4>🔮 Próxima semana</h4>
+      <p>Rango probable: <b>$55.22 – $68.38</b> (±10.2%) · Sesgo <b class="baja">bajista</b> · ≈ 68% de probabilidad</p>
+      <p class="t-dato">Histórica (mediana 8 sem.): $56.70 – $68.43 (±9.1%)
+        · Vol. realizada 30 d: $57.02 – $71.62 (±11.3%)
+        · Implícita (DVOL): <b>sin volatilidad implícita</b> (Deribit no tiene DVOL de HYPE)</p>
+      <p class="t-dato">Sesgo calculado: ADX diario 32, EMA20 &lt; EMA50, precio bajo la EMA20, OI 24 h -2.6 %.</p>
+      <p class="t-dato">🧱 Borde inferior cerca de: liquidaciones ($54.83), liquidaciones ($56.44), mínimo semana anterior ($55.80) → puede actuar como soporte.</p><p class="t-dato">🧱 Borde superior cerca de: liquidaciones ($69.30), liquidaciones ($68.02) → puede actuar como resistencia.</p>
+      <p><b>Claude:</b> Es una estimación estadística, no una predicción: ADX diario 32 con EMA20 &lt; EMA50. El piso coincide con el mínimo de la semana anterior (55.8) y con liquidaciones en 54.83.</p>
+      
+      
+      <div class="g-barra g-sem" role="img" aria-label="Semana anterior 55.8 a 71.05, proyección 55.219377138612764 a 68.37820069806061, precio 64.32">
+        <div class="pista"></div>
+        <div class="rango ant" style="left:8.6%;width:86.0%"></div>
+        <div class="rango proy" style="left:5.4%;width:74.19999999999999%"></div>
+        <div class="zona muro" style="left:58.0%" title="64.56"></div><div class="zona muro" style="left:62.6%" title="65.37"></div><div class="zona muro" style="left:59.0%" title="64.72"></div><div class="zona muro" style="left:55.3%" title="64.08"></div><div class="zona muro" style="left:54.4%" title="63.92"></div><div class="zona muro" style="left:53.5%" title="63.76"></div>
+        <div class="punto" style="left:56.7%"></div><span class="e ar px" style="left:56.7%">Precio</span>
+        <span class="e ab" style="left:8.6%">Mín. sem.</span><span class="e ab" style="left:92%">Máx. sem.</span>
+      </div>
+      <p class="g-ley"><i style="background:var(--tenue)"></i>semana anterior<i style="background:var(--link)"></i>proyección<i style="background:var(--fuerte);border-radius:50%"></i>precio<i style="background:var(--naranja)"></i>muro del libro</p>
+      
+    </div>
+
+
+    <div class="g-tabs" role="tablist">
+      <button class="g-tab activo" type="button" data-g="diario">Grid diario <small>24 h</small></button>
+      <button class="g-tab" type="button" data-g="semanal">Grid semanal <small>7 días</small></button>
+    </div>
+    <div class="g-panel" data-g="diario">
+  
+  
+  <table class="g-par">
+    <tr><th>Tipo</th><td>Futures Neutral</td></tr>
+    <tr><th>Rango inferior</th><td>57.32<button class="g-cop" type="button" data-copiar="57.32" aria-label="Copiar 57.32">📋</button></td></tr>
+    <tr><th>Rango superior</th><td>69.52<button class="g-cop" type="button" data-copiar="69.52" aria-label="Copiar 69.52">📋</button></td></tr>
+    <tr><th>Grids</th><td>38<button class="g-cop" type="button" data-copiar="38" aria-label="Copiar grids">📋</button></td></tr>
+    <tr><th>Modo</th><td>geométrico</td></tr>
+    <tr><th>Stop inferior</th><td>56.23<button class="g-cop" type="button" data-copiar="56.23" aria-label="Copiar 56.23">📋</button></td></tr>
+    <tr><th>Stop superior</th><td>70.57<button class="g-cop" type="button" data-copiar="70.57" aria-label="Copiar 70.57">📋</button></td></tr>
+    <tr><th>Apalancamiento máx.</th><td>1x</td></tr>
+    <tr><th>Duración</th><td>24 h</td></tr>
+  </table>
+  <p class="t-dato">Ganancia neta por grid: <b>0.41%</b> · Distancia al SL: <b>-12.6%</b> · Pérdida máx. si toca el stop: <b>−4.3%</b> del capital (estimada, sin contar deslizamiento)</p>
+  <p class="t-dato">🎲 Probabilidad en 24 h (opciones de Deribit): tocar el rango inferior <b>2%</b> · superior <b>6%</b> · stop inferior <b>&lt;1%</b> · stop superior <b>4%</b> · quedarse en el rango: al menos <b>92%</b></p>
+  <p class="t-dato">Movimiento esperado 24 h: ±3.4% · 72 h: ±7.2%</p>
+  <div class="g-barra" role="img" aria-label="Stop 56.23, rango 57.32 a 69.52, precio 64.32">
+    <div class="pista"></div><div class="rango" style="left:12.1%;width:76.0%"></div>
+    <div class="zona muro" style="left:57.2%" title="64.56"></div><div class="zona muro" style="left:62.2%" title="65.37"></div><div class="zona muro" style="left:58.2%" title="64.72"></div><div class="zona muro" style="left:54.2%" title="64.08"></div><div class="zona muro" style="left:53.2%" title="63.92"></div><div class="zona muro" style="left:52.2%" title="63.76"></div><div class="zona liq" style="left:86.8%" title="69.30"></div><div class="zona liq" style="left:78.8%" title="68.02"></div><div class="zona liq" style="left:28.7%" title="59.98"></div><div class="zona liq" style="left:6.7%" title="56.44"></div>
+    <div class="m" style="left:55.7%"></div>
+    <span class="e ar px" style="left:55.7%">Precio</span>
+    <span class="e ab" style="left:20%">Inf.</span><span class="e ab" style="left:80%">Sup.</span>
+    <div class="m" style="left:5.4%;background:var(--baja)"></div><span class="e ar sl" style="left:5.4%">SL</span>
+    <div class="m" style="left:94.6%;background:var(--baja)"></div><span class="e ar sl" style="left:94.6%">SL</span>
+  </div>
+  <p class="g-ley"><i style="background:var(--acento)"></i>rango<i style="background:var(--link)"></i>muro del libro<i style="background:var(--naranja)"></i>liquidaciones</p>
+  <p class="c-vigilar">🚪 Cerrar si: Cierra una vela de 4 h fuera del rango, o el funding supera ±0,05 %</p>
+  </div>
+    <div class="g-panel" data-g="semanal" hidden>
+  <span class="g-ver CON_CUIDADO">⚠️ Abrir con cuidado</span>
+  
+  <table class="g-par">
+    <tr><th>Tipo</th><td>Futures Neutral</td></tr>
+    <tr><th>Rango inferior</th><td>57.32<button class="g-cop" type="button" data-copiar="57.32" aria-label="Copiar 57.32">📋</button></td></tr>
+    <tr><th>Rango superior</th><td>69.52<button class="g-cop" type="button" data-copiar="69.52" aria-label="Copiar 69.52">📋</button></td></tr>
+    <tr><th>Grids</th><td>38<button class="g-cop" type="button" data-copiar="38" aria-label="Copiar grids">📋</button></td></tr>
+    <tr><th>Modo</th><td>geométrico</td></tr>
+    <tr><th>Stop inferior</th><td>54.63<button class="g-cop" type="button" data-copiar="54.63" aria-label="Copiar 54.63">📋</button></td></tr>
+    <tr><th>Stop superior</th><td>72.22<button class="g-cop" type="button" data-copiar="72.22" aria-label="Copiar 72.22">📋</button></td></tr>
+    <tr><th>Apalancamiento máx.</th><td>1x</td></tr>
+    <tr><th>Duración</th><td>7 días</td></tr>
+  </table>
+  <p class="t-dato">Ganancia neta por grid: <b>0.41%</b> · Distancia al SL: <b>-15.1%</b> · Pérdida máx. si toca el stop: <b>−5.9%</b> del capital (estimada, sin contar deslizamiento)</p>
+  <p class="t-dato">🎲 Probabilidad en 168 h (opciones de Deribit): tocar el rango inferior <b>36%</b> · superior <b>52%</b> · stop inferior <b>22%</b> · stop superior <b>34%</b> · quedarse en el rango: al menos <b>12%</b></p>
+  
+  <div class="g-barra" role="img" aria-label="Stop 54.63, rango 57.32 a 69.52, precio 64.32">
+    <div class="pista"></div><div class="rango" style="left:19.0%;width:61.900000000000006%"></div>
+    <div class="zona muro" style="left:55.8%" title="64.56"></div><div class="zona muro" style="left:59.8%" title="65.37"></div><div class="zona muro" style="left:56.6%" title="64.72"></div><div class="zona muro" style="left:53.3%" title="64.08"></div><div class="zona muro" style="left:52.5%" title="63.92"></div><div class="zona muro" style="left:51.7%" title="63.76"></div><div class="zona liq" style="left:79.8%" title="69.30"></div><div class="zona liq" style="left:73.3%" title="68.02"></div><div class="zona liq" style="left:32.5%" title="59.98"></div><div class="zona liq" style="left:6.4%" title="54.83"></div><div class="zona liq" style="left:14.5%" title="56.44"></div>
+    <div class="m" style="left:54.5%"></div>
+    <span class="e ar px" style="left:54.5%">Precio</span>
+    <span class="e ab" style="left:20%">Inf.</span><span class="e ab" style="left:80%">Sup.</span>
+    <div class="m" style="left:5.4%;background:var(--baja)"></div><span class="e ar sl" style="left:5.4%">SL</span>
+    <div class="m" style="left:94.6%;background:var(--baja)"></div><span class="e ar sl" style="left:94.6%">SL</span>
+  </div>
+  <p class="g-ley"><i style="background:var(--acento)"></i>rango<i style="background:var(--link)"></i>muro del libro<i style="background:var(--naranja)"></i>liquidaciones</p>
+  <p class="c-vigilar">🚪 Cerrar si: Cierra una vela diaria fuera del rango, o el funding supera ±0,05 %</p>
+  </div>
+
+    
+    <p class="t-dato">Liquidez arriba (estimado): muros $64.56 / $65.37 / $64.72 · liquidaciones $69.30 / $68.02 / $73.49</p>
+    <p class="t-dato">Liquidez abajo (estimado): muros $64.08 / $63.92 / $63.76 · liquidaciones $59.98 / $54.83 / $56.44</p>
+    <p class="t-dato">El libro de Binance cubre −8.0% / +8.0%. <a href="https://www.coinglass.com/pro/futures/LiquidationHeatMap" target="_blank" rel="noopener">Verificar en CoinGlass ↗</a></p>
+    <p class="t-dato">Régimen: transición · ADX 4h 14.4 · ATR 1d $5.3813 (8.4%) · Funding +0.0002% · Long/short 1.67</p>
+    <p class="t-dato">Fuentes: velas Binance spot · semana Binance spot · derivados Binance futuros · libro Binance · sin volatilidad implícita</p>
+    
+    
+    <div class="g-panel" data-g="diario">
+      <p><b>Por qué (diario):</b> Régimen de transición con bandas ensanchándose (16,4 % contra 11 % de mediana) y ADX diario 32 bajista, por eso 24 h y 1x. Con Deribit a 24 h, tocar el SL tiene 0,9 %, el piso 2,0 % y el techo 5,6 %, con 92,4 % de quedarse en el rango. Las probabilidades son buenas, pero el rango es muy ancho y el régimen no es lateral limpio.</p>
+      <p><b>Riesgos:</b></p><ul class="ruido"><li>Transición con volatilidad en expansión</li><li>Tendencia diaria bajista</li><li>OI cayendo (-2,6 %)</li></ul>
+    </div><div class="g-panel" data-g="semanal" hidden>
+      <p><b>Por qué (semanal):</b> A 7 días Deribit da 21,8 % de tocar el SL, 36,3 % el piso y 51,5 % el techo: el rango se toca mucho. Solo con seguimiento, porque la semana pasada se movió 27 % y el sesgo es bajista.</p>
+      <p><b>Riesgos:</b></p><ul class="ruido"><li>Rango tocado en ambos lados</li><li>Semana pasada muy movida</li><li>El segundo stop (72,22) tiene 34,2 % de tocarse</li></ul>
+    </div>
+  
+  </article>
+  
+  
+  <article class="c-activo">
+  
+    
+    
+    <div class="c-cab">
+      <h3>Zcash <small>ZEC · sector privacidad · máx. 2x</small></h3>
+      <div class="c-precio">$749.87 <span class="sube">+1.38%</span></div>
+    </div>
+    <span class="g-ver CON_CUIDADO">⚠️ Abrir con cuidado</span>
+    
+    
+
+    <div class="g-bloque">
+      <h4>📅 Semana anterior <small>Lun 16 – Dom 22 nov</small></h4>
+      <p class="t-dato">Mín. <b>$679.48</b> · Máx. <b>$973.87</b> · Apertura $916.00 · Cierre $798.63</p>
+      <p class="t-dato">Rango <b>43.3%</b> · Subida máx. <b class="sube">+6.3%</b> · Caída máx. <b class="baja">-25.8%</b> · Cambio <b class="baja">-12.8%</b> · semana lateral</p>
+      <p class="t-dato">Hoy: <b>24%</b> dentro del rango (0 % = mínimo, 100 % = máximo)</p>
+      <p class="t-dato">Promedio 8 semanas: rango 30.5% · subida +8.3% · caída -16.2% → <b>↑ más movida</b> que lo normal · Velas: Binance spot</p>
+    </div>
+
+    <div class="g-bloque">
+      <h4>🔮 Próxima semana</h4>
+      <p>Rango probable: <b>$601.92 – $814.58</b> (±14.2%) · Sesgo <b class="baja">bajista</b> · ≈ 68% de probabilidad</p>
+      <p class="t-dato">Histórica (mediana 8 sem.): $625.43 – $814.17 (±12.6%)
+        · Vol. realizada 30 d: $631.59 – $868.15 (±15.8%)
+        · Implícita (DVOL): <b>sin volatilidad implícita</b> (Deribit no tiene DVOL de ZEC)</p>
+      <p class="t-dato">Sesgo calculado: ADX diario 31, EMA20 &lt; EMA50, precio bajo la EMA20, OI 24 h -0.6 %.</p>
+      <p class="t-dato">🧱 Borde superior cerca de: liquidaciones ($792.99), liquidaciones ($837.98) → puede actuar como resistencia.</p>
+      <p><b>Claude:</b> Es una estimación estadística, no una predicción y es muy ancha (±14 %): ADX diario 31 con EMA20 &lt; EMA50. El techo coincide con liquidaciones cerca de 793 y 838.</p>
+      
+      
+      <div class="g-barra g-sem" role="img" aria-label="Semana anterior 679.48 a 973.87, proyección 601.9245995873268 a 814.5804928140665, precio 749.87">
+        <div class="pista"></div>
+        <div class="rango ant" style="left:24.0%;width:70.6%"></div>
+        <div class="rango proy" style="left:5.4%;width:51.0%"></div>
+        <div class="zona muro" style="left:42.0%" title="754.56"></div><div class="zona muro" style="left:41.5%" title="752.68"></div><div class="zona muro" style="left:43.3%" title="760.18"></div><div class="zona muro" style="left:39.3%" title="743.31"></div><div class="zona muro" style="left:40.2%" title="747.06"></div><div class="zona muro" style="left:39.7%" title="745.18"></div>
+        <div class="punto" style="left:40.9%"></div><span class="e ar px" style="left:40.9%">Precio</span>
+        <span class="e ab" style="left:24.0%">Mín. sem.</span><span class="e ab" style="left:92%">Máx. sem.</span>
+      </div>
+      <p class="g-ley"><i style="background:var(--tenue)"></i>semana anterior<i style="background:var(--link)"></i>proyección<i style="background:var(--fuerte);border-radius:50%"></i>precio<i style="background:var(--naranja)"></i>muro del libro</p>
+      
+    </div>
+
+
+    <div class="g-tabs" role="tablist">
+      <button class="g-tab activo" type="button" data-g="diario">Grid diario <small>24 h</small></button>
+      <button class="g-tab" type="button" data-g="semanal">Grid semanal <small>7 días</small></button>
+    </div>
+    <div class="g-panel" data-g="diario">
+  
+  
+  <table class="g-par">
+    <tr><th>Tipo</th><td>Spot grid</td></tr>
+    <tr><th>Rango inferior</th><td>662.62<button class="g-cop" type="button" data-copiar="662.62" aria-label="Copiar 662.62">📋</button></td></tr>
+    <tr><th>Rango superior</th><td>809.97<button class="g-cop" type="button" data-copiar="809.97" aria-label="Copiar 809.97">📋</button></td></tr>
+    <tr><th>Grids</th><td>33<button class="g-cop" type="button" data-copiar="33" aria-label="Copiar grids">📋</button></td></tr>
+    <tr><th>Modo</th><td>geométrico</td></tr>
+    <tr><th>Stop loss</th><td>655.03<button class="g-cop" type="button" data-copiar="655.03" aria-label="Copiar 655.03">📋</button></td></tr>
+    <tr><th>Take profit</th><td>841.30<button class="g-cop" type="button" data-copiar="841.3" aria-label="Copiar 841.3">📋</button></td></tr>
+    <tr><th>Apalancamiento máx.</th><td>1x</td></tr>
+    <tr><th>Duración</th><td>24 h</td></tr>
+  </table>
+  <p class="t-dato">Ganancia neta por grid: <b>0.41%</b> · Distancia al SL: <b>-12.6%</b> · Pérdida máx. si toca el stop: <b>−9.0%</b> del capital (estimada, sin contar deslizamiento)</p>
+  <p class="t-dato">🎲 Probabilidad en 24 h (estimada con volatilidad histórica, no es de mercado: Deribit no tiene opciones de esta moneda): tocar el rango inferior <b>11%</b> · superior <b>32%</b> · stop loss <b>8%</b> · take profit <b>14%</b> · quedarse en el rango: al menos <b>57%</b></p>
+  <p class="t-dato">Movimiento esperado 24 h: ±7.7% · 72 h: ±13.3%</p>
+  <div class="g-barra" role="img" aria-label="Stop 655.03, rango 662.62 a 809.97, precio 749.87">
+    <div class="pista"></div><div class="rango" style="left:9.0%;width:70.6%"></div>
+    <div class="zona muro" style="left:53.1%" title="754.56"></div><div class="zona muro" style="left:52.2%" title="752.68"></div><div class="zona muro" style="left:55.8%" title="760.18"></div><div class="zona muro" style="left:47.7%" title="743.31"></div><div class="zona muro" style="left:49.5%" title="747.06"></div><div class="zona muro" style="left:48.6%" title="745.18"></div><div class="zona liq" style="left:66.1%" title="781.74"></div><div class="zona liq" style="left:71.5%" title="792.99"></div><div class="zona liq" style="left:93.1%" title="837.98"></div><div class="zona liq" style="left:8.6%" title="661.76"></div><div class="zona liq" style="left:1.4%" title="646.76"></div><div class="zona liq" style="left:3.2%" title="650.51"></div>
+    <div class="m" style="left:50.8%"></div>
+    <span class="e ar px" style="left:50.8%">Precio</span>
+    <span class="e ab" style="left:20%">Inf.</span><span class="e ab" style="left:79.6%">Sup.</span>
+    <div class="m" style="left:5.4%;background:var(--baja)"></div><span class="e ar sl" style="left:5.4%">SL</span>
+    <div class="m" style="left:94.6%;background:var(--sube)"></div><span class="e ar tp" style="left:94.6%">TP</span>
+  </div>
+  <p class="g-ley"><i style="background:var(--acento)"></i>rango<i style="background:var(--link)"></i>muro del libro<i style="background:var(--naranja)"></i>liquidaciones</p>
+  <p class="c-vigilar">🚪 Cerrar si: Cierra una vela de 4 h fuera del rango, o el funding supera ±0,05 %</p>
+  </div>
+    <div class="g-panel" data-g="semanal" hidden>
+  <span class="g-ver NO_ABRIR">❌ No abrir esta semana</span>
+  
+  <table class="g-par">
+    <tr><th>Tipo</th><td>Spot grid</td></tr>
+    <tr><th>Rango inferior</th><td>708.92<button class="g-cop" type="button" data-copiar="708.92" aria-label="Copiar 708.92">📋</button></td></tr>
+    <tr><th>Rango superior</th><td>787.41<button class="g-cop" type="button" data-copiar="787.41" aria-label="Copiar 787.41">📋</button></td></tr>
+    <tr><th>Grids</th><td>14<button class="g-cop" type="button" data-copiar="14" aria-label="Copiar grids">📋</button></td></tr>
+    <tr><th>Modo</th><td>geométrico</td></tr>
+    <tr><th>Stop loss</th><td>655.03<button class="g-cop" type="button" data-copiar="655.03" aria-label="Copiar 655.03">📋</button></td></tr>
+    <tr><th>Take profit</th><td>841.30<button class="g-cop" type="button" data-copiar="841.3" aria-label="Copiar 841.3">📋</button></td></tr>
+    <tr><th>Apalancamiento máx.</th><td>1x</td></tr>
+    <tr><th>Duración</th><td>7 días</td></tr>
+  </table>
+  <p class="t-dato">Ganancia neta por grid: <b>0.55%</b> · Distancia al SL: <b>-12.6%</b> · Pérdida máx. si toca el stop: <b>−11.1%</b> del capital (estimada, sin contar deslizamiento)</p>
+  <p class="t-dato">🎲 Probabilidad en 168 h (estimada con volatilidad histórica, no es de mercado: Deribit no tiene opciones de esta moneda): tocar el rango inferior <b>78%</b> · superior <b>81%</b> · stop loss <b>51%</b> · take profit <b>57%</b> · quedarse en el rango: al menos <b>&lt;1%</b></p>
+  
+  <div class="g-barra" role="img" aria-label="Stop 655.03, rango 708.92 a 787.41, precio 749.87">
+    <div class="pista"></div><div class="rango" style="left:31.2%;width:37.599999999999994%"></div>
+    <div class="zona muro" style="left:53.1%" title="754.56"></div><div class="zona muro" style="left:52.2%" title="752.68"></div><div class="zona muro" style="left:55.8%" title="760.18"></div><div class="zona muro" style="left:47.7%" title="743.31"></div><div class="zona muro" style="left:49.5%" title="747.06"></div><div class="zona muro" style="left:48.6%" title="745.18"></div><div class="zona liq" style="left:66.1%" title="781.74"></div><div class="zona liq" style="left:71.5%" title="792.99"></div><div class="zona liq" style="left:93.1%" title="837.98"></div><div class="zona liq" style="left:8.6%" title="661.76"></div><div class="zona liq" style="left:1.4%" title="646.76"></div><div class="zona liq" style="left:3.2%" title="650.51"></div>
+    <div class="m" style="left:50.8%"></div>
+    <span class="e ar px" style="left:50.8%">Precio</span>
+    <span class="e ab" style="left:31.2%">Inf.</span><span class="e ab" style="left:68.8%">Sup.</span>
+    <div class="m" style="left:5.4%;background:var(--baja)"></div><span class="e ar sl" style="left:5.4%">SL</span>
+    <div class="m" style="left:94.6%;background:var(--sube)"></div><span class="e ar tp" style="left:94.6%">TP</span>
+  </div>
+  <p class="g-ley"><i style="background:var(--acento)"></i>rango<i style="background:var(--link)"></i>muro del libro<i style="background:var(--naranja)"></i>liquidaciones</p>
+  <p class="c-vigilar">🚪 Cerrar si: Cierra una vela diaria fuera del rango, o el funding supera ±0,05 %</p>
+  </div>
+
+    
+    <p class="t-dato">Liquidez arriba (estimado): muros $754.56 / $752.68 / $760.18 · liquidaciones $781.74 / $792.99 / $837.98</p>
+    <p class="t-dato">Liquidez abajo (estimado): muros $743.31 / $747.06 / $745.18 · liquidaciones $661.76 / $646.76 / $650.51</p>
+    <p class="t-dato">El libro de Binance cubre −8.0% / +8.0%. <a href="https://www.coinglass.com/pro/futures/LiquidationHeatMap" target="_blank" rel="noopener">Verificar en CoinGlass ↗</a></p>
+    <p class="t-dato">Régimen: transición · ADX 4h 20.3 · ATR 1d $107.77 (14.4%) · Funding +0.0075% · Long/short 0.91</p>
+    <p class="t-dato">Fuentes: velas Binance spot · semana Binance spot · derivados Binance futuros · libro Binance · sin volatilidad implícita</p>
+    
+    
+    <div class="g-panel" data-g="diario">
+      <p><b>Por qué (diario):</b> Ajusto la base: su techo en 901.89 casi no se toca (1,7 %) y deja plata ociosa, mientras el piso en 708.92 se toca 46,6 %. Uso el mínimo de 72 h (662.62, cerca del cluster de liquidaciones en 661.76) como piso y el +1σ a 24 h (809.97) como techo. No calculo la probabilidad del rango ajustado; las de la base son por volatilidad histórica. Transición con vol diaria de 7,7 %: ojo.</p>
+      <p><b>Riesgos:</b></p><ul class="ruido"><li>Volatilidad muy alta</li><li>Tendencia diaria bajista (ADX 1d 31)</li><li>Probabilidades sin opciones de mercado, solo estimación propia</li></ul>
+    </div><div class="g-panel" data-g="semanal" hidden>
+      <p><b>Por qué (semanal):</b> La estimación histórica da 50,7 % de tocar el SL, muy por encima del límite de 35 %. El rango es angosto para una moneda que se movió 43 % la semana pasada. No abrir.</p>
+      <p><b>Riesgos:</b></p><ul class="ruido"><li>SL muy probable</li><li>Rango angosto para esta volatilidad</li><li>Sesgo bajista</li></ul>
+    </div>
+  
+  </article>
+  
+  
+  <article class="c-activo">
+  
+    
+    
+    <div class="c-cab">
+      <h3>NEAR Protocol <small>NEAR · sector IA · máx. 2x</small></h3>
+      <div class="c-precio">$3.045 <span class="baja">-2.28%</span></div>
+    </div>
+    <span class="g-ver CON_CUIDADO">⚠️ Abrir con cuidado</span>
+    
+    
+
+    <div class="g-bloque">
+      <h4>📅 Semana anterior <small>Lun 16 – Dom 22 nov</small></h4>
+      <p class="t-dato">Mín. <b>$2.55</b> · Máx. <b>$3.477</b> · Apertura $3.216 · Cierre $2.986</p>
+      <p class="t-dato">Rango <b>36.4%</b> · Subida máx. <b class="sube">+8.1%</b> · Caída máx. <b class="baja">-20.7%</b> · Cambio <b class="baja">-7.2%</b> · semana lateral</p>
+      <p class="t-dato">Hoy: <b>53%</b> dentro del rango (0 % = mínimo, 100 % = máximo)</p>
+      <p class="t-dato">Promedio 8 semanas: rango 29.9% · subida +6.8% · caída -17.7% → <b>↑ más movida</b> que lo normal · Velas: Binance spot</p>
+    </div>
+
+    <div class="g-bloque">
+      <h4>🔮 Próxima semana</h4>
+      <p>Rango probable: <b>$2.3754 – $3.2821</b> (±14.9%) · Sesgo <b class="baja">bajista</b> · ≈ 68% de probabilidad</p>
+      <p class="t-dato">Histórica (mediana 8 sem.): $2.3764 – $3.302 (±15.2%)
+        · Vol. realizada 30 d: $2.6011 – $3.4889 (±14.6%)
+        · Implícita (DVOL): <b>sin volatilidad implícita</b> (Deribit no tiene DVOL de NEAR)</p>
+      <p class="t-dato">Sesgo calculado: ADX diario 28, EMA20 &lt; EMA50, precio bajo la EMA20, OI 24 h -7.2 %.</p>
+      <p class="t-dato">🧱 Borde superior cerca de: liquidaciones ($3.2353), liquidaciones ($3.2201) → puede actuar como resistencia.</p>
+      <p><b>Claude:</b> Es una estimación estadística, no una predicción: ADX diario 28 con EMA20 &lt; EMA50 y OI cayendo. El techo coincide con liquidaciones en 3.22-3.24.</p>
+      
+      
+      <div class="g-barra g-sem" role="img" aria-label="Semana anterior 2.55 a 3.477, proyección 2.3753826961202504 a 3.282138043565635, precio 3.045">
+        <div class="pista"></div>
+        <div class="rango ant" style="left:19.5%;width:75.1%"></div>
+        <div class="rango proy" style="left:5.4%;width:73.39999999999999%"></div>
+        <div class="zona muro" style="left:60.6%" title="3.0564"></div><div class="zona muro" style="left:61.2%" title="3.064"></div><div class="zona muro" style="left:64.3%" title="3.1021"></div><div class="zona muro" style="left:58.7%" title="3.0336"></div><div class="zona muro" style="left:54.4%" title="2.9803"></div><div class="zona muro" style="left:57.5%" title="3.0184"></div>
+        <div class="punto" style="left:59.6%"></div><span class="e ar px" style="left:59.6%">Precio</span>
+        <span class="e ab" style="left:19.5%">Mín. sem.</span><span class="e ab" style="left:92%">Máx. sem.</span>
+      </div>
+      <p class="g-ley"><i style="background:var(--tenue)"></i>semana anterior<i style="background:var(--link)"></i>proyección<i style="background:var(--fuerte);border-radius:50%"></i>precio<i style="background:var(--naranja)"></i>muro del libro</p>
+      
+    </div>
+
+
+    <div class="g-tabs" role="tablist">
+      <button class="g-tab activo" type="button" data-g="diario">Grid diario <small>24 h</small></button>
+      <button class="g-tab" type="button" data-g="semanal">Grid semanal <small>7 días</small></button>
+    </div>
+    <div class="g-panel" data-g="diario">
+  
+  
+  <table class="g-par">
+    <tr><th>Tipo</th><td>Futures Neutral</td></tr>
+    <tr><th>Rango inferior</th><td>2.643<button class="g-cop" type="button" data-copiar="2.643" aria-label="Copiar 2.643">📋</button></td></tr>
+    <tr><th>Rango superior</th><td>3.384<button class="g-cop" type="button" data-copiar="3.384" aria-label="Copiar 3.384">📋</button></td></tr>
+    <tr><th>Grids</th><td>49<button class="g-cop" type="button" data-copiar="49" aria-label="Copiar grids">📋</button></td></tr>
+    <tr><th>Modo</th><td>geométrico</td></tr>
+    <tr><th>Stop inferior</th><td>2.54<button class="g-cop" type="button" data-copiar="2.54" aria-label="Copiar 2.54">📋</button></td></tr>
+    <tr><th>Stop superior</th><td>3.487<button class="g-cop" type="button" data-copiar="3.487" aria-label="Copiar 3.487">📋</button></td></tr>
+    <tr><th>Apalancamiento máx.</th><td>1x</td></tr>
+    <tr><th>Duración</th><td>24 h</td></tr>
+  </table>
+  <p class="t-dato">Ganancia neta por grid: <b>0.41%</b> · Distancia al SL: <b>-16.6%</b> · Pérdida máx. si toca el stop: <b>−6.1%</b> del capital (estimada, sin contar deslizamiento)</p>
+  <p class="t-dato">🎲 Probabilidad en 24 h (estimada con volatilidad histórica, no es de mercado: Deribit no tiene opciones de esta moneda): tocar el rango inferior <b>2%</b> · superior <b>8%</b> · stop inferior <b>&lt;1%</b> · stop superior <b>2%</b> · quedarse en el rango: al menos <b>91%</b></p>
+  <p class="t-dato">Movimiento esperado 24 h: ±5.9% · 72 h: ±10.2%</p>
+  <div class="g-barra" role="img" aria-label="Stop 2.54, rango 2.643 a 3.384, precio 3.045">
+    <div class="pista"></div><div class="rango" style="left:15.1%;width:69.80000000000001%"></div>
+    <div class="zona muro" style="left:54.0%" title="3.0564"></div><div class="zona muro" style="left:54.8%" title="3.064"></div><div class="zona muro" style="left:58.4%" title="3.1021"></div><div class="zona muro" style="left:51.9%" title="3.0336"></div><div class="zona muro" style="left:46.9%" title="2.9803"></div><div class="zona muro" style="left:50.5%" title="3.0184"></div><div class="zona liq" style="left:70.9%" title="3.2353"></div><div class="zona liq" style="left:65.2%" title="3.1744"></div><div class="zona liq" style="left:69.5%" title="3.2201"></div><div class="zona liq" style="left:30.7%" title="2.809"></div><div class="zona liq" style="left:39.3%" title="2.9004"></div><div class="zona liq" style="left:32.2%" title="2.8242"></div>
+    <div class="m" style="left:53.0%"></div>
+    <span class="e ar px" style="left:53.0%">Precio</span>
+    <span class="e ab" style="left:20%">Inf.</span><span class="e ab" style="left:80%">Sup.</span>
+    <div class="m" style="left:5.4%;background:var(--baja)"></div><span class="e ar sl" style="left:5.4%">SL</span>
+    <div class="m" style="left:94.6%;background:var(--baja)"></div><span class="e ar sl" style="left:94.6%">SL</span>
+  </div>
+  <p class="g-ley"><i style="background:var(--acento)"></i>rango<i style="background:var(--link)"></i>muro del libro<i style="background:var(--naranja)"></i>liquidaciones</p>
+  <p class="c-vigilar">🚪 Cerrar si: Cierra una vela de 4 h fuera del rango, o el funding supera ±0,05 %</p>
+  </div>
+    <div class="g-panel" data-g="semanal" hidden>
+  <span class="g-ver CON_CUIDADO">⚠️ Abrir con cuidado</span>
+  
+  <table class="g-par">
+    <tr><th>Tipo</th><td>Spot grid</td></tr>
+    <tr><th>Rango inferior</th><td>2.643<button class="g-cop" type="button" data-copiar="2.643" aria-label="Copiar 2.643">📋</button></td></tr>
+    <tr><th>Rango superior</th><td>3.276<button class="g-cop" type="button" data-copiar="3.276" aria-label="Copiar 3.276">📋</button></td></tr>
+    <tr><th>Grids</th><td>43<button class="g-cop" type="button" data-copiar="43" aria-label="Copiar grids">📋</button></td></tr>
+    <tr><th>Modo</th><td>geométrico</td></tr>
+    <tr><th>Stop loss</th><td>2.479<button class="g-cop" type="button" data-copiar="2.479" aria-label="Copiar 2.479">📋</button></td></tr>
+    <tr><th>Take profit</th><td>3.439<button class="g-cop" type="button" data-copiar="3.439" aria-label="Copiar 3.439">📋</button></td></tr>
+    <tr><th>Apalancamiento máx.</th><td>1x</td></tr>
+    <tr><th>Duración</th><td>7 días</td></tr>
+  </table>
+  <p class="t-dato">Ganancia neta por grid: <b>0.30%</b> · Distancia al SL: <b>-18.6%</b> · Pérdida máx. si toca el stop: <b>−14.5%</b> del capital (estimada, sin contar deslizamiento)</p>
+  <p class="t-dato">🎲 Probabilidad en 168 h (estimada con volatilidad histórica, no es de mercado: Deribit no tiene opciones de esta moneda): tocar el rango inferior <b>37%</b> · superior <b>64%</b> · stop loss <b>19%</b> · take profit <b>44%</b> · quedarse en el rango: al menos <b>&lt;1%</b></p>
+  
+  <div class="g-barra" role="img" aria-label="Stop 2.479, rango 2.643 a 3.276, precio 3.045">
+    <div class="pista"></div><div class="rango" style="left:20.6%;width:58.9%"></div>
+    <div class="zona muro" style="left:59.1%" title="3.0564"></div><div class="zona muro" style="left:59.8%" title="3.064"></div><div class="zona muro" style="left:63.3%" title="3.1021"></div><div class="zona muro" style="left:56.9%" title="3.0336"></div><div class="zona muro" style="left:52.0%" title="2.9803"></div><div class="zona muro" style="left:55.5%" title="3.0184"></div><div class="zona liq" style="left:75.7%" title="3.2353"></div><div class="zona liq" style="left:70.0%" title="3.1744"></div><div class="zona liq" style="left:74.3%" title="3.2201"></div><div class="zona liq" style="left:36.1%" title="2.809"></div><div class="zona liq" style="left:44.5%" title="2.9004"></div><div class="zona liq" style="left:37.5%" title="2.8242"></div>
+    <div class="m" style="left:58.0%"></div>
+    <span class="e ar px" style="left:58.0%">Precio</span>
+    <span class="e ab" style="left:20.6%">Inf.</span><span class="e ab" style="left:79.5%">Sup.</span>
+    <div class="m" style="left:5.4%;background:var(--baja)"></div><span class="e ar sl" style="left:5.4%">SL</span>
+    <div class="m" style="left:94.6%;background:var(--sube)"></div><span class="e ar tp" style="left:94.6%">TP</span>
+  </div>
+  <p class="g-ley"><i style="background:var(--acento)"></i>rango<i style="background:var(--link)"></i>muro del libro<i style="background:var(--naranja)"></i>liquidaciones</p>
+  <p class="c-vigilar">🚪 Cerrar si: Cierra una vela diaria fuera del rango, o el funding supera ±0,05 %</p>
+  </div>
+
+    
+    <p class="t-dato">Liquidez arriba (estimado): muros $3.0564 / $3.064 / $3.1021 · liquidaciones $3.2353 / $3.1744 / $3.2201</p>
+    <p class="t-dato">Liquidez abajo (estimado): muros $3.0336 / $2.9803 / $3.0184 · liquidaciones $2.809 / $2.9004 / $2.8242</p>
+    <p class="t-dato">El libro de Binance cubre −8.0% / +8.0%. <a href="https://www.coinglass.com/pro/futures/LiquidationHeatMap" target="_blank" rel="noopener">Verificar en CoinGlass ↗</a></p>
+    <p class="t-dato">Régimen: transición · ADX 4h 13.4 · ATR 1d $0.327097 (10.7%) · Funding +0.0100% · Long/short 1.43</p>
+    <p class="t-dato">Fuentes: velas Binance spot · semana Binance spot · derivados Binance futuros · libro Binance · sin volatilidad implícita</p>
+    
+    <p class="t-dato">🧠 Sector IA (Artificial Intelligence (AI), CoinGecko): <b class="baja">-1.4%</b> en 24 h · 0 titular(es) del sector hoy</p>
+    <div class="g-panel" data-g="diario">
+      <p><b>Por qué (diario):</b> Indicadores tranquilos (ADX 4h 13) pero régimen de transición y ADX diario 28 bajista. Sector IA: -1,35 % en 24 h y sin titulares hoy, así que no hay catalizador visible. La volatilidad histórica estima 0,2 % de tocar el SL y 90,8 % de quedarse en rango, pero pesala poco.</p>
+      <p><b>Riesgos:</b></p><ul class="ruido"><li>OI cayendo fuerte (-7,2 %)</li><li>Noticias de IA podrían sacarla del rango</li><li>Probabilidades basadas solo en volatilidad histórica</li></ul>
+    </div><div class="g-panel" data-g="semanal" hidden>
+      <p><b>Por qué (semanal):</b> La estimación histórica da 18,9 % de tocar el SL, 36,6 % el piso y 64,1 % el techo, así que el grid trabaja pero el rango se toca seguido. Elijo SPOT 1x por el sesgo bajista y para evitar liquidación.</p>
+      <p><b>Riesgos:</b></p><ul class="ruido"><li>Rango tocado en ambos lados</li><li>Semana pasada con 36 % de rango</li><li>Sector IA puede moverse con noticias</li></ul>
+    </div>
+  
+  </article>
+  
+  <p class="c-nota-legal">La proyección es estadística (≈ 68 % de probabilidad), no una predicción. Una noticia fuerte puede romper cualquier rango.</p>
+  
+</section>
+
+<footer>
+  <div class="arch">Archivo: <a href="archivo/2026-11-26.html">2026-11-26</a><a href="archivo/2026-11-24.html">2026-11-24</a><a href="archivo/2026-11-21.html">2026-11-21</a></div>
+  <p>Radar Macro · Herramienta de análisis informativo, no recomendación de inversión.</p>
+</footer>
+</main>
+
+<script>
+  const TABS = ["noticias", "x", "cripto", "tendencia", "grids"];
+
+  function abrir(tab) {
+    if (!TABS.includes(tab)) tab = "noticias";
+    document.querySelectorAll(".tab").forEach(b => b.classList.toggle("activo", b.dataset.tab === tab));
+    TABS.forEach(id => document.getElementById("tab-" + id).hidden = tab !== id);
+    try { localStorage.setItem("radar_tab", tab); } catch (e) {}
+  }
+  document.querySelectorAll(".tab").forEach(b => b.onclick = () => abrir(b.dataset.tab));
+  let inicial = "noticias";
+  try { inicial = localStorage.getItem("radar_tab") || "noticias"; } catch (e) {}
+
+  document.querySelectorAll(".g-cop").forEach(b => b.onclick = async () => {
+    try { await navigator.clipboard.writeText(b.dataset.copiar); b.textContent = "✅"; }
+    catch (e) { b.textContent = "❌"; }
+    setTimeout(() => b.textContent = "📋", 1200);
+  });
+  // Grid diario / semanal, por tarjeta
+  document.querySelectorAll(".g-tab").forEach(b => b.onclick = () => {
+    const card = b.closest("article");
+    card.querySelectorAll(".g-tab").forEach(x => x.classList.toggle("activo", x === b));
+    card.querySelectorAll(".g-panel").forEach(p => p.hidden = p.dataset.g !== b.dataset.g);
+  });
+  abrir(inicial);
+</script>
+</body>
+</html>

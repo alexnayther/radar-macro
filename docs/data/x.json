@@ -1,0 +1,46 @@
+{
+ "x": {
+  "ventana_horas": 24,
+  "generado": "2026-11-26T22:00:12.029658+00:00",
+  "publicaciones_leidas": 5,
+  "telegram": 0,
+  "blogs": 5,
+  "resumen": {
+   "titular": "Bitcoin sufrió una capitulación fuerte tras perder el piso del ciclo, según Checkmatey; ojo que es lectura de un analista, no hay noticias de Telegram en esta ventana.",
+   "sentimiento": "bajista",
+   "temas": [
+    {
+     "titulo": "Capitulación de Bitcoin y ruptura del mínimo del ciclo",
+     "resumen": "Checkmatey sostiene que BTC hizo un 'undercut' del mínimo del ciclo y que la capitulación ya supera en magnitud a la venta de julio. En otro post habla de unas semanas 'salvajes' en los mercados y de revisar cómo quedaron las métricas de rentabilidad de los inversores de Bitcoin. No se dan cifras en los textos que tengo.",
+     "tipo": "opinión",
+     "relevancia": 5,
+     "impacto": "BTC: presión bajista o fase de capitulación; históricamente estos eventos se miran como posible zona de fondo, pero acá no hay confirmación ni datos concretos. Alts: suelen amplificar el movimiento de BTC. Bolsa: el texto habla de turbulencia en 'mercados' en general, sin detalle.",
+     "fuentes": [
+      "Checkmatey"
+     ]
+    },
+    {
+     "titulo": "Tesis de largo plazo de Raoul Pal: '208 semanas'",
+     "resumen": "Pal plantea que los próximos cuatro años (208 semanas) lo cambian todo. Es una tesis de fondo, no una noticia del momento, y del extracto no surgen argumentos ni datos. Su otro post es solo una promo de Black Friday, sin valor para operar.",
+     "tipo": "opinión",
+     "relevancia": 2,
+     "impacto": "Sin impacto directo en precio hoy. Sirve como contexto alcista de largo plazo para cripto/macro si seguís su marco, pero el texto disponible es solo el título.",
+     "fuentes": [
+      "Raoul Pal"
+     ]
+    },
+    {
+     "titulo": "Diseño de chips open-source (Vitalik)",
+     "resumen": "Vitalik publicó un repaso introductorio sobre diseño de chips de código abierto. Es contenido técnico de fondo; del extracto no surge ningún vínculo con el mercado.",
+     "tipo": "opinión",
+     "relevancia": 1,
+     "impacto": "Sin impacto operativo inmediato en BTC, ETH ni alts.",
+     "fuentes": [
+      "Vitalik Buterin"
+     ]
+    }
+   ],
+   "alertas": []
+  }
+ }
+}
