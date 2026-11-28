@@ -163,6 +163,12 @@ footer .arch a{margin:0 .25rem}
 .g-sem .rango.proy{background:var(--link);opacity:.75}
 .g-sem .zona.muro{background:var(--naranja)}
 .g-sem .punto{position:absolute;top:38px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--fuerte);border:2px solid var(--panel)}
+.g-dos{display:grid;grid-template-columns:minmax(0,1fr);gap:.8rem;margin-top:.8rem}
+@media (min-width:900px){.g-dos{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.g-col{border:1px solid var(--borde);border-radius:12px;padding:.6rem .7rem;background:var(--panel)}
+.g-col-t{margin:.1rem 0 .3rem;font-size:1.02rem}.g-col-t small{color:var(--tenue);font-weight:400}
+.g-acciones{display:flex;flex-wrap:wrap;gap:.5rem;margin:.4rem 0}
+.g-acciones a,.g-acciones button{border:1px solid var(--borde);background:var(--panel2);color:var(--texto);border-radius:8px;padding:.45rem .8rem;font-size:.9rem;cursor:pointer;text-decoration:none}
 .g-tabs{display:flex;gap:.4rem;margin:.9rem 0 .3rem;border-bottom:1px solid var(--borde)}
 .g-tab{border:1px solid var(--borde);border-bottom:none;background:var(--panel2);color:var(--tenue);border-radius:8px 8px 0 0;padding:.35rem .8rem;cursor:pointer;font-size:.9rem}
 .g-tab.activo{background:var(--panel);color:var(--texto);font-weight:600}
@@ -492,7 +498,7 @@ footer .arch a{margin:0 .25rem}
     {% if pv %}<p>📊 <b>Perfil de volumen</b> ({{ pv.dias }} días): POC <b>{{ pv.poc|usd }}</b> · zona de valor {{ pv.val|usd }} – {{ pv.vah|usd }}{% if g.inferior <= pv.val and g.superior >= pv.vah %} · el grid cubre toda la zona de valor ✔️{% endif %}</p>{% endif %}
     <p class="g-cap">💵 Con <b data-cap-txt>$1,000</b>: por orden <b data-cap-mul="{{ lev / g.grids }}">—</b> (con {{ g.apalancamiento }}) · si toca el stop perdés <b class="baja" data-cap-pct="{{ g.perdida_max }}" data-signo="-">—</b>{% if bt %} · ganancia esperada por día según backtest <b data-cap-pct="{{ bt['ganancia_dia_%'] }}">—</b>{% endif %}. Binance pide un mínimo por orden (≈5 USDT en spot; en futuros de 5 a 100 USDT según la moneda).</p>
   </div>
-  </div>{% elif b %}
+  {% elif b %}
   <div class="g-barra" role="img" aria-label="Stop {{ g.stop_loss }}, rango {{ g.inferior }} a {{ g.superior }}, precio {{ m.indicadores.precio }}">
     <div class="pista"></div><div class="rango" style="left:{{ b.inf }}%;width:{{ b.sup - b.inf }}%"></div>
     {% for z in b.zonas %}<div class="zona {{ z.tipo }}" style="left:{{ z.pos }}%" title="{{ z.precio|usd }}"></div>{% endfor %}
@@ -518,7 +524,11 @@ footer .arch a{margin:0 .25rem}
     <ul>{% for e in D.macro.eventos %}<li><b>{{ e.hora }}</b> {{ e.pais }} · {{ e.evento }} (cons. {{ e.consenso }}, prev. {{ e.previo }}){% if e.ya_paso %} · ya salió{% endif %}</li>{% endfor %}</ul>
     {% else %}<p>🗓️ Sin eventos de alto impacto hoy.</p>{% endif %}
     {% if D.fear_greed %}<p class="t-dato">Fear &amp; Greed: {{ D.fear_greed.hoy }} ({{ D.fear_greed.clasificacion }})</p>{% endif %}
-    <p class="t-dato">🕒 Generado: {{ grids.generado }}{% if grids.fecha %} ({{ grids.fecha }}){% endif %}{% if grids.origen == 'informe' %} · Se actualiza a las 11:35{% endif %} · Para recalcular: doble clic en generar_grids.bat</p>
+    <p class="t-dato">🕒 Generado: {{ grids.generado }}{% if grids.fecha %} ({{ grids.fecha }}){% endif %} · Se recalcula solo a las 7:05 (lun-vie), 11:40, 16:40 y 22:10 (todos los días)</p>
+    <div class="g-acciones">
+      <button type="button" onclick="try{caches&&caches.keys().then(function(k){k.forEach(function(c){caches.delete(c)})})}catch(e){};location.reload()">↻ Recargar página</button>
+      <a href="https://github.com/alexnayther/radar-macro/actions/workflows/informe.yml" target="_blank" rel="noopener">⚙️ Recalcular ahora (GitHub → Run workflow → grids)</a>
+    </div>
   </div>
   {% if A.error %}<p class="g-aviso">⚠️ Claude no pudo revisar los grids hoy: se muestran los cálculos de Python.</p>{% endif %}
   {% for sym, m in D.monedas.items() %}
@@ -569,12 +579,10 @@ footer .arch a{margin:0 .25rem}
     </div>{% endif %}
 
 
-    <div class="g-tabs" role="tablist">
-      <button class="g-tab activo" type="button" data-g="diario">Grid diario <small>{{ g.duracion }}</small></button>
-      {% if g2 %}<button class="g-tab" type="button" data-g="semanal">Grid semanal <small>7 días</small></button>{% endif %}
+    <div class="g-dos">
+      <div class="g-col"><h4 class="g-col-t">📅 Grid diario <small>{{ g.duracion }}</small></h4>{{ tabla_grid(g, m, 'diario') }}</div>
+      {% if g2 %}<div class="g-col"><h4 class="g-col-t">🗓️ Grid semanal <small>7 días</small></h4>{{ tabla_grid(g2, m, 'semanal') }}</div>{% endif %}
     </div>
-    <div class="g-panel" data-g="diario">{{ tabla_grid(g, m, 'diario') }}</div>
-    {% if g2 %}<div class="g-panel" data-g="semanal" hidden>{{ tabla_grid(g2, m, 'semanal') }}</div>{% endif %}
 
     {% set mu = L.muros or {} %}
     <p class="t-dato">Liquidez arriba (estimado): muros {{ zonas(mu.arriba) }} · liquidaciones {{ zonas(L.liquidaciones.arriba) }}</p>
@@ -584,9 +592,9 @@ footer .arch a{margin:0 .25rem}
     {% if m.fuentes %}{% set F = m.fuentes %}<p class="t-dato">Fuentes: velas {{ F.velas }} · semana {{ F.semana }} · derivados {{ F.derivados }} · libro {{ F.libro }} · {{ F.volatilidad_implicita }}</p>
     {% if 'Hyperliquid' in (F.values()|join(' ')) %}<p class="g-aviso">ℹ️ Algunos datos de {{ sym }} salen de Hyperliquid (marcado arriba){% if m.mercados.futuros_en == 'Hyperliquid' %}: Binance futuros no responde desde la nube; el grid se abre igual en Binance (precios casi iguales){% endif %}. Sin historia de OI ni ratios long/short.</p>{% endif %}{% endif %}
     {% set S = (D.sectores or {}).get(m.sector) if m.sector else none %}{% if S %}<p class="t-dato">🧠 Sector {{ m.sector }}{% if S.categoria %} ({{ S.categoria }}, CoinGecko){% endif %}: {% if S['cambio_24h_%'] is not none %}<b class="{{ 'sube' if S['cambio_24h_%'] >= 0 else 'baja' }}">{{ "%+.1f"|format(S['cambio_24h_%']) }}%</b> en 24 h{% else %}sin dato{% endif %} · {{ S.titulares_hoy|length }} titular(es) del sector hoy</p>{% endif %}
-    {% for clave, x in (('diario', g), ('semanal', g2)) if x %}<div class="g-panel" data-g="{{ clave }}"{% if clave == 'semanal' %} hidden{% endif %}>
-      {% if x.porque %}<p><b>Por qué{% if g2 %} ({{ clave }}){% endif %}:</b> {{ x.porque }}</p>{% endif %}
-      {% if x.riesgos %}<p><b>Riesgos:</b></p><ul class="ruido">{% for r in x.riesgos %}<li>{{ r }}</li>{% endfor %}</ul>{% endif %}
+    {% for clave, x in (('diario', g), ('semanal', g2)) if x %}<div class="g-panel" data-g="{{ clave }}">
+      {% if x.porque %}<p><b>Por qué{% if g2 %} (grid {{ clave }}){% endif %}:</b> {{ x.porque }}</p>{% endif %}
+      {% if x.riesgos %}<p><b>Riesgos{% if g2 %} (grid {{ clave }}){% endif %}:</b></p><ul class="ruido">{% for r in x.riesgos %}<li>{{ r }}</li>{% endfor %}</ul>{% endif %}
     </div>{% endfor %}
   {% endif %}
   </article>

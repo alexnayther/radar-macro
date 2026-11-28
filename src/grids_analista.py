@@ -226,6 +226,14 @@ def validar(coin, m, g, clave="propuestas"):
         g["backtest"] = gx.backtest(g, m, coin, gp.horas(g["duracion"]))
     except Exception:  # noqa: BLE001
         g["backtest"] = None
+    bt = g["backtest"]
+    if bt:  # el último mes manda: si este mismo grid perdió seguido, no se recomienda abrirlo
+        if bt["ganadoras_%"] < 35 and g["veredicto"] != "NO_ABRIR":
+            g["veredicto"] = "NO_ABRIR"
+            avisos.append(f"veredicto bajado: en el backtest ganó solo el {bt['ganadoras_%']} % de las veces")
+        elif (bt["ganadoras_%"] < 50 or bt["neta_prom_%"] < 0) and g["veredicto"] == "ABRIR":
+            g["veredicto"] = "CON_CUIDADO"
+            avisos.append(f"veredicto bajado: backtest con {bt['ganadoras_%']} % ganadoras y {bt['neta_prom_%']:+.2f} % promedio")
     g["cono"] = gx.cono(m)
     g["barra"] = barra(g, m)
     g["escalera"] = escalera(g, m)
