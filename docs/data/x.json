@@ -1,46 +1,83 @@
 {
  "x": {
   "ventana_horas": 24,
-  "generado": "2026-11-26T22:00:12.029658+00:00",
-  "publicaciones_leidas": 5,
-  "telegram": 0,
-  "blogs": 5,
+  "generado": "2026-11-28T19:16:34.311569+00:00",
+  "publicaciones_leidas": 53,
+  "telegram": 51,
+  "blogs": 2,
   "resumen": {
-   "titular": "Bitcoin sufrió una capitulación fuerte tras perder el piso del ciclo, según Checkmatey; ojo que es lectura de un analista, no hay noticias de Telegram en esta ventana.",
+   "titular": "Miedo extremo con BTC en torno a los 60k y salidas sostenidas de ETFs, mientras WLFI se desploma más de 50% y USD1 pierde el peg.",
    "sentimiento": "bajista",
    "temas": [
     {
-     "titulo": "Capitulación de Bitcoin y ruptura del mínimo del ciclo",
-     "resumen": "Checkmatey sostiene que BTC hizo un 'undercut' del mínimo del ciclo y que la capitulación ya supera en magnitud a la venta de julio. En otro post habla de unas semanas 'salvajes' en los mercados y de revisar cómo quedaron las métricas de rentabilidad de los inversores de Bitcoin. No se dan cifras en los textos que tengo.",
-     "tipo": "opinión",
+     "titulo": "Miedo extremo y salidas de ETFs: el flujo institucional sigue vendiendo",
+     "resumen": "Los ETFs spot de BTC sumaron 8 jornadas seguidas de salidas (US$389M el 27/11, con IBIT liderando) y los de ETH llevan 10 (US$69M). Noviembre acumula US$5,39B de salidas en los de BTC, y según Whale Alert prestatarios cripto venden ETH para bajar deuda. El Fear & Greed está en 10. Por los montos de Whale Alert, BTC ronda los US$60k. Un trader de Hyperliquid abrió un short 12x de 1.000 BTC con liquidación en US$64.860. Hubo muchas transferencias grandes hacia Coinbase Institutional y desde ahí, pero de ellas solo se sabe que se movieron, no su intención. También se acuñaron US$500M en USDC.",
+     "tipo": "hecho",
      "relevancia": 5,
-     "impacto": "BTC: presión bajista o fase de capitulación; históricamente estos eventos se miran como posible zona de fondo, pero acá no hay confirmación ni datos concretos. Alts: suelen amplificar el movimiento de BTC. Bolsa: el texto habla de turbulencia en 'mercados' en general, sin detalle.",
+     "impacto": "Presión bajista sobre BTC y ETH mientras sigan las salidas. El miedo extremo a veces marca zonas de rebote, pero no hay señal de giro en el flujo. Ojo con squeezes si BTC sube hacia los 64-65k, donde liquidan los shorts apalancados. Los mints de USDC dan algo de liquidez de fondo, sin dirección clara.",
      "fuentes": [
-      "Checkmatey"
+      "WuBlockchain",
+      "Whale Alert",
+      "WatcherGuru",
+      "Lookonchain"
      ]
     },
     {
-     "titulo": "Tesis de largo plazo de Raoul Pal: '208 semanas'",
-     "resumen": "Pal plantea que los próximos cuatro años (208 semanas) lo cambian todo. Es una tesis de fondo, no una noticia del momento, y del extracto no surgen argumentos ni datos. Su otro post es solo una promo de Black Friday, sin valor para operar.",
-     "tipo": "opinión",
+     "titulo": "World Liberty Financial: WLFI se hunde y USD1 pierde el peg",
+     "resumen": "Según datos de Binance, WLFI cayó cerca de 59% en 24 h, con mínimo de 0,0158 USDT. USD1 se despegó brevemente hasta US$0,94, y Jump Crypto compró en el descuento para redimir a US$1 vía BitGo (retiró 43,26M USD1 de exchanges). Lookonchain reporta que la entidad de WLFI vendió 10.600 ETH y 1.378 mETH. Binance cerró posiciones long y short de los perpetuos de WLFI durante la noche, y hubo usuarios que reportan cierres con pérdida pese a estar en ganancia. Justin Sun acusa al proyecto de fraude a inversores y pide delistear WLFI y USD1; es una acusación suya, sin confirmación independiente en los textos.",
+     "tipo": "mixto",
+     "relevancia": 4,
+     "impacto": "Riesgo puntual sobre WLFI y USD1, con posible contagio de confianza a stablecoins no tradicionales y a tokens con respaldo político. Si hay delistings, más presión sobre WLFI. Efecto directo limitado sobre BTC y ETH, aunque las ventas de ETH de WLFI suman ruido.",
+     "fuentes": [
+      "WatcherGuru",
+      "WuBlockchain",
+      "Cointelegraph",
+      "Lookonchain",
+      "Whale Alert"
+     ]
+    },
+    {
+     "titulo": "Binance: dichos sobre un hackeo de US$6,3B (sin confirmar) y movimiento de SAFU",
+     "resumen": "WuBlockchain cita al co-CEO de Binance, He Yi, diciendo que un hackeo de US$6,3B podría estar vinculado a permisos excesivos durante la implementación de IA, y que después hicieron una simulación de ingeniería social que atrapó a 7 empleados. Es una sola fuente y el texto no da fecha ni detalles del incidente. Aparte, Whale Alert registró 7.500 BTC (US$447M) movidos desde Binance SAFU a una wallet desconocida. No hay nada que confirme que ambas cosas estén relacionadas.",
+     "tipo": "mixto",
+     "relevancia": 4,
+     "impacto": "Si se confirma un hackeo de esa escala, sería un riesgo de contraparte fuerte para BTC, alts y BNB. Por ahora hay que verlo como dato por verificar, no como hecho cerrado.",
+     "fuentes": [
+      "WuBlockchain",
+      "Whale Alert"
+     ]
+    },
+    {
+     "titulo": "Quiebra bancaria en EE.UU.",
+     "resumen": "WatcherGuru informa que los reguladores cerraron United Fidelity Bank (US$6.000M en activos), la mayor quiebra bancaria en EE.UU. desde abril de 2024. Es una sola fuente en este lote y no hay más detalles sobre causas ni contagio.",
+     "tipo": "hecho",
+     "relevancia": 3,
+     "impacto": "Podría presionar a la banca regional y la bolsa si aparecen más casos. En el pasado estos episodios alimentaron la narrativa de BTC como refugio, pero con el flujo actual de ETFs eso hoy no se ve. Dólar: sin señal clara.",
+     "fuentes": [
+      "WatcherGuru"
+     ]
+    },
+    {
+     "titulo": "Adopción regulada: Brasil, Malasia y Rusia",
+     "resumen": "El Banco Central de Brasil habilitó a Binance como corredor de divisas. Halogen lista el 2/12 en Bursa Malaysia un ETF de Bitcoin spot compatible con la sharia. VTB lanzó trading cripto OTC para inversores calificados en Rusia, antes del arranque de cripto en la Bolsa de Moscú el 1/12.",
+     "tipo": "hecho",
      "relevancia": 2,
-     "impacto": "Sin impacto directo en precio hoy. Sirve como contexto alcista de largo plazo para cripto/macro si seguís su marco, pero el texto disponible es solo el título.",
+     "impacto": "Positivo de fondo para la adopción de BTC y para Binance, pero de impacto chico en el corto plazo frente a las salidas de ETFs de EE.UU.",
      "fuentes": [
-      "Raoul Pal"
-     ]
-    },
-    {
-     "titulo": "Diseño de chips open-source (Vitalik)",
-     "resumen": "Vitalik publicó un repaso introductorio sobre diseño de chips de código abierto. Es contenido técnico de fondo; del extracto no surge ningún vínculo con el mercado.",
-     "tipo": "opinión",
-     "relevancia": 1,
-     "impacto": "Sin impacto operativo inmediato en BTC, ETH ni alts.",
-     "fuentes": [
-      "Vitalik Buterin"
+      "WatcherGuru",
+      "WuBlockchain",
+      "Cointelegraph"
      ]
     }
    ],
-   "alertas": []
+   "alertas": [
+    "USD1 se despegó brevemente hasta US$0,94 (Lookonchain); Jump Crypto arbitró redimiendo vía BitGo.",
+    "WLFI cae cerca de 59% en 24 h según datos de Binance; Binance cerró posiciones de perpetuos de WLFI durante la noche.",
+    "Salidas netas de ETFs spot el 27/11: BTC US$389M (8ª jornada seguida) y ETH US$69,27M (10ª).",
+    "Fear & Greed Index en 10 (miedo extremo).",
+    "Sin confirmar, fuente única (WuBlockchain): el co-CEO de Binance habló de un hackeo de US$6,3B vinculado a permisos excesivos. Whale Alert registró 7.500 BTC movidos desde Binance SAFU, sin relación confirmada.",
+    "Fuente única (WatcherGuru): cierre de United Fidelity Bank (US$6.000M)."
+   ]
   }
  }
 }
