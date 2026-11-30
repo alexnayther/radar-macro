@@ -1,82 +1,78 @@
 {
  "x": {
   "ventana_horas": 24,
-  "generado": "2026-11-28T19:16:34.311569+00:00",
-  "publicaciones_leidas": 53,
-  "telegram": 51,
+  "generado": "2026-11-30T23:16:11.986437+00:00",
+  "publicaciones_leidas": 76,
+  "telegram": 74,
   "blogs": 2,
   "resumen": {
-   "titular": "Miedo extremo con BTC en torno a los 60k y salidas sostenidas de ETFs, mientras WLFI se desploma más de 50% y USD1 pierde el peg.",
+   "titular": "Bitcoin cerca de los USD 59-60 mil con salidas fuertes de los ETF spot (quinta semana seguida) mientras el mercado se sacude por el supuesto crackeo de RSA-2048 y el anuncio de Anthropic sobre cifrado resistente a lo cuántico.",
    "sentimiento": "bajista",
    "temas": [
     {
-     "titulo": "Miedo extremo y salidas de ETFs: el flujo institucional sigue vendiendo",
-     "resumen": "Los ETFs spot de BTC sumaron 8 jornadas seguidas de salidas (US$389M el 27/11, con IBIT liderando) y los de ETH llevan 10 (US$69M). Noviembre acumula US$5,39B de salidas en los de BTC, y según Whale Alert prestatarios cripto venden ETH para bajar deuda. El Fear & Greed está en 10. Por los montos de Whale Alert, BTC ronda los US$60k. Un trader de Hyperliquid abrió un short 12x de 1.000 BTC con liquidación en US$64.860. Hubo muchas transferencias grandes hacia Coinbase Institutional y desde ahí, pero de ellas solo se sabe que se movieron, no su intención. También se acuñaron US$500M en USDC.",
-     "tipo": "hecho",
+     "titulo": "ETFs de BTC y ETH: salidas sostenidas, BTC en la zona de USD 60 mil",
+     "resumen": "Los ETF spot de Bitcoin registraron USD 1.643 M de salidas netas en la semana del 23 al 27/11, la quinta consecutiva, y los de ETH suman nueve semanas seguidas de salidas (USD 287 M). Lookonchain reporta para el 30/11 un flujo diario de -USD 450 M en BTC y -USD 61 M en ETH, con BlackRock sumando otra salida de 5.477 BTC. WatcherGuru dice que noviembre acumula más de USD 5.700 M de salidas netas en ETF de BTC. CZ opinó que este bear market es mejor que los anteriores y que podríamos estar cerca del piso, pero es una opinión.",
+     "tipo": "mixto",
      "relevancia": 5,
-     "impacto": "Presión bajista sobre BTC y ETH mientras sigan las salidas. El miedo extremo a veces marca zonas de rebote, pero no hay señal de giro en el flujo. Ojo con squeezes si BTC sube hacia los 64-65k, donde liquidan los shorts apalancados. Los mints de USDC dan algo de liquidez de fondo, sin dirección clara.",
+     "impacto": "Presión bajista sobre BTC y ETH mientras sigan las salidas; un cambio de signo en los flujos sería la primera señal de piso. Strategy compró a USD 59.842 promedio, o sea que el precio está por debajo de su costo promedio (USD 75.424).",
+     "fuentes": [
+      "WatcherGuru",
+      "WuBlockchain",
+      "Lookonchain",
+      "Cointelegraph"
+     ]
+    },
+    {
+     "titulo": "IA vs. criptografía: RSA-2048, Anthropic y miedo cuántico",
+     "resumen": "Alemania (la agencia federal de ciberseguridad, según Cointelegraph) investiga afirmaciones de que la IA rompió RSA-2048, tras comentarios de Elon Musk; Cointelegraph aclara que las afirmaciones no están verificadas. Por separado, WatcherGuru informa que Anthropic anunció oficialmente que un modelo aún no lanzado descubrió una forma de romper un cifrado resistente a lo cuántico importante (citando a The Guardian); criptógrafos formaron un grupo por el temor. CZ advirtió además sobre una ola de hackeos cripto potenciados por IA en los próximos 6-12 meses (opinión). Las acciones de Anthropic subieron 9% hasta recuperar USD 100, según Cointelegraph.",
+     "tipo": "mixto",
+     "relevancia": 5,
+     "impacto": "Riesgo de narrativa para BTC y todo el sector: reaviva el debate sobre la seguridad criptográfica y la computación cuántica. Puede pegarle al sentimiento de BTC/ETH aunque no haya un ataque concreto; beneficia a empresas de ciberseguridad. Conviene esperar confirmación técnica del alcance real.",
+     "fuentes": [
+      "WatcherGuru",
+      "Cointelegraph"
+     ]
+    },
+    {
+     "titulo": "Tesorerías corporativas: Strategy y BitMine siguen comprando, Trump Media se apalanca",
+     "resumen": "Strategy compró 1.195 BTC (USD 71,5 M) a USD 59.842 de promedio y recompró acciones de STRC por USD 227,1 M, llegando a 852.500 BTC. BitMine sumó 7.640 ETH y ya tiene 6,09 M ETH (4,98% del supply). Trump Media recompró USD 883,5 M de convertibles con unos USD 450 M de financiamiento respaldado en bitcoin y planea vender BTC no comprometido. Según el WSJ (reportado por WuBlockchain), SpaceX y Tesla estarían en conversaciones avanzadas para una fusión que combinaría unos 30.221 BTC; todavía no está cerrado.",
+     "tipo": "hecho",
+     "relevancia": 4,
+     "impacto": "La compra de Strategy y BitMine da soporte, pero con montos chicos frente a las salidas de ETF. La venta de BTC por parte de Trump Media es un posible viento en contra. La fusión SpaceX-Tesla, de concretarse, sería una narrativa alcista de tesorerías.",
      "fuentes": [
       "WuBlockchain",
+      "Cointelegraph"
+     ]
+    },
+    {
+     "titulo": "Movimientos on-chain: grandes transferencias de BTC y stablecoins, apuestas apalancadas",
+     "resumen": "Whale Alert muestra muchas transferencias grandes de BTC desde y hacia Coinbase Institutional (por ejemplo 4.500 BTC salieron y 2.900 BTC entraron) y movimientos entre wallets desconocidas de 5.043 y 6.000 BTC; también USDT movido a Bitfinex y minteos de USDC por USD 250 M (dos veces). Lookonchain detalla un trader con una posición larga 20x de 30.000 ETH (USD 50 M) y a AguilaTrades pasando a un largo 40x de 1.000 BTC tras varias pérdidas. Además, wallets dormidas depositaron 4.652 ETH en Coinbase. Las transferencias entre wallets desconocidas no indican por sí solas dirección de mercado.",
+     "tipo": "hecho",
+     "relevancia": 3,
+     "impacto": "Los minteos de USDC suman liquidez potencial; los depósitos de ETH de wallets dormidas y las posiciones muy apalancadas aumentan el riesgo de liquidaciones y volatilidad en BTC y ETH.",
+     "fuentes": [
       "Whale Alert",
-      "WatcherGuru",
       "Lookonchain"
      ]
     },
     {
-     "titulo": "World Liberty Financial: WLFI se hunde y USD1 pierde el peg",
-     "resumen": "Según datos de Binance, WLFI cayó cerca de 59% en 24 h, con mínimo de 0,0158 USDT. USD1 se despegó brevemente hasta US$0,94, y Jump Crypto compró en el descuento para redimir a US$1 vía BitGo (retiró 43,26M USD1 de exchanges). Lookonchain reporta que la entidad de WLFI vendió 10.600 ETH y 1.378 mETH. Binance cerró posiciones long y short de los perpetuos de WLFI durante la noche, y hubo usuarios que reportan cierres con pérdida pese a estar en ganancia. Justin Sun acusa al proyecto de fraude a inversores y pide delistear WLFI y USD1; es una acusación suya, sin confirmación independiente en los textos.",
+     "titulo": "Alts, regulación y riesgos puntuales: WLFI, Buda, Chainlink, Binance y macro",
+     "resumen": "WLFI cayó 69% en una semana y WatcherGuru dice que se espera que los demócratas investiguen el proyecto (anticipación de una fuente, no confirmado). Buda.com confirmó un ciberataque que expuso datos personales de unos 190 mil usuarios en Chile, Colombia y Perú. Chainlink cierra el soporte de CCIP en 11 cadenas desde el 30/11, Binance lanzará trading de más de 1.000 acciones y ETFs de Hong Kong el 1/12 y Robinhood prevé trading de fin de semana en enero. Sobre lo macro, Goldman dice que los hedge funds vuelven a comprar acciones, e Irán amenaza con atacar centros de datos de IA si EE.UU. retoma la guerra (declaración política, no un hecho).",
      "tipo": "mixto",
-     "relevancia": 4,
-     "impacto": "Riesgo puntual sobre WLFI y USD1, con posible contagio de confianza a stablecoins no tradicionales y a tokens con respaldo político. Si hay delistings, más presión sobre WLFI. Efecto directo limitado sobre BTC y ETH, aunque las ventas de ETH de WLFI suman ruido.",
+     "relevancia": 2,
+     "impacto": "Negativo para WLFI y tokens vinculados a la política; ligeramente negativo para los tokens de las cadenas afectadas por Chainlink. La amenaza de Irán suma riesgo geopolítico a la bolsa y a los activos de riesgo, incluido BTC.",
      "fuentes": [
       "WatcherGuru",
       "WuBlockchain",
       "Cointelegraph",
-      "Lookonchain",
-      "Whale Alert"
-     ]
-    },
-    {
-     "titulo": "Binance: dichos sobre un hackeo de US$6,3B (sin confirmar) y movimiento de SAFU",
-     "resumen": "WuBlockchain cita al co-CEO de Binance, He Yi, diciendo que un hackeo de US$6,3B podría estar vinculado a permisos excesivos durante la implementación de IA, y que después hicieron una simulación de ingeniería social que atrapó a 7 empleados. Es una sola fuente y el texto no da fecha ni detalles del incidente. Aparte, Whale Alert registró 7.500 BTC (US$447M) movidos desde Binance SAFU a una wallet desconocida. No hay nada que confirme que ambas cosas estén relacionadas.",
-     "tipo": "mixto",
-     "relevancia": 4,
-     "impacto": "Si se confirma un hackeo de esa escala, sería un riesgo de contraparte fuerte para BTC, alts y BNB. Por ahora hay que verlo como dato por verificar, no como hecho cerrado.",
-     "fuentes": [
-      "WuBlockchain",
-      "Whale Alert"
-     ]
-    },
-    {
-     "titulo": "Quiebra bancaria en EE.UU.",
-     "resumen": "WatcherGuru informa que los reguladores cerraron United Fidelity Bank (US$6.000M en activos), la mayor quiebra bancaria en EE.UU. desde abril de 2024. Es una sola fuente en este lote y no hay más detalles sobre causas ni contagio.",
-     "tipo": "hecho",
-     "relevancia": 3,
-     "impacto": "Podría presionar a la banca regional y la bolsa si aparecen más casos. En el pasado estos episodios alimentaron la narrativa de BTC como refugio, pero con el flujo actual de ETFs eso hoy no se ve. Dólar: sin señal clara.",
-     "fuentes": [
-      "WatcherGuru"
-     ]
-    },
-    {
-     "titulo": "Adopción regulada: Brasil, Malasia y Rusia",
-     "resumen": "El Banco Central de Brasil habilitó a Binance como corredor de divisas. Halogen lista el 2/12 en Bursa Malaysia un ETF de Bitcoin spot compatible con la sharia. VTB lanzó trading cripto OTC para inversores calificados en Rusia, antes del arranque de cripto en la Bolsa de Moscú el 1/12.",
-     "tipo": "hecho",
-     "relevancia": 2,
-     "impacto": "Positivo de fondo para la adopción de BTC y para Binance, pero de impacto chico en el corto plazo frente a las salidas de ETFs de EE.UU.",
-     "fuentes": [
-      "WatcherGuru",
-      "WuBlockchain",
-      "Cointelegraph"
+      "Lookonchain"
      ]
     }
    ],
    "alertas": [
-    "USD1 se despegó brevemente hasta US$0,94 (Lookonchain); Jump Crypto arbitró redimiendo vía BitGo.",
-    "WLFI cae cerca de 59% en 24 h según datos de Binance; Binance cerró posiciones de perpetuos de WLFI durante la noche.",
-    "Salidas netas de ETFs spot el 27/11: BTC US$389M (8ª jornada seguida) y ETH US$69,27M (10ª).",
-    "Fear & Greed Index en 10 (miedo extremo).",
-    "Sin confirmar, fuente única (WuBlockchain): el co-CEO de Binance habló de un hackeo de US$6,3B vinculado a permisos excesivos. Whale Alert registró 7.500 BTC movidos desde Binance SAFU, sin relación confirmada.",
-    "Fuente única (WatcherGuru): cierre de United Fidelity Bank (US$6.000M)."
+    "Buda.com confirmó un ciberataque que expuso datos personales (nombres, documentos y en algunos casos mail, teléfono y dirección) de unos 190 mil usuarios en Chile, Colombia y Perú.",
+    "Chainlink dejó de soportar CCIP en 11 cadenas (Corn, Core, Metal, Zora, Abstract, Edge, Lisk, Lens, Merlin, Superseed y B2) desde el 30/11: no se pueden hacer transferencias ni mensajes cross-chain desde o hacia esas redes.",
+    "Las afirmaciones sobre el crackeo de RSA-2048 siguen sin verificar, aunque la agencia alemana investiga."
    ]
   }
  }
