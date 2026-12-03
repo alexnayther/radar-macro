@@ -1,46 +1,20 @@
 {
  "x": {
   "ventana_horas": 24,
-  "generado": "2026-12-02T21:22:50.584295+00:00",
-  "publicaciones_leidas": 75,
-  "telegram": 72,
-  "blogs": 3,
+  "generado": "2026-12-03T12:26:57.325613+00:00",
+  "publicaciones_leidas": 77,
+  "telegram": 76,
+  "blogs": 1,
   "resumen": {
-   "titular": "Bitcoin sigue débil (~$60K, 8 semanas seguidas a la baja y 10 días de salidas de ETFs) en un día cargado de exploits, alerta cuántica de la NSA y la muerte de Warren Buffett.",
+   "titular": "Bitcoin se desploma de ~$57K a ~$52K en pocas horas, con más de $1.450 millones liquidados en 24 h, en medio del pánico por una alerta de criptografía post-cuántica.",
    "sentimiento": "bajista",
    "temas": [
     {
-     "titulo": "BTC testeando soporte clave con salidas de ETFs y ballenas mandando a exchanges",
-     "resumen": "Glassnode marca 8 cierres semanales consecutivos a la baja (solo superado por las 9 semanas previas al colapso de Luna en 2022). BTC testeó la banda de soporte $54K-$59K, que aguantó todas las caídas desde 2024, y rebotó a ~$61K. Los ETFs spot de BTC acumulan 10 días seguidos de salidas: -$314M el 1/12 según SoSoValue y Cointelegraph. Lookonchain reporta -$406M para el día 2/12 y -$1.69B en 7 días, así que los datos difieren por fuente y fecha. Los de ETH llevan 12 días de salidas, aunque son chicas. Una ballena depositó 3.000 BTC (~$180M) en Binance en 24 h. Eso es presión vendedora potencial, no una venta confirmada. Rusia descartó sumar cripto a sus reservas por la volatilidad. El TVL de Bitcoin DeFi cayó 83,7% desde octubre, a ~$1,4B.",
-     "tipo": "hecho",
-     "relevancia": 5,
-     "impacto": "BTC: si pierde $54K-$59K se abre un escenario más feo, y mientras tanto el flujo de ETFs es viento en contra. ETH y alts: siguen a BTC. Hay compras de ballenas en ETH (retiros de Binance) y ZEC (24.9K ZEC desde Wintermute), pero son señales chicas frente a las salidas de ETFs.",
-     "fuentes": [
-      "WuBlockchain",
-      "Cointelegraph",
-      "Lookonchain",
-      "Whale Alert"
-     ]
-    },
-    {
-     "titulo": "Racha de exploits: ApeCoin, CTC Chain y recuperación de fondos del hackeo a Binance",
-     "resumen": "ApeCoin tiene un exploit en curso: el atacante infló 1 APE en ApeChain a ~268M y desbloqueó ~138M APE reales (~$9,87M) en Ethereum vía el bridge LayerZero. APE cae ~16% (Blockaid, Whale Alert). Whale Alert reporta que en CTC Chain un atacante acuñó 1.000M de USD1 sin respaldo y que los bridges se pausaron. Es de una sola fuente en este lote, sin confirmación cruzada. Por el lado de la recuperación, WLFI usó sus privilegios de admin para devolver 27,8M USD1 congelados de la wallet del hacker a Binance, y Binance confirmó que recibió fondos de BitGo. WLFI también vendió ETH, mETH y SOL (~$33M en 5 días) y repagó toda su deuda garantizada con WLFI (on-chain, Lookonchain).",
-     "tipo": "hecho",
-     "relevancia": 4,
-     "impacto": "APE: presión bajista directa. USD1 y WLFI: riesgo reputacional por el tema del mint, aunque el control de admin muestra capacidad de congelar fondos. Bridges y L1 chicas: más desconfianza. Efecto marginal sobre BTC.",
-     "fuentes": [
-      "WuBlockchain",
-      "Whale Alert",
-      "Cointelegraph",
-      "Lookonchain"
-     ]
-    },
-    {
-     "titulo": "Riesgo cuántico: la NSA pide migrar ya y se reabre el debate sobre las monedas de Satoshi",
-     "resumen": "La NSA pidió una transición inmediata a criptografía post-cuántica para sistemas de seguridad nacional (WatcherGuru y Cointelegraph). Es un hecho, aunque el detalle de los 'nuevos descubrimientos' no está en los textos. El CEO de Quantus (una blockchain post-cuántica, con interés comercial en el tema) opina que las monedas tempranas de Satoshi (~$50-60B, con la clave pública expuesta) son el blanco más fácil y que habría que discutir congelarlas. La Fundación Ethereum dice que Ethereum está listo para el desafío PQAI.",
+     "titulo": "Alerta cuántica/IA sobre criptografía (RSA y curva elíptica) y miedo en Bitcoin",
+     "resumen": "El CEO de Cloudflare dijo, tras una reunión confidencial, que hay que asumir vulnerable todo lo que use RSA o curva elíptica y migrar ya a criptografía post-cuántica; no dio detalles. Un grupo grande de tecnológicas (Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle) respaldó la guía del gobierno de EE.UU. para migrar rápido. Musk dijo que BTC es seguro 'por ahora'; Jihan Wu pide migrar en 18 meses. No hay confirmación pública de que se haya roto RSA-2048 ni nada equivalente: el riesgo concreto es opaco.",
      "tipo": "mixto",
-     "relevancia": 4,
-     "impacto": "BTC: narrativa de riesgo de cola que puede sumar FUD, sobre todo con el mercado frágil. Un debate de congelar monedas sería muy polémico para la comunidad. ETH: la Fundación intenta posicionarlo como más preparado.",
+     "relevancia": 5,
+     "impacto": "BTC y ETH (ambos usan curva elíptica) bajo presión por incertidumbre. Alts con narrativa post-cuántica (ej. SOL, que apunta a mainnet resistente al 31/3/2027) podrían ganar atención relativa. Riesgo de titulares que cambian rápido en ambas direcciones.",
      "fuentes": [
       "WatcherGuru",
       "Cointelegraph",
@@ -48,38 +22,62 @@
      ]
     },
     {
-     "titulo": "Muere Warren Buffett y el contexto macro sigue flojo",
-     "resumen": "Berkshire confirmó oficialmente la muerte de Buffett a los 96 años (confirmado por WatcherGuru, WuBlockchain y Cointelegraph). Fue un crítico histórico de BTC ('veneno para ratas al cuadrado'), y WatcherGuru recuerda su advertencia de que el mercado se volvió un 'casino'. En datos, el ADP de noviembre dio +76K contra 80K esperado y 86K previo. Además, Trump pide al Congreso un presupuesto militar de $1,5T, Goldman ve señales de IA reemplazando empleos en EE.UU. y Bernie Sanders declararía la IA 'emergencia nacional' en el Senado (según Axios, vía Cointelegraph). El blog de Checkmatey ('Mulling Over Macro') salió, pero solo llegó el título y la intro, sin tesis para resumir.",
-     "tipo": "mixto",
-     "relevancia": 3,
-     "impacto": "Bolsa: el efecto de Buffett es más simbólico que operativo, a menos que Berkshire anuncie cambios. El ADP flojo alimenta la expectativa de recortes de tasas y puede sostener al dólar a la baja. El tema IA y empleo puede mover tech (NVDA y similares). BTC: efecto indirecto vía apetito por riesgo.",
+     "titulo": "Cascada de liquidaciones y caída de BTC/ETH",
+     "resumen": "BTC pasó de bajo $57K a bajo $52K en la ventana, con liquidaciones de longs de $100M, $300-400M en 30 min y $1.45B en 24 h. ETH cayó bajo $1.600 (cerca de $1.564 según Whale Alert, cuyo análisis menciona riesgo hacia $1.000: es una opinión). Hubo traders apalancados liquidados en Hyperliquid (ej. 173,6 BTC y 240 BTC).",
+     "tipo": "hecho",
+     "relevancia": 5,
+     "impacto": "BTC y ETH con volatilidad extrema; el apalancamiento sigue purgándose. Niveles psicológicos rotos ($55K, $53K, $52K) pueden acelerar más ventas si no hay absorción.",
      "fuentes": [
       "WatcherGuru",
-      "WuBlockchain",
       "Cointelegraph",
-      "Checkmatey"
+      "Whale Alert",
+      "Lookonchain"
      ]
     },
     {
-     "titulo": "Tokenización y mercados de predicción: avance regulatorio y fricciones",
-     "resumen": "FINRA aprobó a Alpaca para custodiar y compensar acciones tokenizadas directamente. Por otro lado, el CEO de AMC le escribió a la SEC pidiendo reglas más duras: opt-in del emisor, límites a los esquemas offshore y respaldo 1 a 1. Polymarket lanzó trading pre-IPO de Databricks y el fiscal de California, Bonta, demandó a Kalshi por apuestas deportivas ilegales. Una ballena compró ~$14M en ETFs tokenizados (SGOV, QQQ, IVV). WatcherGuru dice que la Cámara votaría la semana próxima prohibir que funcionarios operen acciones.",
+     "titulo": "Movimientos on-chain: coins dormidas, ballenas y quién compra/vende",
+     "resumen": "Despertaron varias direcciones de minería de ~17 años (muchas de 50 BTC, y 300 BTC de 2009-2010) y un OG movió 800 BTC; Lookonchain y WuBlockchain lo vinculan a miedo cuántico, pero es interpretación, no confirmación. Hubo grandes envíos a exchanges/mesas (una ballena depositó 4.501 BTC en FalconX y Binance; Metaplanet depositó 2.100 BTC en Coinbase Prime, con pérdida no realizada de ~$1.750M). Del lado comprador, Abraxas Capital sumó otros 1.000 BTC y '7 Siblings' compró 11.392 ETH a $1.524.",
+     "tipo": "mixto",
+     "relevancia": 4,
+     "impacto": "Depósitos a exchanges suman presión vendedora en BTC; las compras de Abraxas y similares marcan posibles absorciones. Las monedas dormidas que se mueven alimentan el miedo aunque sean montos chicos.",
+     "fuentes": [
+      "Whale Alert",
+      "Lookonchain",
+      "WuBlockchain"
+     ]
+    },
+    {
+     "titulo": "Flujos institucionales y macro",
+     "resumen": "Los ETFs spot de BTC en EE.UU. tuvieron +$190M netos el 2/12 (IBIT +$221M) y los de ETH -$0,5M; ese dato es previo a la caída de hoy. El ADP de noviembre fue +76K, debajo del consenso (80K). Cointelegraph reportó, citando al Washington Examiner (fuente única), que funcionarios de Trump se reunirán el viernes por opciones para indexar ganancias de capital a la inflación; Trump pidió un presupuesto militar de $1,5 billones. Un estudio del BIS dice que las stablecoins fortalecen al dólar y bajan rendimientos del Tesoro.",
      "tipo": "hecho",
      "relevancia": 3,
-     "impacto": "Positivo para infraestructura cripto de RWA y tokens ligados a tokenización, aunque con riesgo de regulación más estricta. Negativo en lo regulatorio para Kalshi y los mercados de predicción. Impacto de precio directo en BTC o ETH bajo.",
+     "impacto": "ADP flojo apunta a economía debilitada (tasas/dólar/bolsa). La indexación de ganancias de capital, de concretarse, sería favorable para activos de riesgo, pero es una sola fuente y solo una reunión. Hay que ver si los ETFs mantienen entradas tras el sacudón.",
      "fuentes": [
       "WuBlockchain",
       "Cointelegraph",
+      "WatcherGuru"
+     ]
+    },
+    {
+     "titulo": "Hackeos y noticias sectoriales",
+     "resumen": "ApeCoin sufre un exploit en curso (según Blockaid): el atacante infló APE en ApeChain y, vía LayerZero OFT, desbloqueó ~138M APE (~$9,87M) del staking en Ethereum; APE cayó ~16%. Hydration (Polkadot) reportó un exploit de ~1.421 ETH (~$2,23M). Por otro lado, Alpaca recibió aprobación de FINRA para custodiar y compensar acciones tokenizadas, Bit Digital recibió aviso de Nasdaq por cotizar bajo $1 y BlackRock dice que Hyperliquid generó los mayores ingresos entre 7 blockchains ($748M en 12 meses). Vitalik criticó el 'vagueposting' de anuncios criptográficos (opinión).",
+     "tipo": "mixto",
+     "relevancia": 2,
+     "impacto": "APE bajista por el exploit; riesgo de contagio puntual en puentes LayerZero. HYPE con narrativa fundamental positiva. Alpaca es positivo para la tokenización a mediano plazo. Bit Digital refleja estrés en tesorerías de ETH.",
+     "fuentes": [
+      "WuBlockchain",
+      "Whale Alert",
       "WatcherGuru",
-      "Lookonchain"
+      "Cointelegraph"
      ]
     }
    ],
    "alertas": [
-    "Exploit de ApeCoin en curso: ~$9,87M en APE desbloqueados en Ethereum y APE -16% (Blockaid y Whale Alert).",
-    "Whale Alert reporta que en CTC Chain se acuñaron 1.000M de USD1 sin respaldo, con bridges pausados. Es una sola fuente y no está confirmado por otra.",
-    "ETFs spot de BTC: 10 días consecutivos de salidas (-$314M el 1/12 según SoSoValue). Lookonchain reporta cifras mayores para el 2/12.",
-    "BTC en ~$60-61K, testeando la banda de soporte $54K-$59K (Glassnode).",
-    "Binance listea MON el 2/12 a las 10:00 UTC (con Seed Tag). Upbit lista RITUAL, SXT, TRB, SUSHI y MEME2 el mismo día."
+    "Exploit de ApeCoin en curso: ~138M APE desbloqueados en Ethereum (~$9,87M), APE -16% (reportado por Blockaid vía WuBlockchain).",
+    "Exploit en Hydration (Polkadot): ~1.421 ETH (~$2,23M) drenados.",
+    "Más de $1.450M en liquidaciones en 24 h; BTC bajo $52K y ETH bajo $1.600.",
+    "Despertar de monedas minadas hace ~17 años y movimientos de ballenas hacia exchanges (FalconX, Binance, Coinbase Prime).",
+    "Advertencia del CEO de Cloudflare sobre RSA/curva elíptica: sin detalles públicos ni confirmación de que se haya roto la criptografía."
    ]
   }
  }

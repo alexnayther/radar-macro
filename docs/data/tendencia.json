@@ -1,109 +1,51 @@
 {
  "tendencia": {
   "lider": {
-   "porque": "Sin noticia clara: posible movimiento técnico o especulativo. NEAR sube 14,66% en 7 días pero solo 1,4% en 24 h, y ningún titular ni mensaje lo menciona; el volumen está 1,32 veces sobre su promedio.",
-   "riesgo": "No es una suba descontrolada ni de baja capitalización (cap ~4.300 M, rank 21), pero sigue -13,77% en 30 días y por debajo de la SMA50: el rebote puede no tener sostén."
+   "porque": "Bitway (BTW) sube 5,1% en 24h y se disparó más de 160% en 7 días y 171% en 30 días. Ninguno de los titulares ni de los canales de Telegram lo menciona: sin noticia clara, posible movimiento técnico o especulativo.",
+   "riesgo": "Sube a contramano de un mercado que se desploma, con RSI 80,4 (sobrecompra), TVL de solo ~26,7M contra 2.476M de capitalización, fees en cero, TVL cayendo 15,4% en 7 días, volumen de apenas ~0,8% de la cap y solo 36% de votos positivos: riesgo alto de corrección brusca."
   },
   "top3": [
-   {
-    "id": "hyperliquid",
-    "fundamental": {
-     "puntaje": 8,
-     "porque": "TVL de ~7.540 M (+1% en 7 días) y fees de ~3,9 M en 24 h y ~104,6 M en 30 días: es el que más actividad real muestra entre las candidatas. Commits: sin dato."
-    },
-    "tecnico": {
-     "puntaje": 5,
-     "porque": "RSI 45,4 neutral y MACD alcista, sobre SMA20 pero bajo SMA50 y SMA200. Volumen 0,71x el promedio, -32% del máximo de 200 días y -20,42% en 30 días."
-    },
-    "percepcion": {
-     "puntaje": 6,
-     "porque": "Votos positivos 45% (flojo), pero 215 mil usuarios en watchlist y en trending. Sin noticias específicas."
-    },
-    "resumen": "Fundamentales fuertes que compensan un técnico todavía débil y una percepción dividida.",
-    "general": 6.3,
-    "mercado": {
-     "id": "hyperliquid",
-     "nombre": "Hyperliquid",
-     "simbolo": "HYPE",
-     "imagen": "https://coin-images.coingecko.com/coins/images/50882/large/hyperliquid.jpg?1729431300",
-     "precio": 66.03,
-     "cap": 15690306300.0,
-     "volumen": 719580252.0,
-     "rank": 10,
-     "var_24h_%": -3.17,
-     "var_7d_%": 8.87,
-     "var_30d_%": -20.42,
-     "tecnico": {
-      "rsi14": 45.4,
-      "macd_cruce": "alcista",
-      "volumen_vs_prom20": 0.71,
-      "dist_max_200d_%": -32.0,
-      "dias_de_historia": 201,
-      "sobre_sma20": true,
-      "sobre_sma50": false,
-      "sobre_sma200": false
-     },
-     "percepcion": {
-      "votos_positivos_%": 45.0,
-      "usuarios_watchlist": 215232,
-      "categorias": [
-       "Decentralized Exchange (DEX)",
-       "Smart Contract Platform",
-       "Exchange-based Tokens",
-       "Decentralized Finance (DeFi)"
-      ],
-      "commits_4_semanas": null
-     },
-     "en_trending": true,
-     "fundamental_defillama": {
-      "tvl": 7539157878,
-      "tvl_var_7d_%": 1.0,
-      "fees_24h": 3933726,
-      "fees_30d": 104575050
-     }
-    }
-   },
    {
     "id": "near",
     "fundamental": {
      "puntaje": 5,
-     "porque": "Es un L1 con foco en IA y mucha capitalización. Faltan datos de DefiLlama y commits (vacío/null), así que no se puede validar uso real ni desarrollo. Sin noticias de fondo."
+     "porque": "Es un L1 con foco en IA, pero no hay datos de DefiLlama ni de commits (null) y no hay noticia de fondo en el día. Datos insuficientes."
     },
     "tecnico": {
      "puntaje": 6,
-     "porque": "RSI 49,7 neutral, MACD alcista, sobre SMA20 y SMA200 pero bajo SMA50. Volumen 1,32x el promedio, el único con volumen por encima de su media. Está -43,9% de su máximo de 200 días."
+     "porque": "RSI 42,4 (sin sobrecompra), MACD alcista y precio sobre SMA20 y SMA200, aunque debajo de la SMA50. Volumen 2,07 veces el promedio y 47,7% bajo el máximo de 200 días. Aguantó casi plano (-1,09% en 24h) mientras el mercado se hundía."
     },
     "percepcion": {
-     "puntaje": 7,
-     "porque": "73% de votos positivos, 354 mil usuarios en watchlist y está en trending. Sin menciones en noticias ni Telegram."
+     "puntaje": 8,
+     "porque": "85% de votos positivos, 354 mil usuarios en watchlist y está en trending."
     },
-    "resumen": "La mejor combinación equilibrada: técnico sano con volumen real y buena percepción, aunque con fundamentales sin verificar.",
-    "general": 6.0,
+    "resumen": "La más equilibrada: resiste bien en un día de pánico y tiene el mejor ánimo del público, pero le faltan datos fundamentales.",
+    "general": 6.3,
     "mercado": {
      "id": "near",
      "nombre": "NEAR Protocol",
      "simbolo": "NEAR",
      "imagen": "https://coin-images.coingecko.com/coins/images/10365/large/near.jpg?1696510367",
-     "precio": 3.3,
-     "cap": 4331722142.0,
-     "volumen": 682922779.0,
+     "precio": 3.09,
+     "cap": 4053115348.0,
+     "volumen": 1028641782.0,
      "rank": 21,
-     "var_24h_%": 1.4,
-     "var_7d_%": 14.66,
-     "var_30d_%": -13.77,
+     "var_24h_%": -1.09,
+     "var_7d_%": 1.99,
+     "var_30d_%": -18.66,
      "tecnico": {
-      "rsi14": 49.7,
+      "rsi14": 42.4,
       "macd_cruce": "alcista",
-      "volumen_vs_prom20": 1.32,
-      "dist_max_200d_%": -43.9,
+      "volumen_vs_prom20": 2.07,
+      "dist_max_200d_%": -47.7,
       "dias_de_historia": 201,
       "sobre_sma20": true,
       "sobre_sma50": false,
       "sobre_sma200": true
      },
      "percepcion": {
-      "votos_positivos_%": 73.33,
-      "usuarios_watchlist": 354202,
+      "votos_positivos_%": 85.0,
+      "usuarios_watchlist": 354305,
       "categorias": [
        "Artificial Intelligence (AI)",
        "Smart Contract Platform",
@@ -117,60 +59,116 @@
     }
    },
    {
-    "id": "lighter",
+    "id": "hyperliquid",
     "fundamental": {
-     "puntaje": 6,
-     "porque": "TVL de ~689 M (+0,8% en 7 días) y fees de ~182 mil en 24 h y ~7,4 M en 30 días. Es un DEX de perpetuos con uso real, pero mucho menor que el de Hyperliquid. Commits: sin dato."
+     "puntaje": 8,
+     "porque": "Fees por 104M en 30 días (2,8M en 24h) y TVL de 7.340M, casi estable (-0,3% en 7 días). BlackRock lo ubica primero en ingresos entre siete blockchains, con ~748M en 12 meses. Commits: sin dato."
     },
     "tecnico": {
-     "puntaje": 5,
-     "porque": "RSI 49,5 neutral y MACD alcista, sobre SMA20 y SMA200 pero bajo SMA50. Volumen flojo (0,53x el promedio) y -47,4% del máximo. Solo 201 días de historia."
+     "puntaje": 3,
+     "porque": "Cayó 13,3% en 24h y está bajo las SMA20, 50 y 200, con RSI 34,2 y 40,4% bajo el máximo. El MACD figura alcista y el volumen es 1,38 veces el promedio, pero la tendencia es floja."
     },
     "percepcion": {
-     "puntaje": 7,
-     "porque": "100% de votos positivos, 28,7 mil usuarios en watchlist (base chica) y en trending."
+     "puntaje": 6,
+     "porque": "Está en trending y tiene 215 mil usuarios en watchlist, pero solo 45,8% de votos positivos."
     },
-    "resumen": "Tiene uso real y buena percepción, pero es un token joven con poco volumen y una muestra de votos probablemente chica.",
-    "general": 6.0,
+    "resumen": "Es la de mejor negocio real del grupo; el técnico débil la frena, y la caída del día es por el mercado, no por algo propio.",
+    "general": 5.7,
     "mercado": {
-     "id": "lighter",
-     "nombre": "Lighter",
-     "simbolo": "LIT",
-     "imagen": "https://coin-images.coingecko.com/coins/images/71121/large/lighter.png?1765888098",
-     "precio": 2.8,
-     "cap": 699364817.0,
-     "volumen": 30136470.0,
-     "rank": 82,
-     "var_24h_%": -4.89,
-     "var_7d_%": 19.11,
-     "var_30d_%": -8.52,
+     "id": "hyperliquid",
+     "nombre": "Hyperliquid",
+     "simbolo": "HYPE",
+     "imagen": "https://coin-images.coingecko.com/coins/images/50882/large/hyperliquid.jpg?1729431300",
+     "precio": 58.08,
+     "cap": 13800508894.0,
+     "volumen": 1414444564.0,
+     "rank": 10,
+     "var_24h_%": -13.32,
+     "var_7d_%": -2.16,
+     "var_30d_%": -29.78,
      "tecnico": {
-      "rsi14": 49.5,
+      "rsi14": 34.2,
       "macd_cruce": "alcista",
-      "volumen_vs_prom20": 0.53,
-      "dist_max_200d_%": -47.4,
+      "volumen_vs_prom20": 1.38,
+      "dist_max_200d_%": -40.4,
       "dias_de_historia": 201,
-      "sobre_sma20": true,
+      "sobre_sma20": false,
       "sobre_sma50": false,
-      "sobre_sma200": true
+      "sobre_sma200": false
      },
      "percepcion": {
-      "votos_positivos_%": 100.0,
-      "usuarios_watchlist": 28751,
+      "votos_positivos_%": 45.83,
+      "usuarios_watchlist": 215359,
       "categorias": [
        "Decentralized Exchange (DEX)",
-       "Decentralized Finance (DeFi)",
-       "Derivatives",
-       "Perpetuals"
+       "Smart Contract Platform",
+       "Exchange-based Tokens",
+       "Decentralized Finance (DeFi)"
       ],
       "commits_4_semanas": null
      },
      "en_trending": true,
      "fundamental_defillama": {
-      "tvl": 688754399,
-      "tvl_var_7d_%": 0.8,
-      "fees_24h": 181797,
-      "fees_30d": 7406076
+      "tvl": 7343165433,
+      "tvl_var_7d_%": -0.3,
+      "fees_24h": 2787916,
+      "fees_30d": 104159857
+     }
+    }
+   },
+   {
+    "id": "solana",
+    "fundamental": {
+     "puntaje": 7,
+     "porque": "Genera fees (30M... en concreto 12,3M en 30 días y 364 mil en 24h) y tiene un plan de seguridad poscuántica para mainnet a marzo de 2027. Sin dato de TVL ni de commits."
+    },
+    "tecnico": {
+     "puntaje": 3,
+     "porque": "Cayó 12,5% en 24h, está bajo todas las medias y 48,2% bajo el máximo. El RSI de 25,7 indica sobreventa y el MACD figura alcista, con volumen 1,87 veces el promedio, pero no hay confirmación de rebote."
+    },
+    "percepcion": {
+     "puntaje": 7,
+     "porque": "68,6% de votos positivos, 1,36 millones de usuarios en watchlist y está en trending."
+    },
+    "resumen": "Ecosistema grande y con buena imagen; el técnico está golpeado pero en sobreventa, y la caída viene del pánico cuántico que afecta a todo el mercado.",
+    "general": 5.7,
+    "mercado": {
+     "id": "solana",
+     "nombre": "Solana",
+     "simbolo": "SOL",
+     "imagen": "https://coin-images.coingecko.com/coins/images/4128/large/solana.png?1718769756",
+     "precio": 63.41,
+     "cap": 37595885600.0,
+     "volumen": 5070060485.0,
+     "rank": 7,
+     "var_24h_%": -12.52,
+     "var_7d_%": -8.97,
+     "var_30d_%": -30.48,
+     "tecnico": {
+      "rsi14": 25.7,
+      "macd_cruce": "alcista",
+      "volumen_vs_prom20": 1.87,
+      "dist_max_200d_%": -48.2,
+      "dias_de_historia": 201,
+      "sobre_sma20": false,
+      "sobre_sma50": false,
+      "sobre_sma200": false
+     },
+     "percepcion": {
+      "votos_positivos_%": 68.57,
+      "usuarios_watchlist": 1361785,
+      "categorias": [
+       "Smart Contract Platform",
+       "Solana Ecosystem",
+       "Layer 1 (L1)",
+       "FTX Holdings"
+      ],
+      "commits_4_semanas": null
+     },
+     "en_trending": true,
+     "fundamental_defillama": {
+      "fees_24h": 363582,
+      "fees_30d": 12327050
      }
     }
    }
@@ -178,135 +176,99 @@
   "acciones": [
    {
     "ticker": "SMMT",
-    "porque": "Subió tras la mejora de recomendación de Wolfe y datos de su fármaco contra el cáncer de pulmón, que superó a Keytruda en el ensayo. Los titulares hablan de un salto de 13-15%."
+    "porque": "Subió tras la mejora de recomendación de Wolfe y por datos de su droga contra el cáncer de pulmón, que superó a Keytruda."
    },
    {
     "ticker": "NWL",
-    "porque": "Los titulares apuntan a una nota de RBC que dice que entra en un 'punto dulce', con ganancias de participación de mercado que compensan la debilidad de la categoría. Hay también notas sobre 'atención fresca', sin más detalle."
+    "porque": "Los titulares apuntan a un respaldo de RBC, que dice que gana participación de mercado y entra en un 'punto dulce', y a noticias de una mejora ligada a IA. No hay un catalizador único y claro."
    },
    {
     "ticker": "ARGX",
-    "porque": "Llegó a un récord tras datos de un ensayo de su fármaco para un trastorno nervioso, que cumplió el objetivo y podría ser su próximo gran éxito. Otro titular habla de una segunda franquicia de fármacos."
+    "porque": "Subió por el éxito de su droga contra una enfermedad autoinmune rara en Fase III (MMN) y por la posible presentación regulatoria. Tocó máximos históricos."
    }
   ]
  },
  "datos_tend": {
   "lider": {
-   "id": "near",
-   "nombre": "NEAR Protocol",
-   "simbolo": "NEAR",
-   "imagen": "https://coin-images.coingecko.com/coins/images/10365/large/near.jpg?1696510367",
-   "precio": 3.3,
-   "cap": 4331722142.0,
-   "volumen": 682922779.0,
-   "rank": 21,
-   "var_24h_%": 1.4,
-   "var_7d_%": 14.66,
-   "var_30d_%": -13.77
+   "id": "bitway",
+   "nombre": "Bitway",
+   "simbolo": "BTW",
+   "imagen": "https://coin-images.coingecko.com/coins/images/71205/large/BTW_Token_200x200.png?1786291907",
+   "precio": 2.48,
+   "cap": 2475645562.0,
+   "volumen": 20610997.0,
+   "rank": 33,
+   "var_24h_%": 5.1,
+   "var_7d_%": 163.06,
+   "var_30d_%": 171.27
   },
   "candidatas": [
    {
-    "id": "lighter",
-    "nombre": "Lighter",
-    "simbolo": "LIT",
-    "imagen": "https://coin-images.coingecko.com/coins/images/71121/large/lighter.png?1765888098",
-    "precio": 2.8,
-    "cap": 699364817.0,
-    "volumen": 30136470.0,
-    "rank": 82,
-    "var_24h_%": -4.89,
-    "var_7d_%": 19.11,
-    "var_30d_%": -8.52,
+    "id": "bitway",
+    "nombre": "Bitway",
+    "simbolo": "BTW",
+    "imagen": "https://coin-images.coingecko.com/coins/images/71205/large/BTW_Token_200x200.png?1786291907",
+    "precio": 2.48,
+    "cap": 2475645562.0,
+    "volumen": 20610997.0,
+    "rank": 33,
+    "var_24h_%": 5.1,
+    "var_7d_%": 163.06,
+    "var_30d_%": 171.27,
     "tecnico": {
-     "rsi14": 49.5,
+     "rsi14": 80.4,
      "macd_cruce": "alcista",
-     "volumen_vs_prom20": 0.53,
-     "dist_max_200d_%": -47.4,
+     "volumen_vs_prom20": 1.21,
+     "dist_max_200d_%": 0.0,
      "dias_de_historia": 201,
      "sobre_sma20": true,
-     "sobre_sma50": false,
+     "sobre_sma50": true,
      "sobre_sma200": true
     },
     "percepcion": {
-     "votos_positivos_%": 100.0,
-     "usuarios_watchlist": 28751,
+     "votos_positivos_%": 36.0,
+     "usuarios_watchlist": 5179,
      "categorias": [
-      "Decentralized Exchange (DEX)",
       "Decentralized Finance (DeFi)",
-      "Derivatives",
-      "Perpetuals"
+      "Yield Farming",
+      "BNB Chain Ecosystem",
+      "Ethereum Ecosystem"
      ],
      "commits_4_semanas": null
     },
-    "en_trending": true,
+    "en_trending": false,
     "fundamental_defillama": {
-     "tvl": 688754399,
-     "tvl_var_7d_%": 0.8,
-     "fees_24h": 181797,
-     "fees_30d": 7406076
+     "tvl": 26653445,
+     "tvl_var_7d_%": -15.4,
+     "fees_24h": 0,
+     "fees_30d": 0
     }
-   },
-   {
-    "id": "pump-fun",
-    "nombre": "Pump.fun",
-    "simbolo": "PUMP",
-    "imagen": "https://coin-images.coingecko.com/coins/images/67164/large/pump.jpg?1751949376",
-    "precio": 0.00289424,
-    "cap": 1016781781.0,
-    "volumen": 58357360.0,
-    "rank": 68,
-    "var_24h_%": -1.76,
-    "var_7d_%": 16.42,
-    "var_30d_%": -25.39,
-    "tecnico": {
-     "rsi14": 46.3,
-     "macd_cruce": "alcista",
-     "volumen_vs_prom20": 0.6,
-     "dist_max_200d_%": -55.6,
-     "dias_de_historia": 201,
-     "sobre_sma20": true,
-     "sobre_sma50": false,
-     "sobre_sma200": false
-    },
-    "percepcion": {
-     "votos_positivos_%": 37.5,
-     "usuarios_watchlist": 69615,
-     "categorias": [
-      "Decentralized Exchange (DEX)",
-      "Exchange-based Tokens",
-      "SocialFi",
-      "Decentralized Finance (DeFi)"
-     ],
-     "commits_4_semanas": null
-    },
-    "en_trending": true,
-    "fundamental_defillama": {}
    },
    {
     "id": "near",
     "nombre": "NEAR Protocol",
     "simbolo": "NEAR",
     "imagen": "https://coin-images.coingecko.com/coins/images/10365/large/near.jpg?1696510367",
-    "precio": 3.3,
-    "cap": 4331722142.0,
-    "volumen": 682922779.0,
+    "precio": 3.09,
+    "cap": 4053115348.0,
+    "volumen": 1028641782.0,
     "rank": 21,
-    "var_24h_%": 1.4,
-    "var_7d_%": 14.66,
-    "var_30d_%": -13.77,
+    "var_24h_%": -1.09,
+    "var_7d_%": 1.99,
+    "var_30d_%": -18.66,
     "tecnico": {
-     "rsi14": 49.7,
+     "rsi14": 42.4,
      "macd_cruce": "alcista",
-     "volumen_vs_prom20": 1.32,
-     "dist_max_200d_%": -43.9,
+     "volumen_vs_prom20": 2.07,
+     "dist_max_200d_%": -47.7,
      "dias_de_historia": 201,
      "sobre_sma20": true,
      "sobre_sma50": false,
      "sobre_sma200": true
     },
     "percepcion": {
-     "votos_positivos_%": 73.33,
-     "usuarios_watchlist": 354202,
+     "votos_positivos_%": 85.0,
+     "usuarios_watchlist": 354305,
      "categorias": [
       "Artificial Intelligence (AI)",
       "Smart Contract Platform",
@@ -319,112 +281,100 @@
     "fundamental_defillama": {}
    },
    {
-    "id": "hyperliquid",
-    "nombre": "Hyperliquid",
-    "simbolo": "HYPE",
-    "imagen": "https://coin-images.coingecko.com/coins/images/50882/large/hyperliquid.jpg?1729431300",
-    "precio": 66.03,
-    "cap": 15690306300.0,
-    "volumen": 719580252.0,
-    "rank": 10,
-    "var_24h_%": -3.17,
-    "var_7d_%": 8.87,
-    "var_30d_%": -20.42,
+    "id": "just",
+    "nombre": "JUST",
+    "simbolo": "JST",
+    "imagen": "https://coin-images.coingecko.com/coins/images/11095/large/JUST.jpg?1696511035",
+    "precio": 0.145046,
+    "cap": 1162981396.0,
+    "volumen": 24128224.0,
+    "rank": 59,
+    "var_24h_%": -9.39,
+    "var_7d_%": -0.27,
+    "var_30d_%": 3.05,
     "tecnico": {
-     "rsi14": 45.4,
+     "rsi14": 47.7,
      "macd_cruce": "alcista",
-     "volumen_vs_prom20": 0.71,
-     "dist_max_200d_%": -32.0,
+     "volumen_vs_prom20": 0.86,
+     "dist_max_200d_%": -15.7,
      "dias_de_historia": 201,
-     "sobre_sma20": true,
-     "sobre_sma50": false,
-     "sobre_sma200": false
+     "sobre_sma20": false,
+     "sobre_sma50": true,
+     "sobre_sma200": true
     },
     "percepcion": {
-     "votos_positivos_%": 45.0,
-     "usuarios_watchlist": 215232,
+     "votos_positivos_%": 33.33,
+     "usuarios_watchlist": 15931,
      "categorias": [
-      "Decentralized Exchange (DEX)",
-      "Smart Contract Platform",
-      "Exchange-based Tokens",
-      "Decentralized Finance (DeFi)"
+      "Decentralized Finance (DeFi)",
+      "Tron Ecosystem"
      ],
      "commits_4_semanas": null
     },
-    "en_trending": true,
-    "fundamental_defillama": {
-     "tvl": 7539157878,
-     "tvl_var_7d_%": 1.0,
-     "fees_24h": 3933726,
-     "fees_30d": 104575050
-    }
+    "en_trending": false,
+    "fundamental_defillama": {}
    },
    {
-    "id": "ethena",
-    "nombre": "Ethena",
-    "simbolo": "ENA",
-    "imagen": "https://coin-images.coingecko.com/coins/images/36530/large/ethena.png?1711701436",
-    "precio": 0.106357,
-    "cap": 1435723234.0,
-    "volumen": 169482483.0,
-    "rank": 53,
-    "var_24h_%": -0.68,
-    "var_7d_%": 7.6,
-    "var_30d_%": -37.17,
+    "id": "pump-fun",
+    "nombre": "Pump.fun",
+    "simbolo": "PUMP",
+    "imagen": "https://coin-images.coingecko.com/coins/images/67164/large/pump.jpg?1751949376",
+    "precio": 0.0025564,
+    "cap": 897853154.0,
+    "volumen": 103243676.0,
+    "rank": 70,
+    "var_24h_%": -12.72,
+    "var_7d_%": -1.55,
+    "var_30d_%": -36.66,
     "tecnico": {
-     "rsi14": 37.3,
+     "rsi14": 37.5,
      "macd_cruce": "alcista",
-     "volumen_vs_prom20": 0.72,
-     "dist_max_200d_%": -60.9,
+     "volumen_vs_prom20": 1.06,
+     "dist_max_200d_%": -61.0,
      "dias_de_historia": 201,
      "sobre_sma20": false,
      "sobre_sma50": false,
      "sobre_sma200": false
     },
     "percepcion": {
-     "votos_positivos_%": 62.5,
-     "usuarios_watchlist": 118948,
+     "votos_positivos_%": 46.15,
+     "usuarios_watchlist": 69633,
      "categorias": [
-      "Decentralized Finance (DeFi)",
-      "Binance Launchpool",
-      "Solana Ecosystem",
-      "Avalanche Ecosystem"
+      "Decentralized Exchange (DEX)",
+      "Exchange-based Tokens",
+      "SocialFi",
+      "Decentralized Finance (DeFi)"
      ],
      "commits_4_semanas": null
     },
     "en_trending": false,
-    "fundamental_defillama": {
-     "tvl": 5162440233,
-     "tvl_var_7d_%": -2.2,
-     "fees_24h": 46047,
-     "fees_30d": 19772529.61
-    }
+    "fundamental_defillama": {}
    },
    {
     "id": "arbitrum",
     "nombre": "Arbitrum",
     "simbolo": "ARB",
     "imagen": "https://coin-images.coingecko.com/coins/images/16547/large/arb.jpg?1721358242",
-    "precio": 0.117811,
-    "cap": 824573111.0,
-    "volumen": 71720605.0,
-    "rank": 72,
-    "var_24h_%": -0.38,
-    "var_7d_%": 6.52,
-    "var_30d_%": -23.89,
+    "precio": 0.110743,
+    "cap": 774940709.0,
+    "volumen": 97326074.0,
+    "rank": 73,
+    "var_24h_%": -6.09,
+    "var_7d_%": -1.79,
+    "var_30d_%": -28.41,
     "tecnico": {
-     "rsi14": 39.3,
+     "rsi14": 33.5,
      "macd_cruce": "alcista",
-     "volumen_vs_prom20": 0.8,
-     "dist_max_200d_%": -49.9,
+     "volumen_vs_prom20": 1.06,
+     "dist_max_200d_%": -53.1,
      "dias_de_historia": 201,
      "sobre_sma20": false,
      "sobre_sma50": false,
      "sobre_sma200": false
     },
     "percepcion": {
-     "votos_positivos_%": 66.67,
-     "usuarios_watchlist": 216441,
+     "votos_positivos_%": 80.0,
+     "usuarios_watchlist": 216443,
      "categorias": [
       "Smart Contract Platform",
       "Arbitrum Ecosystem",
@@ -437,73 +387,119 @@
     "fundamental_defillama": {}
    },
    {
-    "id": "bitcoin-cash",
-    "nombre": "Bitcoin Cash",
-    "simbolo": "BCH",
-    "imagen": "https://coin-images.coingecko.com/coins/images/780/large/bitcoin-cash-circle.png?1696501932",
-    "precio": 214.34,
-    "cap": 4313370202.0,
-    "volumen": 84678476.0,
-    "rank": 23,
-    "var_24h_%": 0.54,
-    "var_7d_%": 6.33,
-    "var_30d_%": -21.8,
+    "id": "okb",
+    "nombre": "OKB",
+    "simbolo": "OKB",
+    "imagen": "https://coin-images.coingecko.com/coins/images/4463/large/WeChat_Image_20220118095654.png?1696505053",
+    "precio": 80.0,
+    "cap": 1679944371.0,
+    "volumen": 33015075.0,
+    "rank": 45,
+    "var_24h_%": -7.76,
+    "var_7d_%": -2.08,
+    "var_30d_%": -26.38,
     "tecnico": {
-     "rsi14": 44.6,
+     "rsi14": 33.3,
      "macd_cruce": "alcista",
-     "volumen_vs_prom20": 0.76,
-     "dist_max_200d_%": -48.5,
+     "volumen_vs_prom20": 1.86,
+     "dist_max_200d_%": -41.7,
      "dias_de_historia": 201,
-     "sobre_sma20": true,
+     "sobre_sma20": false,
      "sobre_sma50": false,
      "sobre_sma200": false
     },
     "percepcion": {
-     "votos_positivos_%": 16.67,
-     "usuarios_watchlist": 202489,
+     "votos_positivos_%": null,
+     "usuarios_watchlist": 44945,
      "categorias": [
       "Smart Contract Platform",
-      "Layer 1 (L1)",
-      "Bitcoin Fork",
-      "Proof of Work (PoW)"
+      "Exchange-based Tokens",
+      "Centralized Exchange (CEX) Token",
+      "Ethereum Ecosystem"
      ],
      "commits_4_semanas": null
     },
     "en_trending": false,
-    "fundamental_defillama": {}
+    "fundamental_defillama": {
+     "tvl": 24941480765,
+     "tvl_var_7d_%": -6.0
+    }
    },
    {
-    "id": "just",
-    "nombre": "JUST",
-    "simbolo": "JST",
-    "imagen": "https://coin-images.coingecko.com/coins/images/11095/large/JUST.jpg?1696511035",
-    "precio": 0.157047,
-    "cap": 1259188344.0,
-    "volumen": 21168276.0,
-    "rank": 58,
-    "var_24h_%": 0.38,
-    "var_7d_%": 6.25,
-    "var_30d_%": 12.74,
+    "id": "hyperliquid",
+    "nombre": "Hyperliquid",
+    "simbolo": "HYPE",
+    "imagen": "https://coin-images.coingecko.com/coins/images/50882/large/hyperliquid.jpg?1729431300",
+    "precio": 58.08,
+    "cap": 13800508894.0,
+    "volumen": 1414444564.0,
+    "rank": 10,
+    "var_24h_%": -13.32,
+    "var_7d_%": -2.16,
+    "var_30d_%": -29.78,
     "tecnico": {
-     "rsi14": 58.4,
+     "rsi14": 34.2,
      "macd_cruce": "alcista",
-     "volumen_vs_prom20": 0.75,
-     "dist_max_200d_%": -8.7,
+     "volumen_vs_prom20": 1.38,
+     "dist_max_200d_%": -40.4,
      "dias_de_historia": 201,
-     "sobre_sma20": true,
-     "sobre_sma50": true,
-     "sobre_sma200": true
+     "sobre_sma20": false,
+     "sobre_sma50": false,
+     "sobre_sma200": false
     },
     "percepcion": {
-     "votos_positivos_%": 25.0,
-     "usuarios_watchlist": 15930,
+     "votos_positivos_%": 45.83,
+     "usuarios_watchlist": 215359,
      "categorias": [
-      "Decentralized Finance (DeFi)",
-      "Tron Ecosystem"
+      "Decentralized Exchange (DEX)",
+      "Smart Contract Platform",
+      "Exchange-based Tokens",
+      "Decentralized Finance (DeFi)"
      ],
      "commits_4_semanas": null
     },
-    "en_trending": false,
+    "en_trending": true,
+    "fundamental_defillama": {
+     "tvl": 7343165433,
+     "tvl_var_7d_%": -0.3,
+     "fees_24h": 2787916,
+     "fees_30d": 104159857
+    }
+   },
+   {
+    "id": "zcash",
+    "nombre": "Zcash",
+    "simbolo": "ZEC",
+    "imagen": "https://coin-images.coingecko.com/coins/images/486/large/Brandmark-Yellow_%281%29.png?1785810558",
+    "precio": 702.32,
+    "cap": 11991889558.0,
+    "volumen": 965834486.0,
+    "rank": 11,
+    "var_24h_%": -12.98,
+    "var_7d_%": -4.02,
+    "var_30d_%": -39.62,
+    "tecnico": {
+     "rsi14": 36.3,
+     "macd_cruce": "alcista",
+     "volumen_vs_prom20": 1.21,
+     "dist_max_200d_%": -58.0,
+     "dias_de_historia": 201,
+     "sobre_sma20": false,
+     "sobre_sma50": false,
+     "sobre_sma200": false
+    },
+    "percepcion": {
+     "votos_positivos_%": 66.67,
+     "usuarios_watchlist": 173526,
+     "categorias": [
+      "Smart Contract Platform",
+      "Privacy Coins",
+      "Layer 1 (L1)",
+      "Zero Knowledge (ZK)"
+     ],
+     "commits_4_semanas": null
+    },
+    "en_trending": true,
     "fundamental_defillama": {}
    },
    {
@@ -511,26 +507,26 @@
     "nombre": "Bitcoin",
     "simbolo": "BTC",
     "imagen": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400",
-    "precio": 59422.0,
-    "cap": 1195591299802.0,
-    "volumen": 24292989637.0,
+    "precio": 52090.0,
+    "cap": 1048040265042.0,
+    "volumen": 63539721561.0,
     "rank": 1,
-    "var_24h_%": -1.41,
-    "var_7d_%": -0.4,
-    "var_30d_%": -22.54,
+    "var_24h_%": -13.13,
+    "var_7d_%": -13.17,
+    "var_30d_%": -31.83,
     "tecnico": {
-     "rsi14": 28.1,
-     "macd_cruce": "alcista",
-     "volumen_vs_prom20": 0.71,
-     "dist_max_200d_%": -31.4,
+     "rsi14": 17.3,
+     "macd_cruce": "bajista",
+     "volumen_vs_prom20": 1.86,
+     "dist_max_200d_%": -40.1,
      "dias_de_historia": 201,
      "sobre_sma20": false,
      "sobre_sma50": false,
      "sobre_sma200": false
     },
     "percepcion": {
-     "votos_positivos_%": 68.42,
-     "usuarios_watchlist": 2494065,
+     "votos_positivos_%": 52.8,
+     "usuarios_watchlist": 2494536,
      "categorias": [
       "Smart Contract Platform",
       "Layer 1 (L1)",
@@ -541,83 +537,44 @@
     },
     "en_trending": true,
     "fundamental_defillama": {
-     "fees_24h": 217347,
-     "fees_30d": 6033556
+     "fees_24h": 179468,
+     "fees_30d": 5998006
     }
    },
    {
-    "id": "sui",
-    "nombre": "Sui",
-    "simbolo": "SUI",
-    "imagen": "https://coin-images.coingecko.com/coins/images/26375/large/sui-ocean-square.png?1727791290",
-    "precio": 0.671489,
-    "cap": 2793060397.0,
-    "volumen": 179976796.0,
-    "rank": 30,
-    "var_24h_%": -1.12,
-    "var_7d_%": 1.78,
-    "var_30d_%": -22.54,
+    "id": "dogecoin",
+    "nombre": "Dogecoin",
+    "simbolo": "DOGE",
+    "imagen": "https://coin-images.coingecko.com/coins/images/5/large/dogecoin.png?1696501409",
+    "precio": 0.053762,
+    "cap": 8440595348.0,
+    "volumen": 648033208.0,
+    "rank": 12,
+    "var_24h_%": -9.27,
+    "var_7d_%": -4.5,
+    "var_30d_%": -27.36,
     "tecnico": {
-     "rsi14": 37.7,
+     "rsi14": 31.7,
      "macd_cruce": "alcista",
-     "volumen_vs_prom20": 0.63,
-     "dist_max_200d_%": -46.8,
+     "volumen_vs_prom20": 1.34,
+     "dist_max_200d_%": -50.7,
      "dias_de_historia": 201,
      "sobre_sma20": false,
      "sobre_sma50": false,
      "sobre_sma200": false
     },
     "percepcion": {
-     "votos_positivos_%": 54.55,
-     "usuarios_watchlist": 389830,
+     "votos_positivos_%": 68.75,
+     "usuarios_watchlist": 882591,
      "categorias": [
       "Smart Contract Platform",
-      "Binance Launchpool",
-      "Layer 1 (L1)",
-      "Sui Ecosystem"
+      "Meme",
+      "Dog-Themed",
+      "Elon Musk-Inspired"
      ],
      "commits_4_semanas": null
     },
     "en_trending": true,
-    "fundamental_defillama": {
-     "fees_24h": 7784,
-     "fees_30d": 246156
-    }
-   },
-   {
-    "id": "ethereum",
-    "nombre": "Ethereum",
-    "simbolo": "ETH",
-    "imagen": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628",
-    "precio": 1666.33,
-    "cap": 203741844056.0,
-    "volumen": 8330689453.0,
-    "rank": 2,
-    "var_24h_%": -0.71,
-    "var_7d_%": -0.65,
-    "var_30d_%": -25.64,
-    "tecnico": {
-     "rsi14": 30.3,
-     "macd_cruce": "alcista",
-     "volumen_vs_prom20": 0.69,
-     "dist_max_200d_%": -39.9,
-     "dias_de_historia": 201,
-     "sobre_sma20": false,
-     "sobre_sma50": false,
-     "sobre_sma200": false
-    },
-    "percepcion": {
-     "votos_positivos_%": 66.67,
-     "usuarios_watchlist": 2011444,
-     "categorias": [
-      "Smart Contract Platform",
-      "Layer 1 (L1)",
-      "Ethereum Ecosystem",
-      "FTX Holdings"
-     ],
-     "commits_4_semanas": null
-    },
-    "en_trending": false,
     "fundamental_defillama": {}
    },
    {
@@ -625,26 +582,26 @@
     "nombre": "Solana",
     "simbolo": "SOL",
     "imagen": "https://coin-images.coingecko.com/coins/images/4128/large/solana.png?1718769756",
-    "precio": 72.17,
-    "cap": 42765295198.0,
-    "volumen": 2200401093.0,
+    "precio": 63.41,
+    "cap": 37595885600.0,
+    "volumen": 5070060485.0,
     "rank": 7,
-    "var_24h_%": -1.41,
-    "var_7d_%": 3.13,
-    "var_30d_%": -20.76,
+    "var_24h_%": -12.52,
+    "var_7d_%": -8.97,
+    "var_30d_%": -30.48,
     "tecnico": {
-     "rsi14": 37.4,
+     "rsi14": 25.7,
      "macd_cruce": "alcista",
-     "volumen_vs_prom20": 0.79,
-     "dist_max_200d_%": -41.0,
+     "volumen_vs_prom20": 1.87,
+     "dist_max_200d_%": -48.2,
      "dias_de_historia": 201,
-     "sobre_sma20": true,
+     "sobre_sma20": false,
      "sobre_sma50": false,
      "sobre_sma200": false
     },
     "percepcion": {
-     "votos_positivos_%": 60.87,
-     "usuarios_watchlist": 1361564,
+     "votos_positivos_%": 68.57,
+     "usuarios_watchlist": 1361785,
      "categorias": [
       "Smart Contract Platform",
       "Solana Ecosystem",
@@ -653,11 +610,119 @@
      ],
      "commits_4_semanas": null
     },
-    "en_trending": false,
+    "en_trending": true,
     "fundamental_defillama": {
-     "fees_24h": 402825,
-     "fees_30d": 12443885
+     "fees_24h": 363582,
+     "fees_30d": 12327050
     }
+   },
+   {
+    "id": "ripple",
+    "nombre": "XRP",
+    "simbolo": "XRP",
+    "imagen": "https://coin-images.coingecko.com/coins/images/44/large/xrp-symbol-white-128.png?1696501442",
+    "precio": 0.863557,
+    "cap": 54850229558.0,
+    "volumen": 2156812436.0,
+    "rank": 6,
+    "var_24h_%": -8.22,
+    "var_7d_%": -8.37,
+    "var_30d_%": -30.7,
+    "tecnico": {
+     "rsi14": 25.6,
+     "macd_cruce": "alcista",
+     "volumen_vs_prom20": 1.33,
+     "dist_max_200d_%": -45.3,
+     "dias_de_historia": 201,
+     "sobre_sma20": false,
+     "sobre_sma50": false,
+     "sobre_sma200": false
+    },
+    "percepcion": {
+     "votos_positivos_%": 46.77,
+     "usuarios_watchlist": 1107399,
+     "categorias": [
+      "Smart Contract Platform",
+      "Layer 1 (L1)",
+      "FTX Holdings",
+      "Pantera Capital Portfolio"
+     ],
+     "commits_4_semanas": null
+    },
+    "en_trending": true,
+    "fundamental_defillama": {}
+   },
+   {
+    "id": "pearl-2",
+    "nombre": "Pearl",
+    "simbolo": "PEARL",
+    "imagen": "https://coin-images.coingecko.com/coins/images/102173580/large/pearl.png?1780324634",
+    "precio": 1.35,
+    "cap": 535707833.0,
+    "volumen": 36477247.0,
+    "rank": 90,
+    "var_24h_%": -19.07,
+    "var_7d_%": -32.12,
+    "var_30d_%": -3.56,
+    "tecnico": {
+     "rsi14": 38.6,
+     "macd_cruce": "bajista",
+     "volumen_vs_prom20": 1.38,
+     "dist_max_200d_%": -44.9,
+     "dias_de_historia": 166,
+     "sobre_sma20": false,
+     "sobre_sma50": false,
+     "sobre_sma200": null
+    },
+    "percepcion": {
+     "votos_positivos_%": 61.36,
+     "usuarios_watchlist": 14637,
+     "categorias": [
+      "Artificial Intelligence (AI)",
+      "Smart Contract Platform",
+      "Layer 1 (L1)",
+      "Near Protocol Ecosystem"
+     ],
+     "commits_4_semanas": null
+    },
+    "en_trending": true,
+    "fundamental_defillama": {}
+   },
+   {
+    "id": "ethereum",
+    "nombre": "Ethereum",
+    "simbolo": "ETH",
+    "imagen": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628",
+    "precio": 1515.2,
+    "cap": 185270575084.0,
+    "volumen": 18661795969.0,
+    "rank": 2,
+    "var_24h_%": -9.92,
+    "var_7d_%": -10.16,
+    "var_30d_%": -32.95,
+    "tecnico": {
+     "rsi14": 21.7,
+     "macd_cruce": "alcista",
+     "volumen_vs_prom20": 1.55,
+     "dist_max_200d_%": -45.4,
+     "dias_de_historia": 201,
+     "sobre_sma20": false,
+     "sobre_sma50": false,
+     "sobre_sma200": false
+    },
+    "percepcion": {
+     "votos_positivos_%": 68.25,
+     "usuarios_watchlist": 2011652,
+     "categorias": [
+      "Smart Contract Platform",
+      "Layer 1 (L1)",
+      "Ethereum Ecosystem",
+      "FTX Holdings"
+     ],
+     "commits_4_semanas": null
+    },
+    "en_trending": true,
+    "fundamental_defillama": {}
    }
   ],
   "acciones": [
@@ -667,16 +732,16 @@
     "var_%": 17.93,
     "precio": 27.69,
     "cap": 22145462272,
-    "volumen": 25668526,
+    "volumen": 25722371,
     "bolsa": "NasdaqGM",
     "sector": "Healthcare",
     "titulares": [
+     "Summit Therapeutics (SMMT) Is on a Winning Streak. Is There More Room to Run?",
      "Sector Update: Healthcare Stocks Gain Late Afternoon",
      "Summit Therapeutics Soars 13% on Wolfe Upgrade After Lung Cancer Drug Beats Keytruda",
      "Target downgraded, Amgen upgraded: Wall Street's top analyst calls",
      "Summit Therapeutics (SMMT) Just Soared 15%. Is it Setting Up for a Pivotal Moment?",
-     "Summit Therapeutics Stock Skyrockets After Its Lung Cancer Drug Outperforms Keytruda",
-     "Hancock Whitney And 2 High Growth Stocks To Watch"
+     "Summit Therapeutics Stock Skyrockets After Its Lung Cancer Drug Outperforms Keytruda"
     ]
    },
    {
@@ -685,16 +750,16 @@
     "var_%": 17.75,
     "precio": 6.9,
     "cap": 2939399936,
-    "volumen": 24140768,
+    "volumen": 24149678,
     "bolsa": "NasdaqGS",
     "sector": "Consumer Defensive",
     "titulares": [
+     "Newell Brands (NWL): Wall Street Has a New Reason to Pay Attention",
+     "Newell Brands (NWL) Stock Still Looks Reasonable After AI Upgrade News",
      "Newell Brands Entering 'Sweet Spot' as Market Share Gains Offset Category Weakness, RBC Says",
      "Clorox (CLX) Up 16.1% Since Last Earnings Report: Can It Continue?",
      "Target downgraded, Amgen upgraded: Wall Street's top analyst calls",
-     "A $300,000 Portfolio in ONEOK, Hormel and Newell Brands Pays $14,728 a Year in Dividends. Here’s What Happens if One Cuts",
-     "Newell Brands (NWL) Jumped, What Is Behind The Fresh Attention?",
-     "Hamilton Beach’s Next Leg of Growth – Quarterly Update Report"
+     "A $300,000 Portfolio in ONEOK, Hormel and Newell Brands Pays $14,728 a Year in Dividends. Here’s What Happens if One Cuts"
     ]
    },
    {
@@ -703,16 +768,16 @@
     "var_%": 16.1,
     "precio": 1145.67,
     "cap": 72046690304,
-    "volumen": 1187444,
+    "volumen": 1187907,
     "bolsa": "NasdaqGS",
     "sector": "Healthcare",
     "titulares": [
-     "Sector Update: Healthcare Stocks Gain Late Afternoon",
-     "Sector Update: Healthcare Stocks Gain Wednesday Afternoon",
+     "AstraZeneca tops JPMorgan's pharma picks as $20 billion drug pipeline offers growth potential",
+     "Argenx climbs on rare autoimmune drug’s Phase III success, potential filing",
+     "Argenx (ENXTBR:ARGX) Stock May Trade Above Fair Value Following MMN Trial Win",
      "Argenx Blasts Higher, Hitting A Record High. Its Next Big Act Is Here.",
-     "European Equities Traded in the US as American Depositary Receipts Rise Sharply in Wednesday Trading",
-     "Argenx’s Nerve Disorder Drug Hits Trial Goal. It Could Be the Biotech’s Next Blockbuster.",
-     "Argenx, with new data, unlocks a second major drug franchise"
+     "Sector Update: Healthcare Stocks Gain Late Afternoon",
+     "Sector Update: Healthcare Stocks Gain Wednesday Afternoon"
     ]
    }
   ]
