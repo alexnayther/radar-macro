@@ -1,57 +1,48 @@
 {
  "x": {
   "ventana_horas": 24,
-  "generado": "2026-12-03T12:26:57.325613+00:00",
-  "publicaciones_leidas": 77,
-  "telegram": 76,
-  "blogs": 1,
+  "generado": "2026-12-04T18:53:46.541989+00:00",
+  "publicaciones_leidas": 82,
+  "telegram": 77,
+  "blogs": 5,
   "resumen": {
-   "titular": "Bitcoin se desploma de ~$57K a ~$52K en pocas horas, con más de $1.450 millones liquidados en 24 h, en medio del pánico por una alerta de criptografía post-cuántica.",
+   "titular": "Bitcoin perdió los USD 50.000 por primera vez desde 2024 en medio del pánico por riesgo cuántico/IA, con Fear & Greed en 6, ETFs sangrando y un payroll negativo que suma presión.",
    "sentimiento": "bajista",
    "temas": [
     {
-     "titulo": "Alerta cuántica/IA sobre criptografía (RSA y curva elíptica) y miedo en Bitcoin",
-     "resumen": "El CEO de Cloudflare dijo, tras una reunión confidencial, que hay que asumir vulnerable todo lo que use RSA o curva elíptica y migrar ya a criptografía post-cuántica; no dio detalles. Un grupo grande de tecnológicas (Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle) respaldó la guía del gobierno de EE.UU. para migrar rápido. Musk dijo que BTC es seguro 'por ahora'; Jihan Wu pide migrar en 18 meses. No hay confirmación pública de que se haya roto RSA-2048 ni nada equivalente: el riesgo concreto es opaco.",
+     "titulo": "Capitulación en BTC: rompió los USD 50k con liquidaciones y pérdidas realizadas récord",
+     "resumen": "BTC tocó un mínimo de USD 49.369 (Binance), por debajo de los 50k por primera vez desde agosto de 2024, con unos USD 965M liquidados en 24 h (655M en largos, según CoinGlass). Según Darkfost, las pérdidas realizadas superaron los USD 8.000M, un récord, y BTC cayó por debajo del precio realizado por primera vez en más de tres años; ojo que más de USD 18.000M de consolidación de UTXOs podrían inflar esa cifra. Los ETF spot de BTC registraron salidas de USD 716M el 3/12 (Wu) y Lookonchain reporta -USD 451M en su update del 4/12 (puede ser otra ventana). Los ETF de ETH llevan 14 días seguidos de salidas. El Fear & Greed está en 6 y BTC es el activo número 19 por capitalización (USD 1,002 billones). Del lado de las opiniones, Checkmatey publicó un análisis de pisos de mercado bajista con modelos on-chain y plantea retirar el Realised Price como referencia, pero en el texto solo está el resumen, sin las conclusiones.",
      "tipo": "mixto",
      "relevancia": 5,
-     "impacto": "BTC y ETH (ambos usan curva elíptica) bajo presión por incertidumbre. Alts con narrativa post-cuántica (ej. SOL, que apunta a mainnet resistente al 31/3/2027) podrían ganar atención relativa. Riesgo de titulares que cambian rápido en ambas direcciones.",
+     "impacto": "BTC: presión bajista y volatilidad alta, con riesgo de más liquidaciones de largos si no recupera los 50k. Alts (ETH, XRP, SOL) caen en cascada. Las salidas de ETF y el aumento de depósitos en exchanges (promedio semanal en Binance de 8.300 BTC) indican venta, no acumulación.",
      "fuentes": [
       "WatcherGuru",
+      "WuBlockchain",
       "Cointelegraph",
-      "WuBlockchain"
+      "Lookonchain",
+      "Checkmatey"
      ]
     },
     {
-     "titulo": "Cascada de liquidaciones y caída de BTC/ETH",
-     "resumen": "BTC pasó de bajo $57K a bajo $52K en la ventana, con liquidaciones de longs de $100M, $300-400M en 30 min y $1.45B en 24 h. ETH cayó bajo $1.600 (cerca de $1.564 según Whale Alert, cuyo análisis menciona riesgo hacia $1.000: es una opinión). Hubo traders apalancados liquidados en Hyperliquid (ej. 173,6 BTC y 240 BTC).",
-     "tipo": "hecho",
-     "relevancia": 5,
-     "impacto": "BTC y ETH con volatilidad extrema; el apalancamiento sigue purgándose. Niveles psicológicos rotos ($55K, $53K, $52K) pueden acelerar más ventas si no hay absorción.",
+     "titulo": "Miedo cuántico/IA: el detonante narrativo del crash y la respuesta de la industria",
+     "resumen": "Tras los hallazgos de OpenAI y Anthropic y una advertencia de la NSA sobre migrar a criptografía poscuántica, el mercado entró en pánico. Hechos on-chain: se activaron wallets dormidas de 16 a 17 años (varias de 50 BTC en Whale Alert; Lookonchain contó 8.143 BTC reactivados tras más de 10 años en 2 días). Que sea por el miedo cuántico es una lectura de WatcherGuru, no está confirmado. Hechos de la respuesta: 9 devs de Bitcoin (Corallo, Wuille y otros) pusieron las firmas poscuánticas como prioridad, con borradores para enero de 2027. Ethereum lanza su segundo devnet poscuántico el 8/12, Hyperliquid presentará una propuesta en el 1T 2027 y Sui planea mainnet en el 1T 2027. Opiniones: Saylor, Musk, Ardoino y CZ bajan el tono (Saylor lo llama campaña de marketing de Anthropic y Cloudflare), mientras Hoskinson dice que las monedas de Satoshi serán robadas.",
+     "tipo": "mixto",
+     "relevancia": 4,
+     "impacto": "BTC: la narrativa pesa más sobre BTC por el tema de las monedas viejas y la lentitud para cambiar el protocolo. ETH y otras L1 con hoja de ruta poscuántica clara pueden defenderse mejor en el discurso. Las reactivaciones de wallets dormidas son un riesgo de oferta si esas monedas se venden.",
      "fuentes": [
       "WatcherGuru",
+      "WuBlockchain",
       "Cointelegraph",
       "Whale Alert",
       "Lookonchain"
      ]
     },
     {
-     "titulo": "Movimientos on-chain: coins dormidas, ballenas y quién compra/vende",
-     "resumen": "Despertaron varias direcciones de minería de ~17 años (muchas de 50 BTC, y 300 BTC de 2009-2010) y un OG movió 800 BTC; Lookonchain y WuBlockchain lo vinculan a miedo cuántico, pero es interpretación, no confirmación. Hubo grandes envíos a exchanges/mesas (una ballena depositó 4.501 BTC en FalconX y Binance; Metaplanet depositó 2.100 BTC en Coinbase Prime, con pérdida no realizada de ~$1.750M). Del lado comprador, Abraxas Capital sumó otros 1.000 BTC y '7 Siblings' compró 11.392 ETH a $1.524.",
+     "titulo": "Macro y bolsa: payroll negativo, caída fuerte en acciones y ruido en Nvidia",
+     "resumen": "Dato oficial: el empleo no agrícola de EE.UU. cayó 6.000 en noviembre contra una expectativa de +90.000/92.000, con desempleo en 4,0% (esperado 4,1%) y octubre revisado a la baja a 144.000. Según WatcherGuru (fuente única), se borraron USD 1 billón de la bolsa en los primeros 45 minutos de hoy. En Nvidia hay reportes de demora en su 10-Q (solo WatcherGuru) y de lazos de clientes y socios con China, según NYT y CBS.",
      "tipo": "mixto",
      "relevancia": 4,
-     "impacto": "Depósitos a exchanges suman presión vendedora en BTC; las compras de Abraxas y similares marcan posibles absorciones. Las monedas dormidas que se mueven alimentan el miedo aunque sean montos chicos.",
-     "fuentes": [
-      "Whale Alert",
-      "Lookonchain",
-      "WuBlockchain"
-     ]
-    },
-    {
-     "titulo": "Flujos institucionales y macro",
-     "resumen": "Los ETFs spot de BTC en EE.UU. tuvieron +$190M netos el 2/12 (IBIT +$221M) y los de ETH -$0,5M; ese dato es previo a la caída de hoy. El ADP de noviembre fue +76K, debajo del consenso (80K). Cointelegraph reportó, citando al Washington Examiner (fuente única), que funcionarios de Trump se reunirán el viernes por opciones para indexar ganancias de capital a la inflación; Trump pidió un presupuesto militar de $1,5 billones. Un estudio del BIS dice que las stablecoins fortalecen al dólar y bajan rendimientos del Tesoro.",
-     "tipo": "hecho",
-     "relevancia": 3,
-     "impacto": "ADP flojo apunta a economía debilitada (tasas/dólar/bolsa). La indexación de ganancias de capital, de concretarse, sería favorable para activos de riesgo, pero es una sola fuente y solo una reunión. Hay que ver si los ETFs mantienen entradas tras el sacudón.",
+     "impacto": "Bolsa: el riesgo se concentra en tecnología e IA, con NVDA bajo presión. Dólar y tasas: el payroll débil alimenta apuestas de recortes, aunque hoy domina la aversión al riesgo. BTC y alts: siguen correlacionados con el risk-off.",
      "fuentes": [
       "WuBlockchain",
       "Cointelegraph",
@@ -59,25 +50,38 @@
      ]
     },
     {
-     "titulo": "Hackeos y noticias sectoriales",
-     "resumen": "ApeCoin sufre un exploit en curso (según Blockaid): el atacante infló APE en ApeChain y, vía LayerZero OFT, desbloqueó ~138M APE (~$9,87M) del staking en Ethereum; APE cayó ~16%. Hydration (Polkadot) reportó un exploit de ~1.421 ETH (~$2,23M). Por otro lado, Alpaca recibió aprobación de FINRA para custodiar y compensar acciones tokenizadas, Bit Digital recibió aviso de Nasdaq por cotizar bajo $1 y BlackRock dice que Hyperliquid generó los mayores ingresos entre 7 blockchains ($748M en 12 meses). Vitalik criticó el 'vagueposting' de anuncios criptográficos (opinión).",
+     "titulo": "Estrés en tesorerías y grandes jugadores: Metaplanet, Trump Media, WLFI y movimientos de ballenas",
+     "resumen": "Metaplanet anunció que podría vender cerca del 15% de su BTC para tener liquidez (recompras, rescate de preferidas, STRC de Strategy). Trump Media tiene préstamos respaldados en BTC por USD 450M, y según CNBC (vía WatcherGuru) uno de USD 200M podría estar en riesgo de liquidación. Demócratas de la Cámara piden investigar a World Liberty Financial tras la venta de WLFI y el depeg de USD1. Lookonchain detectó que BlackRock depositó 8.057 BTC y 63.320 ETH en Coinbase Prime, y una ballena de 16.350 BTC mandó 1.000 BTC a Coinbase; los depósitos a exchanges no confirman venta, pero suelen leerse como presión vendedora.",
      "tipo": "mixto",
-     "relevancia": 2,
-     "impacto": "APE bajista por el exploit; riesgo de contagio puntual en puentes LayerZero. HYPE con narrativa fundamental positiva. Alpaca es positivo para la tokenización a mediano plazo. Bit Digital refleja estrés en tesorerías de ETH.",
+     "relevancia": 4,
+     "impacto": "BTC: riesgo de venta forzada o voluntaria de tesorerías corporativas, lo que refuerza la caída. WLFI y USD1: riesgo regulatorio y de confianza. El sentimiento sobre empresas con BTC apalancado empeora.",
+     "fuentes": [
+      "WuBlockchain",
+      "WatcherGuru",
+      "Cointelegraph",
+      "Lookonchain"
+     ]
+    },
+    {
+     "titulo": "ETH más débil que BTC: salidas de ETF y ventas de ballenas, con compradores oportunistas",
+     "resumen": "ETH cotiza en torno a USD 1.500-1.550 (Whale Alert marca que perdió los 1.500 y que los 1.600 son resistencia). Los ETF de ETH sumaron USD 155M de salidas el 3/12, la 14ª jornada consecutiva. Una wallet vinculada al cofundador de Lido vendió 36.274 stETH (USD 58,9M). Del otro lado, una ballena acumuló 25.498 ETH y un hacker recompró ETH en el dip, movimientos que Lookonchain destaca pero que son puntuales.",
+     "tipo": "hecho",
+     "relevancia": 3,
+     "impacto": "ETH: sesgo bajista mientras sigan las salidas de ETF, con 1.600 como resistencia y 1.500 como nivel clave a vigilar. Alts: siguen la dirección de ETH y BTC.",
      "fuentes": [
       "WuBlockchain",
       "Whale Alert",
-      "WatcherGuru",
-      "Cointelegraph"
+      "Lookonchain",
+      "WatcherGuru"
      ]
     }
    ],
    "alertas": [
-    "Exploit de ApeCoin en curso: ~138M APE desbloqueados en Ethereum (~$9,87M), APE -16% (reportado por Blockaid vía WuBlockchain).",
-    "Exploit en Hydration (Polkadot): ~1.421 ETH (~$2,23M) drenados.",
-    "Más de $1.450M en liquidaciones en 24 h; BTC bajo $52K y ETH bajo $1.600.",
-    "Despertar de monedas minadas hace ~17 años y movimientos de ballenas hacia exchanges (FalconX, Binance, Coinbase Prime).",
-    "Advertencia del CEO de Cloudflare sobre RSA/curva elíptica: sin detalles públicos ni confirmación de que se haya roto la criptografía."
+    "BTC por debajo de USD 50.000 (mínimo USD 49.369) y Fear & Greed en 6, el nivel más bajo desde el 12/2, según Cointelegraph.",
+    "Binance advierte que versiones viejas de Chrome en Android tienen una vulnerabilidad que puede exponer credenciales guardadas con solo abrir una web maliciosa. Binance aclara que no afecta sus sistemas.",
+    "Whale Alert marcó un movimiento de 11.998 ETH (USD 18,6M) de fondos etiquetados como Binance Hack 2026, sin más detalle en el texto.",
+    "Trump Media: un préstamo respaldado en BTC por USD 200M podría estar en riesgo de liquidación, según CNBC citado por WatcherGuru (no verificado de forma independiente en este lote).",
+    "Reporte de que Nvidia demoraría su 10-Q, que vencía hoy, proviene solo de WatcherGuru y no está confirmado."
    ]
   }
  }
