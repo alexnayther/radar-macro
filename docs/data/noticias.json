@@ -2,697 +2,639 @@
  "calendario": [
   {
    "dia": "Hoy",
-   "hora": "10:30",
-   "pais": "USD",
-   "evento": "Average Hourly Earnings m/m",
-   "impacto": "High",
-   "consenso": "0.3%",
-   "previo": "0.4%"
-  },
-  {
-   "dia": "Hoy",
-   "hora": "10:30",
-   "pais": "USD",
-   "evento": "Non-Farm Employment Change",
-   "impacto": "High",
-   "consenso": "92K",
-   "previo": "165K"
-  },
-  {
-   "dia": "Hoy",
-   "hora": "10:30",
-   "pais": "USD",
-   "evento": "Unemployment Rate",
-   "impacto": "High",
-   "consenso": "4.1%",
-   "previo": "4.1%"
-  },
-  {
-   "dia": "Hoy",
-   "hora": "12:00",
-   "pais": "USD",
-   "evento": "Prelim UoM Consumer Sentiment",
-   "impacto": "Medium",
-   "consenso": "53.4",
-   "previo": "51.0"
-  },
-  {
-   "dia": "Hoy",
-   "hora": "12:00",
-   "pais": "USD",
-   "evento": "Prelim UoM Inflation Expectations",
+   "hora": "06:15",
+   "pais": "GBP",
+   "evento": "BOE Gov Bailey Speaks",
    "impacto": "Medium",
    "consenso": "—",
-   "previo": "4.3%"
+   "previo": "—"
+  },
+  {
+   "dia": "Hoy",
+   "hora": "10:30",
+   "pais": "EUR",
+   "evento": "ECB President-Designate Hernandez de Cos Speaks",
+   "impacto": "High",
+   "consenso": "—",
+   "previo": "—"
   }
  ],
  "noticias": [
   {
    "fuente": "CNBC",
-   "titulo": "Potential government shutdown could derail holiday travel",
-   "link": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
-   "ts": 1796410296,
-   "hora": "04/12 18:51 UTC"
-  },
-  {
-   "fuente": "CNBC",
-   "titulo": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
-   "link": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
-   "ts": 1796410210,
-   "hora": "04/12 18:50 UTC"
+   "titulo": "Uncle Nearest whiskey founders charged in $250 million fraud",
+   "link": "https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html",
+   "ts": 1796686237,
+   "hora": "07/12 23:30 UTC"
   },
   {
    "fuente": "Yahoo Finance",
-   "titulo": "Is It Smart to Keep Investing During a Bear Market? Here's What I'd Do.",
-   "link": "https://www.fool.com/investing/2026/12/04/is-it-smart-to-keep-investing-during-a-bear-market-heres-what-id-do/?.tsrc=rss",
-   "ts": 1796409302,
-   "hora": "04/12 18:35 UTC"
-  },
-  {
-   "fuente": "Yahoo Finance",
-   "titulo": "Why Advanced Micro Devices Stock Is Down Today",
-   "link": "https://www.fool.com/investing/2026/12/04/why-advanced-micro-devices-stock-is-down-today/?.tsrc=rss",
-   "ts": 1796409302,
-   "hora": "04/12 18:35 UTC"
+   "titulo": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
+   "link": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures%3A-nasdaq.html?.tsrc=rss",
+   "ts": 1796685448,
+   "hora": "07/12 23:17 UTC"
   },
   {
    "fuente": "MarketWatch",
-   "titulo": "Why has the stock market’s most famous predictor failed?",
-   "link": "https://www.marketwatch.com/story/why-has-the-stock-markets-most-famous-predictor-failed-3c45cd0e?mod=mw_rss_topstories",
-   "ts": 1796409300,
-   "hora": "04/12 18:35 UTC"
+   "titulo": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
+   "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
+   "ts": 1796685300,
+   "hora": "07/12 23:15 UTC"
   },
   {
-   "fuente": "MarketWatch",
-   "titulo": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
-   "link": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
-   "ts": 1796409180,
-   "hora": "04/12 18:33 UTC"
+   "fuente": "Investing.com",
+   "titulo": "Nvidia lawyer says Megaspeed raised no ’red flags’ during customer review",
+   "link": "https://www.investing.com/news/stock-market-news/nvidia-lawyer-says-megaspeed-raised-no-red-flags-during-customer-review-5071965",
+   "ts": 1796685137,
+   "hora": "07/12 23:12 UTC"
+  },
+  {
+   "fuente": "Yahoo Finance",
+   "titulo": "Wells Fargo Eyes Fifth Straight Year of Gains for S&P 500 In 2027, Expects Bull Market To Continue",
+   "link": "https://stocktwits.com/news-articles/markets/equity/wells-fargo-eyes-fifth-straight-year-of-gains-for-s-and-p-500-in-2027-expects-bull-market-to-continue/cN5WUPgR9ub?.tsrc=rss",
+   "ts": 1796684927,
+   "hora": "07/12 23:08 UTC"
   },
   {
    "fuente": "CNBC",
-   "titulo": "Vanguard developing target-date fund with private assets for 401(k) savers",
-   "link": "https://www.cnbc.com/2026/12/04/vanguard-target-date-funds-private-equity-401k.html",
-   "ts": 1796409164,
-   "hora": "04/12 18:32 UTC"
+   "titulo": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
+   "link": "https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html",
+   "ts": 1796684837,
+   "hora": "07/12 23:07 UTC"
   },
   {
    "fuente": "Investing.com",
-   "titulo": "Why is Applied Materials stock sliding today?",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-applied-materials-stock-sliding-today-93CH-5067856",
-   "ts": 1796409114,
-   "hora": "04/12 18:31 UTC"
+   "titulo": "Ford hit with US lawsuits over Bronco, Escape SUV recalls",
+   "link": "https://www.investing.com/news/stock-market-news/ford-hit-with-us-lawsuits-over-bronco-escape-suv-recalls-5072087",
+   "ts": 1796684801,
+   "hora": "07/12 23:06 UTC"
   },
   {
    "fuente": "Investing.com",
-   "titulo": "Blackstone’s $75 billion private credit fund sees redemption requests dip; new sales lag",
-   "link": "https://www.investing.com/news/stock-market-news/blackstones-745-billion-private-credit-fund-sees-fewer-withdrawal-requests-5067515",
-   "ts": 1796409038,
-   "hora": "04/12 18:30 UTC"
+   "titulo": "Tripadvisor names board member Alex Dichter interim CEO",
+   "link": "https://www.investing.com/news/stock-market-news/tripadvisor-names-board-member-alex-dichter-interim-ceo-5072113",
+   "ts": 1796684787,
+   "hora": "07/12 23:06 UTC"
   },
   {
    "fuente": "MarketWatch",
-   "titulo": "We have $4 million in a traditional 401(k) after 50 years of marriage. How can we avoid an astronomical tax bill?",
-   "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
-   "ts": 1796409000,
-   "hora": "04/12 18:30 UTC"
+   "titulo": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
+   "link": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
+   "ts": 1796684760,
+   "hora": "07/12 23:06 UTC"
   },
   {
    "fuente": "Investing.com",
-   "titulo": "Why is Credo Technology stock sliding today?",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-credo-technology-stock-sliding-today-93CH-5067851",
-   "ts": 1796408993,
-   "hora": "04/12 18:29 UTC"
-  },
-  {
-   "fuente": "Investing.com",
-   "titulo": "Why is Terawulf stock sliding today?",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-terawulf-stock-sliding-today-93CH-5067850",
-   "ts": 1796408891,
-   "hora": "04/12 18:28 UTC"
-  },
-  {
-   "fuente": "Yahoo Finance",
-   "titulo": "Why Anthropic Stock Surged This Week",
-   "link": "https://www.fool.com/coverage/market-movers/2026/12/04/why-anthropic-stock-surged-this-week/?.tsrc=rss",
-   "ts": 1796408816,
-   "hora": "04/12 18:26 UTC"
+   "titulo": "Life Time stock drops 3% after announcing share offering",
+   "link": "https://www.investing.com/news/stock-market-news/life-time-stock-drops-3-after-announcing-share-offering-5072095",
+   "ts": 1796684259,
+   "hora": "07/12 22:57 UTC"
   },
   {
    "fuente": "CNBC",
-   "titulo": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
-   "link": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
-   "ts": 1796408737,
-   "hora": "04/12 18:25 UTC"
-  },
-  {
-   "fuente": "Yahoo Finance",
-   "titulo": "Why Applied Digital Stock Is Down Today",
-   "link": "https://www.fool.com/investing/2026/12/04/why-applied-digital-stock-is-down-today/?.tsrc=rss",
-   "ts": 1796408702,
-   "hora": "04/12 18:25 UTC"
+   "titulo": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
+   "link": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
+   "ts": 1796684100,
+   "hora": "07/12 22:55 UTC"
   },
   {
    "fuente": "Investing.com",
-   "titulo": "Why is Genmab stock tumbling today?",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-genmab-stock-tumbling-today-93CH-5067847",
-   "ts": 1796408474,
-   "hora": "04/12 18:21 UTC"
+   "titulo": "US senator blasts Nvidia donation for Trump ballroom as ’pay-to-play scheme’",
+   "link": "https://www.investing.com/news/stock-market-news/us-senator-blasts-nvidia-donation-for-trump-ballroom-as-paytoplay-scheme-5072091",
+   "ts": 1796684094,
+   "hora": "07/12 22:54 UTC"
+  },
+  {
+   "fuente": "Yahoo Finance",
+   "titulo": "Stock Market Today, Dec. 7: Nvidia Falls After Delayed 10-Q Filing Discloses Material Internal-Control Weaknesses",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nvidia-falls-after-delayed-10-q-filing-discloses-material-internal-control-weaknesses/?.tsrc=rss",
+   "ts": 1796684008,
+   "hora": "07/12 22:53 UTC"
+  },
+  {
+   "fuente": "Yahoo Finance",
+   "titulo": "Stock Market Today, Dec. 7: Comcast Rises as Management Outlines 2027 Reset at UBS Conference",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-comcast-rises-as-management-outlines-2027-reset-at-ubs-conference/?.tsrc=rss",
+   "ts": 1796683322,
+   "hora": "07/12 22:42 UTC"
   },
   {
    "fuente": "Investing.com",
-   "titulo": "Genmab shares fall on FDA-related submission delay",
-   "link": "https://www.investing.com/news/stock-market-news/genmab-shares-fall-on-fdarelated-submission-delay-5067843",
-   "ts": 1796408426,
-   "hora": "04/12 18:20 UTC"
+   "titulo": "Why is Toll Brothers stock tumbling today?",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-toll-brothers-stock-tumbling-today-93CH-5072073",
+   "ts": 1796683187,
+   "hora": "07/12 22:39 UTC"
+  },
+  {
+   "fuente": "Investing.com",
+   "titulo": "US Supreme Court rejects Intel, Google challenge to US agency’s patent-review policy",
+   "link": "https://www.investing.com/news/stock-market-news/us-supreme-court-rejects-intel-google-challenge-to-us-agencys-patentreview-policy-5071307",
+   "ts": 1796682985,
+   "hora": "07/12 22:36 UTC"
+  },
+  {
+   "fuente": "Investing.com",
+   "titulo": "Nvidia sinks 6% after DOJ investigates Alice Huang over alleged foreign agent ties",
+   "link": "https://www.investing.com/news/stock-market-news/doj-investigates-alice-huang-over-alleged-foreign-agent-ties-cbs-reports-5069808",
+   "ts": 1796682885,
+   "hora": "07/12 22:34 UTC"
   },
   {
    "fuente": "Yahoo Finance",
-   "titulo": "Fidelity Expert Says: This S&P 500 Correction Is \"Garden Variety\"",
-   "link": "https://www.fool.com/investing/2026/12/04/fidelity-expert-says-this-s-and-p-500-correction-is-garden-variety/?.tsrc=rss",
-   "ts": 1796408402,
-   "hora": "04/12 18:20 UTC"
+   "titulo": "Stock Market Today, Dec. 7: Nasdaq Tumbles as Nvidia's CEO Controversy and Anthropic's AI Slowdown Warning Rattle Wall Street",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-tumbles-as-nvidia-s-ceo-controversy-and-anthropic-s-ai-slowdown-warning-rattle-wall-street/?.tsrc=rss",
+   "ts": 1796682733,
+   "hora": "07/12 22:32 UTC"
   },
   {
    "fuente": "Yahoo Finance",
-   "titulo": "Crypto needs a full cryptography overhaul within the next 5 months 'at best'",
-   "link": "https://finance.yahoo.com/video/crypto-needs-a-full-cryptography-overhaul-within-the-next-5-months-at-best-181937878.html?.tsrc=rss",
-   "ts": 1796408377,
-   "hora": "04/12 18:19 UTC"
-  },
-  {
-   "fuente": "MarketWatch",
-   "titulo": "Kazakh billionaire and chess chief hit with SEC fraud charges. His company’s Nasdaq-listed stock is plunging.",
-   "link": "https://www.marketwatch.com/story/kazakh-billionaire-and-chess-chief-hit-with-sec-fraud-charges-his-companys-nasdaq-listed-stock-is-plunging-2b8c2589?mod=mw_rss_topstories",
-   "ts": 1796408340,
-   "hora": "04/12 18:19 UTC"
-  },
-  {
-   "fuente": "Yahoo Finance",
-   "titulo": "Tech Sell-Off Caps Session but Most Gauges Hold Weekly Gains",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/tech-sell-off-caps-session-181900464.html?.tsrc=rss",
-   "ts": 1796408340,
-   "hora": "04/12 18:19 UTC"
+   "titulo": "AI Capex Slowdown Could Drag on US GDP, Says Morgan Stanley's Caron",
+   "link": "https://finance.yahoo.com/video/ai-capex-slowdown-could-drag-222829012.html?.tsrc=rss",
+   "ts": 1796682509,
+   "hora": "07/12 22:28 UTC"
   },
   {
    "fuente": "CNBC",
-   "titulo": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
-   "link": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
-   "ts": 1796408249,
-   "hora": "04/12 18:17 UTC"
+   "titulo": "Bitcoin is bottoming. Here's how Mike Khouw is playing it",
+   "link": "https://www.cnbc.com/2026/12/07/bitcoin-is-bottoming-heres-how-mike-khouw-is-playing-it.html",
+   "ts": 1796681986,
+   "hora": "07/12 22:19 UTC"
   },
   {
    "fuente": "Investing.com",
-   "titulo": "Why is Palantir stock sliding today?",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-palantir-stock-sliding-today-93CH-5067839",
-   "ts": 1796408183,
-   "hora": "04/12 18:16 UTC"
+   "titulo": "Why is Oil-Dri stock climbing today?",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-oildri-stock-climbing-today-93CH-5072026",
+   "ts": 1796681824,
+   "hora": "07/12 22:17 UTC"
   },
   {
-   "fuente": "MarketWatch",
-   "titulo": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
-   "link": "https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de?mod=mw_rss_topstories",
-   "ts": 1796408160,
-   "hora": "04/12 18:16 UTC"
+   "fuente": "Investing.com",
+   "titulo": "Why is USANA Health Sciences stock surging today?",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-usana-health-sciences-stock-surging-today-93CH-5072024",
+   "ts": 1796681819,
+   "hora": "07/12 22:16 UTC"
   },
   {
    "fuente": "Yahoo Finance",
-   "titulo": "Why Is Astera Labs (ALAB) Being Watched For Index Fund Flows?",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/why-astera-labs-alab-being-181549725.html?.tsrc=rss",
-   "ts": 1796408149,
-   "hora": "04/12 18:15 UTC"
+   "titulo": "Here's Why Lennar (LEN) Fell More Than Broader Market",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/heres-why-lennar-len-fell-221502850.html?.tsrc=rss",
+   "ts": 1796681702,
+   "hora": "07/12 22:15 UTC"
   },
   {
-   "fuente": "CNBC",
-   "titulo": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-   "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-   "ts": 1796408083,
-   "hora": "04/12 18:14 UTC"
+   "fuente": "Yahoo Finance",
+   "titulo": "Stock Market Today, Dec. 7: Tesla and SpaceX Call Off Historic Merger, Sending Tesla Stock Tumbling 10%",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-tesla-and-spacex-call-off-historic-merger-sending-tesla-stock-tumbling-10/?.tsrc=rss",
+   "ts": 1796681580,
+   "hora": "07/12 22:13 UTC"
   },
   {
-   "fuente": "Investing.com",
-   "titulo": "Why is Alphabet stock sliding today?",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-alphabet-stock-sliding-today-93CH-5067834",
-   "ts": 1796408078,
-   "hora": "04/12 18:14 UTC"
+   "fuente": "Yahoo Finance",
+   "titulo": "The Equal-Weight S&P 500 Index Beat Its Market-Cap-Weighted Sibling This Year. Why to Add It to Your Portfolio.",
+   "link": "https://finance.yahoo.com/m/f54639ec-165f-30b6-a577-ca72df6aaa76/the-equal-weight-s%26p-500.html?.tsrc=rss",
+   "ts": 1796681400,
+   "hora": "07/12 22:10 UTC"
   },
   {
-   "fuente": "Investing.com",
-   "titulo": "Why is Amazon stock sliding today?",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-amazon-stock-sliding-today-93CH-5067832",
-   "ts": 1796407928,
-   "hora": "04/12 18:12 UTC"
+   "fuente": "Yahoo Finance",
+   "titulo": "Jim Cramer reveals bold S&P 500 rule for the AI stock-picking era",
+   "link": "https://www.thestreet.com/investing/stocks/jim-cramer-sp-500-rule-ai-stock-picking?.tsrc=rss",
+   "ts": 1796680980,
+   "hora": "07/12 22:03 UTC"
   },
   {
    "fuente": "FT",
-   "titulo": "Crypto executives see ‘existential’ risk for bitcoin amid encryption threat",
-   "link": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
-   "ts": 1796407919,
-   "hora": "04/12 18:11 UTC"
-  },
-  {
-   "fuente": "Investing.com",
-   "titulo": "EU reportedly to open formal probes into OpenAI and Anthropic",
-   "link": "https://www.investing.com/news/stock-market-news/eu-reportedly-to-open-formal-probes-into-openai-and-anthropic-5067823",
-   "ts": 1796407636,
-   "hora": "04/12 18:07 UTC"
-  },
-  {
-   "fuente": "Yahoo Finance",
-   "titulo": "Why SpaceX Stock Is Down Today",
-   "link": "https://www.fool.com/investing/2026/12/04/why-spacex-stock-is-down-today/?.tsrc=rss",
-   "ts": 1796407621,
-   "hora": "04/12 18:07 UTC"
-  },
-  {
-   "fuente": "Yahoo Finance",
-   "titulo": "Stock Market Today: Nasdaq Tumbles On OpenAI Revenue Fears; AI Stocks, Nvidia Get A Jolt (Live Coverage)",
-   "link": "https://finance.yahoo.com/m/91f40ef0-23cf-382c-9745-f3879df453dd/stock-market-today%3A-nasdaq.html?.tsrc=rss",
-   "ts": 1796407546,
-   "hora": "04/12 18:05 UTC"
+   "titulo": "The City must be freed to function",
+   "link": "https://www.ft.com/content/0f2d8ad1-d32e-43dc-a91d-e8649768edce?syn-25a6b1a6=1",
+   "ts": 1796680805,
+   "hora": "07/12 22:00 UTC"
   },
   {
    "fuente": "FT",
-   "titulo": "Little dollar threats, everywhere",
-   "link": "https://www.ft.com/content/d2306392-30dc-44fa-bdcf-1968484b0249",
-   "ts": 1796407211,
-   "hora": "04/12 18:00 UTC"
+   "titulo": "Tories promise stamp duty cut on shares and Isa shake-up",
+   "link": "https://www.ft.com/content/1aa9c0a7-a336-4332-8661-b290ff6da497?syn-25a6b1a6=1",
+   "ts": 1796680805,
+   "hora": "07/12 22:00 UTC"
   },
   {
    "fuente": "MarketWatch",
-   "titulo": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
-   "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
-   "ts": 1796407200,
-   "hora": "04/12 18:00 UTC"
+   "titulo": "Bitcoin’s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?",
+   "link": "https://www.marketwatch.com/story/bitcoins-doomsday-clock-is-ticking-again-is-the-ai-encryption-scare-just-a-blip-or-something-worse-588195dd?mod=mw_rss_topstories",
+   "ts": 1796680260,
+   "hora": "07/12 21:51 UTC"
   },
   {
    "fuente": "Yahoo Finance",
-   "titulo": "Why Oracle Stock Is Falling Today",
-   "link": "https://www.fool.com/investing/2026/12/04/why-oracle-stock-is-falling-today/?.tsrc=rss",
-   "ts": 1796406902,
-   "hora": "04/12 17:55 UTC"
+   "titulo": "Why AZZ (AZZ) Dipped More Than Broader Market Today",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/why-azz-azz-dipped-more-215001507.html?.tsrc=rss",
+   "ts": 1796680201,
+   "hora": "07/12 21:50 UTC"
   },
   {
    "fuente": "Yahoo Finance",
-   "titulo": "2 Dividend Stocks I'd Buy in December to Collect a Paycheck Every Quarter for Life",
-   "link": "https://www.fool.com/investing/2026/12/04/2-dividend-stocks-id-buy-in-december-to-collect-a-paycheck-every-quarter-for-life/?.tsrc=rss",
-   "ts": 1796406602,
-   "hora": "04/12 17:50 UTC"
+   "titulo": "Here's Why Accenture (ACN) Fell More Than Broader Market",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/heres-why-accenture-acn-fell-215001973.html?.tsrc=rss",
+   "ts": 1796680201,
+   "hora": "07/12 21:50 UTC"
   },
   {
    "fuente": "Yahoo Finance",
-   "titulo": "Why Quantinuum Stock Surged 65% This Week",
-   "link": "https://www.fool.com/coverage/market-movers/2026/12/04/why-quantinuum-stock-surged-65-this-week/?.tsrc=rss",
-   "ts": 1796406602,
-   "hora": "04/12 17:50 UTC"
+   "titulo": "Eli Lilly Just Beat Its Own Blockbuster Drug, Raised Its Dividend 15%, and Announced a $30 Billion Buyback. Is the Stock a Buy?",
+   "link": "https://www.fool.com/investing/2026/12/07/eli-lilly-just-beat-its-own-blockbuster-drug-raised-its-dividend-15-and-announced-a-usd30-billion-buyback-is-the-stock-a-buy/?.tsrc=rss",
+   "ts": 1796680156,
+   "hora": "07/12 21:49 UTC"
+  },
+  {
+   "fuente": "Yahoo Finance",
+   "titulo": "Freeport-McMoRan (FCX) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/freeport-mcmoran-fcx-sees-more-214502806.html?.tsrc=rss",
+   "ts": 1796679902,
+   "hora": "07/12 21:45 UTC"
+  },
+  {
+   "fuente": "Yahoo Finance",
+   "titulo": "Why the Market Dipped But Verizon Communications (VZ) Gained Today",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/why-market-dipped-verizon-communications-214501432.html?.tsrc=rss",
+   "ts": 1796679901,
+   "hora": "07/12 21:45 UTC"
   },
   {
    "fuente": "MarketWatch",
-   "titulo": "This hedge-fund manager says these two stocks could be the real AI play",
-   "link": "https://www.marketwatch.com/story/this-hedge-fund-manager-says-these-two-stocks-could-be-the-real-ai-play-54a57746?mod=mw_rss_topstories",
-   "ts": 1796406540,
-   "hora": "04/12 17:49 UTC"
-  },
-  {
-   "fuente": "Yahoo Finance",
-   "titulo": "Why Nvidia Stock Just Dropped Again",
-   "link": "https://www.fool.com/investing/2026/12/04/why-nvidia-just-dropped-again/?.tsrc=rss",
-   "ts": 1796406302,
-   "hora": "04/12 17:45 UTC"
-  },
-  {
-   "fuente": "Yahoo Finance",
-   "titulo": "Stock Market Midday, Dec. 4: Nasdaq Plunges Nearly 2% as Nvidia and AMD Lead AI Sell-Off",
-   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-midday-dec-4-nasdaq-plunges-nearly-2-as-nvidia-and-amd-lead-ai-sell-off/?.tsrc=rss",
-   "ts": 1796406051,
-   "hora": "04/12 17:40 UTC"
+   "titulo": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+   "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+   "ts": 1796679900,
+   "hora": "07/12 21:45 UTC"
   },
   {
    "fuente": "CNBC",
-   "titulo": "How cryptography guards what matters most: Visualization",
-   "link": "https://www.cnbc.com/2026/12/04/cryptography-explainer.html",
-   "ts": 1796405915,
-   "hora": "04/12 17:38 UTC"
+   "titulo": "SpaceX and Tesla terminate merger talks after valuation clash",
+   "link": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+   "ts": 1796679872,
+   "hora": "07/12 21:44 UTC"
   },
   {
    "fuente": "FT",
-   "titulo": "Wall Street stocks fall after new AI fears spook investors",
-   "link": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
-   "ts": 1796405588,
-   "hora": "04/12 17:33 UTC"
-  },
-  {
-   "fuente": "CNBC",
-   "titulo": "'Pretty foolish': Elon Musk's 2026 election donations topped $500 million, FEC filings reveal",
-   "link": "https://www.cnbc.com/2026/12/04/elon-musk-election-spending-republicans-texas-talarico.html",
-   "ts": 1796404807,
-   "hora": "04/12 17:20 UTC"
+   "titulo": "Nvidia shares fall 6% after delay to quarterly report",
+   "link": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1",
+   "ts": 1796679276,
+   "hora": "07/12 21:34 UTC"
   },
   {
    "fuente": "MarketWatch",
-   "titulo": "S&P 500 changes are coming. These companies are top picks to join the index.",
-   "link": "https://www.marketwatch.com/story/s-p-500-changes-are-coming-these-companies-are-top-picks-to-join-the-index-249c9678?mod=mw_rss_topstories",
-   "ts": 1796403660,
-   "hora": "04/12 17:01 UTC"
-  },
-  {
-   "fuente": "CNBC",
-   "titulo": "Warren Buffett said buying his home was one of his best investments—but not because of how much money it made him",
-   "link": "https://www.cnbc.com/make-it/2026/12/04/warren-buffet-rent-buy-home.html",
-   "ts": 1796403601,
-   "hora": "04/12 17:00 UTC"
+   "titulo": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings",
+   "link": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories",
+   "ts": 1796679000,
+   "hora": "07/12 21:30 UTC"
   },
   {
    "fuente": "MarketWatch",
-   "titulo": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-   "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-   "ts": 1796403600,
-   "hora": "04/12 17:00 UTC"
+   "titulo": "Lilly’s newest weight-loss shot helped patients lose more weight than Zepbound",
+   "link": "https://www.marketwatch.com/story/lillys-newest-weight-loss-shot-helped-patients-lose-more-weight-than-zepbound-09dd8365?mod=mw_rss_topstories",
+   "ts": 1796678820,
+   "hora": "07/12 21:27 UTC"
   },
   {
    "fuente": "CNBC",
-   "titulo": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
-   "link": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
-   "ts": 1796403000,
-   "hora": "04/12 16:50 UTC"
+   "titulo": "New conditions, less frequent doses: Eli Lilly CEO tells CNBC how the drugmaker plans to build on rapid growth",
+   "link": "https://www.cnbc.com/2026/12/07/eli-lilly-monthly-obesity-drug-brenipatide.html",
+   "ts": 1796678721,
+   "hora": "07/12 21:25 UTC"
   },
   {
    "fuente": "MarketWatch",
-   "titulo": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
-   "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
-   "ts": 1796401800,
-   "hora": "04/12 16:30 UTC"
+   "titulo": "Two reasons why CoreWeave and other neocloud stocks fell on Monday",
+   "link": "https://www.marketwatch.com/story/two-reasons-coreweave-and-other-neocloud-stocks-are-falling-on-monday-09b6f642?mod=mw_rss_topstories",
+   "ts": 1796678640,
+   "hora": "07/12 21:24 UTC"
+  },
+  {
+   "fuente": "MarketWatch",
+   "titulo": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’",
+   "link": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
+   "ts": 1796678400,
+   "hora": "07/12 21:20 UTC"
+  },
+  {
+   "fuente": "MarketWatch",
+   "titulo": "Why Meta’s stock is bucking the tech sector’s weakness and charming investors",
+   "link": "https://www.marketwatch.com/story/why-metas-stock-is-bucking-the-tech-sectors-weakness-and-charming-investors-1dd4ab0c?mod=mw_rss_topstories",
+   "ts": 1796678280,
+   "hora": "07/12 21:18 UTC"
+  },
+  {
+   "fuente": "MarketWatch",
+   "titulo": "Nvidia’s stock drops as 10-Q delay raises fresh questions for investors",
+   "link": "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories",
+   "ts": 1796677860,
+   "hora": "07/12 21:11 UTC"
   },
   {
    "fuente": "CNBC",
-   "titulo": "Bitcoin sell-off tests Trump Media’s new $200 million loan",
-   "link": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html",
-   "ts": 1796396550,
-   "hora": "04/12 15:02 UTC"
+   "titulo": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+   "link": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+   "ts": 1796676139,
+   "hora": "07/12 20:42 UTC"
   },
   {
    "fuente": "CNBC",
-   "titulo": "Deadline extended: Nominate a leader for the 2027 CNBC Changemakers list of women transforming business",
-   "link": "https://www.cnbc.com/2026/09/29/2027-cnbc-changemakers-nominate-leader-women-transforming-business.html",
-   "ts": 1796392832,
-   "hora": "04/12 14:00 UTC"
+   "titulo": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
+   "link": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
+   "ts": 1796674460,
+   "hora": "07/12 20:14 UTC"
   },
   {
    "fuente": "CNBC",
-   "titulo": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
-   "link": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
-   "ts": 1796391592,
-   "hora": "04/12 13:39 UTC"
-  },
-  {
-   "fuente": "BCE",
-   "titulo": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
-   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
-   "ts": 1796389200,
-   "hora": "04/12 13:00 UTC"
-  },
-  {
-   "fuente": "FT",
-   "titulo": "How I defeated Lord Vol-demort in November",
-   "link": "https://www.ft.com/content/13385607-f507-4ccb-b8dc-66bb5190fd19?syn-25a6b1a6=1",
-   "ts": 1796385603,
-   "hora": "04/12 12:00 UTC"
+   "titulo": "Bitcoin volatility surpasses FTX collapse turmoil",
+   "link": "https://www.cnbc.com/2026/12/07/bitcoin-volatility-surpasses-ftx-collapse-turmoil.html",
+   "ts": 1796673206,
+   "hora": "07/12 19:53 UTC"
   },
   {
    "fuente": "CNBC",
-   "titulo": "CNBC’s Official Formula 1 Team Valuations 2026: Ferrari leads the pack at $10 billion, average team worth $5.4 billion",
-   "link": "https://www.cnbc.com/2026/12/04/formula-1-team-valuations-2026-ferrari-leads-at-10-billion.html",
-   "ts": 1796385457,
-   "hora": "04/12 11:57 UTC"
-  },
-  {
-   "fuente": "BCE",
-   "titulo": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
-   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
-   "ts": 1796372100,
-   "hora": "04/12 08:15 UTC"
-  },
-  {
-   "fuente": "FT",
-   "titulo": "Anthropic to join Nasdaq 100 on December 21",
-   "link": "https://www.ft.com/content/70191d93-55a9-415c-98a0-b0791749739d",
-   "ts": 1796371392,
-   "hora": "04/12 08:03 UTC"
-  },
-  {
-   "fuente": "FT",
-   "titulo": "Indonesia and MSCI",
-   "link": "https://www.ft.com/content/3f0535df-5489-4a49-b7b0-9e5dcbf7df1c?syn-25a6b1a6=1",
-   "ts": 1796365803,
-   "hora": "04/12 06:30 UTC"
-  },
-  {
-   "fuente": "FT",
-   "titulo": "Gold Fields goes against the commodity M&A rule book",
-   "link": "https://www.ft.com/content/9ddc4b05-6764-4531-ad43-59b526780e92?syn-25a6b1a6=1",
-   "ts": 1796360413,
-   "hora": "04/12 05:00 UTC"
-  },
-  {
-   "fuente": "FT",
-   "titulo": "Gold has taken a turn for the weird",
-   "link": "https://www.ft.com/content/35452605-d1f0-4e60-893a-374b4399c4b7?syn-25a6b1a6=1",
-   "ts": 1796360413,
-   "hora": "04/12 05:00 UTC"
-  },
-  {
-   "fuente": "FT",
-   "titulo": "Anthropic data centre partner looks to raise $5bn in first post-IPO deal",
-   "link": "https://www.ft.com/content/e72636f9-7cc4-483f-b280-7244627dbb56?syn-25a6b1a6=1",
-   "ts": 1796356832,
-   "hora": "04/12 04:00 UTC"
+   "titulo": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
+   "link": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
+   "ts": 1796672091,
+   "hora": "07/12 19:34 UTC"
   },
   {
    "fuente": "CNBC",
-   "titulo": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
-   "link": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
-   "ts": 1796350428,
-   "hora": "04/12 02:13 UTC"
+   "titulo": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
+   "link": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
+   "ts": 1796668772,
+   "hora": "07/12 18:39 UTC"
+  },
+  {
+   "fuente": "FT",
+   "titulo": "Lula needs to do much more to save the Brazilian Amazon",
+   "link": "https://www.ft.com/content/8ab3d901-fc07-4932-beac-461e5328a607",
+   "ts": 1796664250,
+   "hora": "07/12 17:24 UTC"
+  },
+  {
+   "fuente": "CNBC",
+   "titulo": "New York Times to acquire film review platform Letterboxd",
+   "link": "https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html",
+   "ts": 1796663751,
+   "hora": "07/12 17:15 UTC"
+  },
+  {
+   "fuente": "FT",
+   "titulo": "Next ECB president vows to ‘act decisively’ in event of bond market turmoil",
+   "link": "https://www.ft.com/content/589c8baf-7859-42d5-bc22-a96b5ee6a461?syn-25a6b1a6=1",
+   "ts": 1796660411,
+   "hora": "07/12 16:20 UTC"
+  },
+  {
+   "fuente": "CNBC",
+   "titulo": "Mercedes staff agree to work more without extra pay to keep German factories open",
+   "link": "https://www.cnbc.com/2026/12/07/mercedes-mbg-deal-autos-germany-volkswagen.html",
+   "ts": 1796658938,
+   "hora": "07/12 15:55 UTC"
+  },
+  {
+   "fuente": "CNBC",
+   "titulo": "Michael Jordan donates $20 million to NBA Players Legacy Fund",
+   "link": "https://www.cnbc.com/2026/12/07/michael-jordan-donates-20-million-to-nba-players-legacy-fund-.html",
+   "ts": 1796658765,
+   "hora": "07/12 15:52 UTC"
+  },
+  {
+   "fuente": "FT",
+   "titulo": "Glencore boss: case for Rio Tinto mega-merger ‘hasn’t changed’",
+   "link": "https://www.ft.com/content/3fc10956-d09c-4292-a029-633850b6dcad?syn-25a6b1a6=1",
+   "ts": 1796657087,
+   "hora": "07/12 15:24 UTC"
+  },
+  {
+   "fuente": "CNBC",
+   "titulo": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
+   "link": "https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html",
+   "ts": 1796655113,
+   "hora": "07/12 14:51 UTC"
+  },
+  {
+   "fuente": "FT",
+   "titulo": "Risks ahead in 2027",
+   "link": "https://www.ft.com/content/ec56949f-7365-47e0-bb84-e0f80b5d26d4?syn-25a6b1a6=1",
+   "ts": 1796652008,
+   "hora": "07/12 14:00 UTC"
+  },
+  {
+   "fuente": "FT",
+   "titulo": "Crypto companies accelerate plans to tackle AI security threat",
+   "link": "https://www.ft.com/content/41f99224-273b-444b-9823-3da7eee1bc1b?syn-25a6b1a6=1",
+   "ts": 1796649708,
+   "hora": "07/12 13:21 UTC"
+  },
+  {
+   "fuente": "FT",
+   "titulo": "Ballooning AI debt could crowd out weak government borrowers, BIS warns",
+   "link": "https://www.ft.com/content/c68998ea-adac-4f47-9fc3-a1593f0778af?syn-25a6b1a6=1",
+   "ts": 1796647914,
+   "hora": "07/12 12:51 UTC"
+  },
+  {
+   "fuente": "FT",
+   "titulo": "Wall Street begins 23-hour trading",
+   "link": "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1",
+   "ts": 1796642565,
+   "hora": "07/12 11:22 UTC"
+  },
+  {
+   "fuente": "FT",
+   "titulo": "US insurer Brighthouse walks away from $4.1bn sale",
+   "link": "https://www.ft.com/content/ae66c6ae-be07-4620-ad56-aa1618091e99?syn-25a6b1a6=1",
+   "ts": 1796632391,
+   "hora": "07/12 08:33 UTC"
+  },
+  {
+   "fuente": "FT",
+   "titulo": "The real bad news is wages, not payrolls",
+   "link": "https://www.ft.com/content/ff557d31-9771-42ee-84bf-537e103ec800?syn-25a6b1a6=1",
+   "ts": 1796625003,
+   "hora": "07/12 06:30 UTC"
+  },
+  {
+   "fuente": "FT",
+   "titulo": "The limits to Strategy’s radical transparency",
+   "link": "https://www.ft.com/content/5ff0270f-81bd-4644-8771-d7b1c0417c61",
+   "ts": 1796623205,
+   "hora": "07/12 06:00 UTC"
   }
  ],
  "mercados": [
   {
    "nombre": "DXY",
    "ticker": "DX-Y.NYB",
-   "precio": 104.918,
-   "var_1d": -0.12,
-   "var_semana": 0.57
+   "precio": 104.675,
+   "var_1d": -0.21,
+   "var_semana": 0.97
   },
   {
    "nombre": "Bono 10 años EE.UU.",
    "ticker": "^TNX",
-   "precio": 5.014,
-   "var_1d": -1.22,
-   "var_semana": 2.08
+   "precio": 5.004,
+   "var_1d": -0.36,
+   "var_semana": 1.75
   },
   {
    "nombre": "S&P 500 (fut.)",
    "ticker": "ES=F",
-   "precio": 7311.75,
-   "var_1d": -1.4,
-   "var_semana": 0.79
+   "precio": 7227.75,
+   "var_1d": -1.06,
+   "var_semana": 0.44
   },
   {
    "nombre": "Nasdaq 100 (fut.)",
    "ticker": "NQ=F",
-   "precio": 27000.25,
-   "var_1d": -2.37,
-   "var_semana": 0.72
+   "precio": 26497.0,
+   "var_1d": -1.64,
+   "var_semana": 1.52
   },
   {
    "nombre": "VIX",
    "ticker": "^VIX",
-   "precio": 21.13,
-   "var_1d": 14.46,
-   "var_semana": -20.62
+   "precio": 23.26,
+   "var_1d": 7.34,
+   "var_semana": -11.76
   },
   {
    "nombre": "Bitcoin",
    "ticker": "BTC-USD",
-   "precio": 49612.9688,
-   "var_1d": -5.97,
-   "var_semana": -17.83
+   "precio": 47724.0195,
+   "var_1d": 2.83,
+   "var_semana": -19.55
   },
   {
    "nombre": "Ethereum",
    "ticker": "ETH-USD",
-   "precio": 1545.42,
-   "var_1d": -4.07,
-   "var_semana": -8.6
+   "precio": 1453.05,
+   "var_1d": 1.52,
+   "var_semana": -11.72
   },
   {
    "nombre": "Oro",
    "ticker": "GC=F",
-   "precio": 3783.5,
-   "var_1d": 0.33,
-   "var_semana": 3.62
+   "precio": 3819.1001,
+   "var_1d": 0.95,
+   "var_semana": 8.01
   },
   {
    "nombre": "Petróleo WTI",
    "ticker": "CL=F",
-   "precio": 83.19,
-   "var_1d": -1.39,
-   "var_semana": 3.77
+   "precio": 81.22,
+   "var_1d": -2.32,
+   "var_semana": -2.94
   },
   {
    "nombre": "EUR/USD",
    "ticker": "EURUSD=X",
-   "precio": 1.0834,
-   "var_1d": -0.09,
-   "var_semana": -1.25
+   "precio": 1.0872,
+   "var_1d": 0.54,
+   "var_semana": -0.33
   },
   {
    "nombre": "USD/JPY",
    "ticker": "JPY=X",
-   "precio": 160.608,
-   "var_1d": 0.02,
-   "var_semana": 1.06
+   "precio": 160.348,
+   "var_1d": -0.36,
+   "var_semana": 0.84
   }
  ],
  "analisis": {
-  "titular": "Venta fuerte en tecnología por miedo a la IA y Bitcoin pierde los USD 50.000 por primera vez en 2 años, con el 10 años clavado en 5%.",
-  "resumen": "Nasdaq 100 cae -2,37% y el VIX sube +14% a 21,1, impulsado por temores sobre los ingresos de OpenAI, la caída de Nvidia/AMD y el testimonio de Jensen Huang en el Congreso. Bitcoin cae -6% a ~USD 49.600 por el miedo a que la IA rompa su criptografía, un riesgo propio de cripto que se suma a la venta de tecnología. El rendimiento del 10 años baja -1,2% pero sigue en 5,01%, y los bonos basura CCC rinden más de 18%. El dólar casi no se mueve (DXY 104,9). Ojo: las noticias y precios están fechados el 04/12 ~18:50 UTC, después de la hora del NFP, y MarketWatch habla de un 'ugly jobs report' ya publicado.",
+  "titular": "Nasdaq cae fuerte por Nvidia (control interno y DOJ) y alerta de Anthropic sobre desaceleración de capex en IA, con la Fed subiendo tasas el 9/12 y el 10 años en 5%",
+  "resumen": "Wall Street cerró mal: los futuros del Nasdaq 100 pierden 1,64% y los del S&P 1,06%, el VIX sube a 23,3. Nvidia se hunde ~6% tras postergar su 10-Q con debilidades materiales de control interno y una investigación del DOJ, y se suma la advertencia de Anthropic sobre un freno en la IA (Morgan Stanley: el menor capex pesaría en el PIB). Tesla cae ~10% al romperse la fusión con SpaceX. El trasfondo macro es la suba de tasas que se descuenta para el 9/12, con el 10 años en 5,00% y USD/JPY en 160. Hoy el calendario es flaco: solo discursos de Bailey y Hernández de Cos.",
   "sesgo": "risk-off",
   "mueve_mercado": [
    {
-    "tema": "Venta de IA/tecnología (OpenAI, Nvidia, AMD, Huang)",
+    "tema": "Nvidia: 10-Q demorado, debilidades de control interno e investigación del DOJ",
     "puntaje": 5,
-    "por_que": "Nasdaq -2,4% y VIX +14%: el miedo a los ingresos de OpenAI y el ruido político alrededor de Nvidia arrastran a todo el sector. Es el motor principal del día.",
-    "activos": "Nasdaq y semis a la baja; VIX al alza; correlación con Bitcoin."
+    "por_que": "Es el mayor peso del Nasdaq y el termómetro de la IA. Cualquier novedad regulatoria o contable puede arrastrar al índice entero.",
+    "activos": "Nasdaq 100 a la baja si hay más novedades; rebote si aclaran. Bitcoin suele seguir el apetito por riesgo tecnológico."
    },
    {
-    "tema": "Bitcoin pierde USD 50.000 por riesgo criptográfico (IA vs. encriptación)",
+    "tema": "Suba de tasas de la Fed esperada el 9/12",
     "puntaje": 5,
-    "por_que": "Primera vez bajo USD 50.000 en 2 años (-6% en el día, -18% en la semana). FT habla de riesgo 'existencial' y se suma presión sobre Trump Media por su préstamo.",
-    "activos": "BTC y ETH a la baja; si no recupera USD 50.000 hay riesgo de más liquidaciones."
+    "por_que": "CNBC lo trata como probable. Con el 10 años en 5% y el mercado ya nervioso, el tono de la Fed importa más que la suba en sí.",
+    "activos": "Un tono duro empuja rendimientos y DXY arriba y presiona al Nasdaq y BTC. Uno más tranquilo da alivio. El evento no está en el calendario que me pasaron."
    },
    {
-    "tema": "NFP, salarios y desempleo (EE.UU.)",
-    "puntaje": 5,
-    "por_que": "Consenso 92K contra 165K previo. Con el 10 años en 5%, el empleo y los salarios definen si el mercado teme más inflación o más desaceleración. Una nota habla de un informe 'feo' ya publicado, pero no tengo las cifras.",
-    "activos": "Todos: bonos, DXY, Nasdaq y BTC."
-   },
-   {
-    "tema": "Rendimiento del 10 años en ~5% y estrés crediticio (CCC >18%)",
+    "tema": "Desaceleración del capex en IA (Anthropic, Morgan Stanley) y deuda de IA (BIS)",
     "puntaje": 4,
-    "por_que": "Tasas altas más crédito débil son un cóctel frágil. MarketWatch dice que la baja de rendimientos hoy no se debe al informe de empleo. Los fondos de crédito privado también muestran tensión (Blackstone, rescates).",
-    "activos": "Un 10 años sobre 5% presiona al Nasdaq; el estrés crediticio refuerza el risk-off."
+    "por_que": "Cuestiona la tesis que sostuvo al Nasdaq. Micron reporta la semana próxima y se la señala como 'canario' del sector.",
+    "activos": "Presión sobre semiconductores y Nasdaq; neoclouds como CoreWeave ya cayeron."
    },
    {
-    "tema": "Anthropic entra al Nasdaq 100 el 21/12 y la UE abre investigaciones a OpenAI y Anthropic",
-    "puntaje": 2,
-    "por_que": "Genera flujos de índice y titulares regulatorios en IA, pero el impacto macro es limitado para hoy.",
-    "activos": "Nasdaq 100: efecto puntual en nombres de IA, no direccional."
-   },
-   {
-    "tema": "Posible cierre de gobierno (shutdown)",
-    "puntaje": 2,
-    "por_que": "Es un riesgo político que puede crecer y demorar datos oficiales, pero hoy es un titular de fondo.",
-    "activos": "Leve apoyo al oro y volatilidad en bonos si se acerca la fecha límite."
-   },
-   {
-    "tema": "UoM: sentimiento y expectativas de inflación",
+    "tema": "BCE: Hernández de Cos promete 'actuar con decisión' ante turbulencia en bonos",
     "puntaje": 3,
-    "por_que": "Las expectativas de inflación (previo 4,3%) importan con el 10 años en 5%. El sentimiento viene en recuperación (51,0 previo, 53,4 esperado).",
-    "activos": "Bonos y DXY, sobre todo vía expectativas de inflación."
+    "por_que": "Habla hoy 10:30 (UTC según el calendario; confirmar zona horaria). Un tono de respaldo al mercado de bonos calmaría los rendimientos europeos, que contagian al 10 años de EE.UU.",
+    "activos": "EUR/USD (ya +0,54%) y rendimientos europeos; efecto secundario sobre el 10 años."
+   },
+   {
+    "tema": "Bitcoin: volatilidad récord y temor cuántico/IA a la criptografía",
+    "puntaje": 3,
+    "por_que": "BTC cae 19,6% en la semana y está en 47.724 con volatilidad mayor que en FTX. Hoy rebota 2,8%, y hay notas que hablan de piso, pero sin confirmación.",
+    "activos": "BTC muy sensible a titulares de seguridad y al Nasdaq."
+   },
+   {
+    "tema": "Tesla-SpaceX: fusión cancelada",
+    "puntaje": 2,
+    "por_que": "Pega fuerte en Tesla (-10%), pero es un tema de una acción.",
+    "activos": "Algo de peso sobre el Nasdaq."
+   },
+   {
+    "tema": "Bailey (BOE) habla 06:15",
+    "puntaje": 2,
+    "por_que": "Impacto medio, sin consenso. Ya habrá hablado cuando leas esto.",
+    "activos": "GBP; efecto menor en DXY."
    }
   ],
   "datos_clave": [
    {
-    "evento": "Non-Farm Employment Change (NFP)",
-    "cuando": "Hoy 10:30",
-    "consenso": "92K",
-    "previo": "165K",
-    "espera_mercado": "Fuerte desaceleración del empleo respecto del mes anterior, pero todavía positivo.",
-    "sorpresa_alza": "Más de 140K (sobre todo con revisión previa al alza).",
-    "sorpresa_baja": "Menos de 50K o negativo.",
+    "evento": "Discurso de Hernández de Cos (presidente designado del BCE)",
+    "cuando": "Hoy 10:30 (hora del calendario)",
+    "consenso": "—",
+    "previo": "—",
+    "espera_mercado": "Repetir el mensaje de 'actuar con decisión' si hay turbulencia en bonos, sin giro de política.",
+    "sorpresa_alza": "Tono duro sobre inflación o tasas más altas por más tiempo.",
+    "sorpresa_baja": "Señales de que el BCE ve riesgos de crecimiento o anuncia herramientas de respaldo a bonos.",
     "reaccion": {
-     "dolar": "Alza: DXY sube. Baja: DXY cae, salvo que domine la huida a refugio.",
-     "bonos": "Alza: el rendimiento del 10 años sube y rompe 5,05-5,10%. Baja: el rendimiento cae con fuerza.",
-     "nasdaq": "Alza: presiona por tasas altas. Baja: rebote técnico si se lee 'malas noticias = menos tasas', pero con crédito frágil puede leerse como susto de crecimiento.",
-     "bitcoin": "Alza: baja por tasas y dólar. Baja: rebote posible por menor rendimiento, pero con el miedo criptográfico el techo es corto."
+     "dolar": "Tono duro: DXY baja por EUR firme. Tono blando: DXY sube.",
+     "bonos": "Tono duro: sube rendimiento europeo y presiona al 10 años de EE.UU. Tono blando: alivio.",
+     "nasdaq": "Reacción menor; un salto de rendimientos pesa.",
+     "bitcoin": "Poco directo; sigue al Nasdaq y al dólar."
     }
    },
    {
-    "evento": "Unemployment Rate",
-    "cuando": "Hoy 10:30",
-    "consenso": "4,1%",
-    "previo": "4,1%",
-    "espera_mercado": "Estable.",
-    "sorpresa_alza": "4,3% o más (desempleo mayor, lectura débil).",
-    "sorpresa_baja": "4,0% o menos (mercado laboral firme).",
+    "evento": "Discurso de Bailey (BOE)",
+    "cuando": "Hoy 06:15",
+    "consenso": "—",
+    "previo": "—",
+    "espera_mercado": "Sin consenso; el mercado busca pistas sobre tasas del BOE.",
+    "sorpresa_alza": "Sesgo restrictivo o inflación persistente.",
+    "sorpresa_baja": "Preocupación por crecimiento o apertura a recortes.",
     "reaccion": {
-     "dolar": "Desempleo más alto: DXY a la baja. Más bajo: DXY al alza.",
-     "bonos": "Desempleo más alto: rendimiento a la baja. Más bajo: rendimiento al alza.",
-     "nasdaq": "Más alto: mixto, según cuánto pese el miedo a la recesión. Más bajo: presión por tasas.",
-     "bitcoin": "Sigue al dólar y a las tasas reales; hoy domina el factor cripto específico."
-    }
-   },
-   {
-    "evento": "Average Hourly Earnings m/m",
-    "cuando": "Hoy 10:30",
-    "consenso": "0,3%",
-    "previo": "0,4%",
-    "espera_mercado": "Algo de moderación salarial.",
-    "sorpresa_alza": "0,4% o más.",
-    "sorpresa_baja": "0,2% o menos.",
-    "reaccion": {
-     "dolar": "Alza: DXY sube. Baja: DXY cede.",
-     "bonos": "Alza: el 10 años sube por temor a inflación, con riesgo sobre 5%. Baja: alivio en rendimientos.",
-     "nasdaq": "Alza: golpe adicional a tecnología. Baja: apoyo moderado.",
-     "bitcoin": "Alza: más presión. Baja: alivio limitado."
-    }
-   },
-   {
-    "evento": "Prelim UoM Consumer Sentiment",
-    "cuando": "Hoy 12:00",
-    "consenso": "53,4",
-    "previo": "51,0",
-    "espera_mercado": "Recuperación leve del ánimo del consumidor.",
-    "sorpresa_alza": "55 o más.",
-    "sorpresa_baja": "52 o menos.",
-    "reaccion": {
-     "dolar": "Alza: leve suba. Baja: leve baja.",
-     "bonos": "Alza: el rendimiento sube algo. Baja: baja algo.",
-     "nasdaq": "Impacto chico; solo amplifica el tono que dejó el NFP.",
-     "bitcoin": "Impacto marginal."
-    }
-   },
-   {
-    "evento": "Prelim UoM Inflation Expectations",
-    "cuando": "Hoy 12:00",
-    "consenso": "No disponible",
-    "previo": "4,3%",
-    "espera_mercado": "Sin consenso en los datos que me pasaste; la referencia es el 4,3% previo.",
-    "sorpresa_alza": "4,5% o más (referencia propia contra el previo).",
-    "sorpresa_baja": "4,0% o menos.",
-    "reaccion": {
-     "dolar": "Alza: DXY firme. Baja: DXY más débil.",
-     "bonos": "Alza: el 10 años sube y sostiene 5%. Baja: alivio en rendimientos.",
-     "nasdaq": "Alza: presión extra sobre múltiplos de tecnología. Baja: alivio.",
-     "bitcoin": "Alza: negativo. Baja: neutral a levemente positivo."
+     "dolar": "Efecto marginal vía GBP.",
+     "bonos": "Marginal en el 10 años de EE.UU.",
+     "nasdaq": "Marginal.",
+     "bitcoin": "Marginal."
     }
    }
   ],
   "ruido": [
-   "Condena a John Bolton: política, sin impacto en precios.",
-   "Notas 'Why X stock is sliding' (Applied Materials, Credo, Terawulf, Palantir, Alphabet, Amazon, Oracle, SpaceX): son síntomas de la venta de IA, no causas nuevas.",
-   "Genmab y FDA, Kazakh/SEC: casos individuales sin efecto macro.",
-   "Donaciones de Elon Musk, Vanguard y 401(k), notas de finanzas personales, Fórmula 1, millas aéreas: relleno.",
-   "Discursos de Lane y Vujčić (BCE): sin dato de política monetaria nuevo en los titulares.",
-   "'Garden variety correction' (Fidelity) y 'bear market': opinión, no catalizador.",
-   "Quantinuum, Astera Labs y cambios del S&P 500: flujos y temas sectoriales, no mueven el mercado."
+   "Uncle Nearest, Ford, Tripadvisor, Life Time, Toll Brothers, Oil-Dri, USANA: casos de una sola empresa",
+   "Notas de consejos personales de MarketWatch (herencias, jubilación): sin relación con el mercado",
+   "Letterboxd/NYT, Michael Jordan, Mercedes, Kalshi, Supreme Court (Intel/Google): irrelevantes para operar",
+   "Lilly (dividendo, recompra, fármaco): mueve a Lilly, no al índice",
+   "Wells Fargo con S&P alcista a 2027 y Cramer: opinión de largo plazo",
+   "Trading 23/5 de Nasdaq y NYSE Arca: tema estructural, no mueve precios hoy",
+   "Notas de FT sobre Reino Unido (Tories, la City), Lula, Glencore/Rio, Brighthouse: sin impacto directo"
   ],
-  "limitaciones": "Falló CoinDesk (429), así que falta cobertura cripto de esa fuente. Hay una inconsistencia temporal: el informe es de las 7:00 de Montevideo, pero noticias y precios llevan fecha 04/12 ~18:50 UTC (15:50 Montevideo), posterior al NFP de las 10:30. Una nota de MarketWatch menciona un 'ugly jobs report' ya publicado y no tengo la cifra real; los escenarios del NFP son condicionales y conviene chequear el resultado. No hay consenso para UoM Inflation Expectations. Los umbrales de sorpresa son referencias mías contra consenso y previo."
+  "limitaciones": "El calendario trae solo dos eventos de discursos y sin consenso ni previos; no aparece la decisión de la Fed del 9/12 ni datos macro de EE.UU. CoindDesk falló (429), así que falta cobertura cripto específica. Las fechas de las noticias figuran como 07/12 y la 'suba de la Fed el 9/12' sale solo de titulares de CNBC. La hora del calendario no indica zona horaria. El dato de Nvidia/DOJ viene de varios titulares, con algunas inconsistencias de nombres que no pude verificar."
  },
  "fallos": [
   "Noticias CoinDesk: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/"
  ],
- "fecha": "04/12/2026",
- "generado": "04/12/2026 16:03"
+ "fecha": "07/12/2026",
+ "generado": "07/12/2026 20:53"
 }
