@@ -1,81 +1,81 @@
 {
  "x": {
   "ventana_horas": 24,
-  "generado": "2026-12-07T23:43:35.949267+00:00",
-  "publicaciones_leidas": 71,
-  "telegram": 70,
+  "generado": "2026-12-08T21:51:45.626444+00:00",
+  "publicaciones_leidas": 73,
+  "telegram": 72,
   "blogs": 1,
   "resumen": {
-   "titular": "El miedo cuántico domina la agenda: despiertan wallets dormidas y Binance reordena USD 15.000M en BTC, mientras los ETF sangran con BTC cerca de USD 47-48K.",
+   "titular": "Pánico cuántico/IA sobre la criptografía de Bitcoin con BTC golpeado (~46-47k según los montos on-chain), y mañana FOMC donde el mercado descuenta una suba de tasas.",
    "sentimiento": "mixto",
    "temas": [
     {
-     "titulo": "Riesgo cuántico/IA y wallets dormidas que se despiertan",
-     "resumen": "Según Kairos Research, 43.079 BTC (~USD 2.000M) dormidos hace 7+ años se movieron desde el 3/12, y solo el 9,7% llegó a exchanges, así que no sería venta masiva. Galaxy Research dice que Binance movió 340.525 BTC (~USD 15.000M) a direcciones SegWit nuevas con clave pública no expuesta, y el BTC cuántico-expuesto cayó 3,7% en la semana. Whale Alert marcó una tanda de direcciones de 50 BTC inactivas hace ~17 años. BlackRock, Coinbase y Fidelity respaldan el Bitcoin Security Consortium para financiar y testear una propuesta de firmas post-cuánticas (Coinbase puso USD 1M), y Musk y Armstrong dicen que no hay vulnerabilidad inmediata. Son opiniones, no datos técnicos. NSA, NATO y Deutsche Bank advierten sobre los riesgos.",
+     "titulo": "Susto cuántico/IA: ¿se puede romper la criptografía de Bitcoin?",
+     "resumen": "Cointelegraph, citando al NYT, dice que modelos de Anthropic y OpenAI encontraron una debilidad en la criptografía de curva elíptica y que eso alarmó a la NSA (una sola fuente, sin confirmación independiente en el material). En respuesta, devs de Bitcoin propusieron un nuevo tipo de output con firmas SHRINCS, y Adam Back habla de un Taproot v2 en 2028, opt-in. Back también bajó el tono: la lista CNSA 1.0 es de hace más de diez años y el mercado la reinterpretó, y romper las claves requeriría una memoria absurda. Ethereum Foundation puso la seguridad post-cuántica y post-IA como prioridad (Hegotá, Q1 2027), Anthropic prohibió usar Claude para romper criptografía y Microsoft pide legislación al Congreso. Armstrong y Cathie Wood salieron a decir que Bitcoin responde a tiempo.",
      "tipo": "mixto",
      "relevancia": 5,
-     "impacto": "BTC: factor de incertidumbre que pesa sobre el sentimiento. El hecho de que casi todo lo movido no vaya a exchanges atenúa el temor a venta. El respaldo institucional al upgrade es un punto a favor a mediano plazo. Si aparecen más movimientos de monedas antiguas hacia exchanges, sería señal de presión vendedora.",
+     "impacto": "Narrativa bajista de corto plazo para BTC (y ETH, que comparte la criptografía), con riesgo de más movimientos de coins a wallets nuevas. Si se confirma una debilidad real, el impacto sería estructural; por ahora son propuestas a futuro (2027-2028), no una vulnerabilidad explotada.",
+     "fuentes": [
+      "Cointelegraph",
+      "WuBlockchain",
+      "WatcherGuru"
+     ]
+    },
+    {
+     "titulo": "Macro: FOMC mañana con suba de tasas casi descontada",
+     "resumen": "WatcherGuru informa 97% de probabilidad de una suba de 25 pb en el FOMC de mañana (dato de mercado, una sola fuente en este lote). Mike Wilson (Morgan Stanley) opina que noviembre marcó el inicio de un nuevo mercado alcista. China registró un superávit comercial de USD 117.500 M en noviembre, por debajo de lo esperado. Según el Tesoro de EE.UU., Trump y Xi coinciden en que Irán no debe tener armas nucleares y en que el Estrecho de Ormuz siga abierto.",
+     "tipo": "mixto",
+     "relevancia": 5,
+     "impacto": "Una suba ya descontada pesa menos que el tono de Powell: si suena más duro, presión sobre BTC, alts y bolsa y fortaleza del dólar. Lo de Ormuz baja algo el riesgo geopolítico/petróleo. La visión de Wilson es opinión.",
      "fuentes": [
       "WatcherGuru",
-      "WuBlockchain",
-      "Whale Alert",
       "Cointelegraph"
      ]
     },
     {
-     "titulo": "ETF vendiendo, compradores corporativos y CZ comprando",
-     "resumen": "Los ETF spot de BTC tuvieron salidas netas de USD 1.799M en la semana al 4/12 (segunda mayor de la historia) y los de ETH llevan 10 semanas seguidas de salidas (-USD 365M). Lookonchain muestra más salidas el 7/12 (-USD 767M en BTC en un día) y BlackRock con -11.179 BTC. Del otro lado, Strategy compró 500 BTC (suben a 853.000; WatcherGuru dice USD 23,4M y WuBlockchain USD 24,1M). De los USD 319,7M que levantó vendiendo MSTR, solo USD 24,1M fueron a BTC y USD 292,7M a recomprar STRC. Además, BitMine sumó 8.623 ETH (4,99% del supply) y CZ dice que compró BTC casi a diario con spot, sin vender, y que se quedó sin stablecoins (dato propio, no verificable on-chain). Un trader perdió USD 1,17M en Polymarket apostando a que BTC no bajaba a USD 45K este año.",
-     "tipo": "mixto",
-     "relevancia": 5,
-     "impacto": "BTC y ETH: la presión vendedora institucional vía ETF contrasta con las compras corporativas. Strategy compra a ~USD 48K contra un costo promedio de USD 75.409, por debajo de su base. Mientras sigan las salidas de ETF, el sesgo es de debilidad, con soporte de compradores 'diamond hands'.",
+     "titulo": "Flujos y posicionamiento en BTC: ventas fuertes, pero compradores en la caída",
+     "resumen": "Hechos: los ETF de BTC tuvieron entradas de +USD 213,9 M el 7/12 y +USD 242,8 M el 8/12, pero acumulan -USD 1.040 M en 7 días. Las tenencias de BlackRock en ETF de BTC y ETH cayeron USD 11.690 M en lo que va de diciembre, la realized cap bajó 3,8% en 30 días (la mayor caída desde FTX, según CryptoQuant) y las reservas de BTC de usuarios en Binance bajaron 1,89%. Del lado comprador: una wallet nueva retiró 2.000 BTC de Binance, Twenty One Capital sumó BTC y un trader acumula tras haber vendido antes. Ionic Digital vendió todo su BTC (2.991) a ~USD 58.446 y sale de la minería. Hubo muchos movimientos grandes hacia y desde Coinbase sin dirección clara, y se acuñaron USD 500 M de USDC.",
+     "tipo": "hecho",
+     "relevancia": 4,
+     "impacto": "BTC: panorama de capitulación parcial con absorción de ballenas. Los ETF vuelven a tener entradas diarias, pero el balance semanal sigue negativo. Los mintings de USDC pueden ser pólvora para compras, aunque no es señal confirmada.",
      "fuentes": [
-      "WuBlockchain",
+      "Whale Alert",
       "Lookonchain",
       "Cointelegraph",
-      "WatcherGuru"
+      "WuBlockchain"
      ]
     },
     {
-     "titulo": "Grandes movimientos on-chain sin destino claro",
-     "resumen": "Whale Alert registró transferencias de wallet desconocida a desconocida de 10.312 BTC (~USD 492M) y 7.162 BTC (~USD 342M). También hubo 2.302 BTC (~USD 110M) que fueron a Coinbase Institutional y 1.060 BTC (~USD 50M) a Coinbase. Se vio un burn de USD 62M en PYUSD. No hay confirmación del propósito de estos movimientos. Pueden ser reordenamientos internos, como los de Binance, o ventas.",
+     "titulo": "Regulación e infraestructura: más puertas institucionales",
+     "resumen": "WatcherGuru dice que EE.UU. finalizó la regla que permite cripto en planes 401(k); Cointelegraph, citando a Bloomberg, dice que el gobierno está \"por presentar\" la regla final, así que hay discrepancia en el estado exacto sobre un mercado de USD 15 billones. La SEC propone que los broker-dealers puedan custodiar cripto, el Banco de Inglaterra y la FCA aprobaron probar USDC y EURC para liquidar valores tokenizados, y Robinhood lanzó perps cripto 24/7. En contra: la Comisión Europea propone prohibir transacciones con KuCoin en el paquete de sanciones a Rusia (requiere unanimidad de la UE). Malaysia lanzó su política nacional blockchain 2026-2030.",
      "tipo": "hecho",
-     "relevancia": 3,
-     "impacto": "BTC: lo que llega a Coinbase/Coinbase Institutional puede indicar potencial oferta, pero sin contexto es ruido. Conviene seguir si repiten flujos hacia exchanges.",
-     "fuentes": [
-      "Whale Alert"
-     ]
-    },
-    {
-     "titulo": "Hackeos y presión regulatoria sobre Binance",
-     "resumen": "Reuters (vía WuBlockchain) reporta que el regulador de Abu Dhabi (FSRA) revisa gobernanza, tercerización y asignación hot/cold wallet de Binance tras el robo de ~USD 6.300M en octubre. Cointelegraph y WatcherGuru informan que el Departamento de Estado de EE.UU. apagó su sistema de pagos SHIFTS tras un hackeo de hace dos semanas (NBC News). Lookonchain señala que el hacker que robó USD 300M a usuarios de Coinbase compró 16.270 ETH a USD 1.445.",
-     "tipo": "hecho",
-     "relevancia": 3,
-     "impacto": "BNB/Binance: riesgo regulatorio y reputacional. ETH: compras puntuales de un hacker no mueven el precio, pero ilustran el piso cercano a USD 1.445. Sin impacto directo en el dólar.",
-     "fuentes": [
-      "WuBlockchain",
-      "Lookonchain",
-      "Cointelegraph",
-      "WatcherGuru"
-     ]
-    },
-    {
-     "titulo": "Bolsa y tech: Tesla, Nvidia e IA",
-     "resumen": "WatcherGuru dice que Tesla terminó las negociaciones de fusión con SpaceX por diferencias de valuación y que la acción cae ~10% a USD 371 en pre-market (solo esta fuente, sin confirmar). CBS informa que Nvidia hizo un 'acuerdo secreto' con China en 2020 para eludir restricciones de exportación; JD Vance dice que Huang no está bajo investigación y el directorio fue demandado por reincorporarlo como CEO. JPMorgan espera que continúe el 'supercycle' de IA y Nvidia, OpenAI y Microsoft arman un consorcio para compartir datos entre agentes.",
-     "tipo": "mixto",
-     "relevancia": 3,
-     "impacto": "Bolsa: volatilidad en TSLA y NVDA, con riesgo regulatorio en el sector chips. BTC: correlación con tech puede trasladar el sentimiento de riesgo.",
+     "relevancia": 4,
+     "impacto": "Positivo de mediano plazo para BTC/ETH y stablecoins por acceso institucional (401(k), custodia). Riesgo puntual para KuCoin y su token si avanza la sanción.",
      "fuentes": [
       "WatcherGuru",
+      "Cointelegraph",
+      "WuBlockchain"
+     ]
+    },
+    {
+     "titulo": "Alts: récord de Hyperliquid, posibles ventas en SOL y delistings",
+     "resumen": "Hyperliquid marcó ingresos semanales récord de USD 32,8 M (+84% semanal, según DefiLlama) y hay wallets nuevas y Arthur Hayes retirando HYPE de exchanges. En Solana, Forward Industries depositó 636.000 SOL (USD 38,65 M) en FalconX y una ballena mandó ~959.000 SOL a varios exchanges: es presión potencial de venta, pero Lookonchain solo lo plantea como pregunta, no confirmado. Tether anunció una inversión estratégica en Ethena, y ETH tuvo salidas en ETF (-USD 33,6 M el 7/12) aunque una ballena acumula. Binance deslistará GLMR, GNS, HEI y MOVR el 22/12.",
+     "tipo": "mixto",
+     "relevancia": 3,
+     "impacto": "HYPE con fuerza relativa; SOL con riesgo de oferta si esos depósitos se venden; los cuatro tokens deslistados, bajistas; ENA/ecosistema Ethena con viento a favor por Tether.",
+     "fuentes": [
+      "WuBlockchain",
+      "Lookonchain",
       "Cointelegraph"
      ]
     }
    ],
    "alertas": [
-    "Spot Bitcoin ETFs: salidas netas de USD 1.799M en la semana al 4/12 (2ª mayor de la historia); ETH ETFs con 10 semanas consecutivas de salidas.",
-    "43.079 BTC inactivos hace 7+ años se movieron desde el 3/12 (Kairos Research); solo ~9,7% llegó a exchanges.",
-    "El Departamento de Estado de EE.UU. apagó SHIFTS tras un hackeo (NBC News).",
-    "El regulador FSRA de Abu Dhabi revisa los controles de wallets y gobernanza de Binance tras el robo de ~USD 6.300M en octubre (Reuters).",
-    "ICE Futures US presentó ante la CFTC el pedido de aceptar USDC como colateral en futuros cripto; sujeto a 10 días de revisión."
+    "FOMC mañana: el mercado descuenta ~97% de suba de 25 pb (probabilidad reportada por WatcherGuru, no es decisión oficial).",
+    "Binance deslista GLMR, GNS, HEI y MOVR el 22/12 a las 03:00 UTC (anuncio de Binance).",
+    "Bitkey (Block) confirmó una filtración de datos vía AfterShip: 8.708 emails expuestos, no se menciona robo de fondos.",
+    "Solo WatcherGuru reporta que el Departamento de Estado de EE.UU. cerró una herramienta de pagos tras un hackeo y que Principal Financial (proveedor de 401(k)) lleva casi una semana caído tras un incidente de seguridad: sin confirmación adicional.",
+    "La UE propone sancionar a KuCoin; aún no es ley y requiere unanimidad."
    ]
   }
  }
