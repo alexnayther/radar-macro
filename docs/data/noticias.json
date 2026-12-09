@@ -2,15 +2,6 @@
  "calendario": [
   {
    "dia": "Hoy",
-   "hora": "11:30",
-   "pais": "USD",
-   "evento": "Treasury Sec Bessent Speaks",
-   "impacto": "Medium",
-   "consenso": "—",
-   "previo": "—"
-  },
-  {
-   "dia": "Mañana",
    "hora": "06:10",
    "pais": "EUR",
    "evento": "ECB President Lagarde Speaks",
@@ -19,7 +10,7 @@
    "previo": "—"
   },
   {
-   "dia": "Mañana",
+   "dia": "Hoy",
    "hora": "16:00",
    "pais": "USD",
    "evento": "Federal Funds Rate",
@@ -28,7 +19,7 @@
    "previo": "4.00%"
   },
   {
-   "dia": "Mañana",
+   "dia": "Hoy",
    "hora": "16:00",
    "pais": "USD",
    "evento": "FOMC Economic Projections",
@@ -37,7 +28,7 @@
    "previo": "—"
   },
   {
-   "dia": "Mañana",
+   "dia": "Hoy",
    "hora": "16:00",
    "pais": "USD",
    "evento": "FOMC Statement",
@@ -46,715 +37,725 @@
    "previo": "—"
   },
   {
-   "dia": "Mañana",
+   "dia": "Hoy",
    "hora": "16:30",
    "pais": "USD",
    "evento": "FOMC Press Conference",
    "impacto": "High",
    "consenso": "—",
    "previo": "—"
+  },
+  {
+   "dia": "Mañana",
+   "hora": "10:30",
+   "pais": "USD",
+   "evento": "Core CPI m/m",
+   "impacto": "High",
+   "consenso": "0.2%",
+   "previo": "0.3%"
+  },
+  {
+   "dia": "Mañana",
+   "hora": "10:30",
+   "pais": "USD",
+   "evento": "Core CPI y/y",
+   "impacto": "High",
+   "consenso": "2.9%",
+   "previo": "2.6%"
+  },
+  {
+   "dia": "Mañana",
+   "hora": "10:30",
+   "pais": "USD",
+   "evento": "CPI m/m",
+   "impacto": "High",
+   "consenso": "-0.1%",
+   "previo": "0.4%"
+  },
+  {
+   "dia": "Mañana",
+   "hora": "10:30",
+   "pais": "USD",
+   "evento": "CPI y/y",
+   "impacto": "High",
+   "consenso": "3.7%",
+   "previo": "3.7%"
   }
  ],
  "noticias": [
   {
    "fuente": "CNBC",
-   "titulo": "Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns",
-   "link": "https://www.cnbc.com/2026/12/08/bond-investing-treasury-yields.html",
-   "ts": 1796766552,
-   "hora": "08/12 21:49 UTC"
-  },
-  {
-   "fuente": "FT",
-   "titulo": "US diesel prices expected to remain elevated in 2027 as Iran war reverberates",
-   "link": "https://www.ft.com/content/f060f5eb-465c-4a1e-b752-f9dde645e8d2?syn-25a6b1a6=1",
-   "ts": 1796766119,
-   "hora": "08/12 21:41 UTC"
-  },
-  {
-   "fuente": "CNBC",
-   "titulo": "Congress scrambles to avoid government shutdown looming days away",
-   "link": "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html",
-   "ts": 1796765910,
-   "hora": "08/12 21:38 UTC"
-  },
-  {
-   "fuente": "CNBC",
-   "titulo": "Lululemon says it will exit footwear category, reports declining sales",
-   "link": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
-   "ts": 1796765811,
-   "hora": "08/12 21:36 UTC"
-  },
-  {
-   "fuente": "Yahoo Finance",
-   "titulo": "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
-   "link": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures%3A-stocks.html?.tsrc=rss",
-   "ts": 1796765788,
-   "hora": "08/12 21:36 UTC"
-  },
-  {
-   "fuente": "Investing.com",
-   "titulo": "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.63%",
-   "link": "https://www.investing.com/news/stock-market-news/us-stocks-higher-at-close-of-trade-dow-jones-industrial-average-up-063-5074750",
-   "ts": 1796765458,
-   "hora": "08/12 21:30 UTC"
-  },
-  {
-   "fuente": "Investing.com",
-   "titulo": "Volkswagen flags $3.8 billion in job cut costs as overhaul accelerates",
-   "link": "https://www.investing.com/news/stock-market-news/porsche-se-revises-up-2026-profit-guidance-after-volkswagens-everllence-deal-5074372",
-   "ts": 1796765443,
-   "hora": "08/12 21:30 UTC"
-  },
-  {
-   "fuente": "Investing.com",
-   "titulo": "BlackRock CFO says private credit outperforming despite industry-wide pressures",
-   "link": "https://www.investing.com/news/stock-market-news/blackrock-cfo-says-private-credit-outperforming-despite-industrywide-pressures-5074748",
-   "ts": 1796765443,
-   "hora": "08/12 21:30 UTC"
-  },
-  {
-   "fuente": "Investing.com",
-   "titulo": "Mexico stocks lower at close of trade; S&P/BMV IPC down 0.11%",
-   "link": "https://www.investing.com/news/stock-market-news/mexico-stocks-lower-at-close-of-trade-spbmv-ipc-down-011-5074740",
-   "ts": 1796765430,
-   "hora": "08/12 21:30 UTC"
-  },
-  {
-   "fuente": "Investing.com",
-   "titulo": "Canada stocks higher at close of trade; S&P/TSX Composite up 0.36%",
-   "link": "https://www.investing.com/news/stock-market-news/canada-stocks-higher-at-close-of-trade-sptsx-composite-up-036-5074729",
-   "ts": 1796765404,
-   "hora": "08/12 21:30 UTC"
+   "titulo": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+   "link": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+   "ts": 1796851602,
+   "hora": "09/12 21:26 UTC"
   },
   {
    "fuente": "MarketWatch",
-   "titulo": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-   "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-   "ts": 1796765400,
-   "hora": "08/12 21:30 UTC"
-  },
-  {
-   "fuente": "Yahoo Finance",
-   "titulo": "Qnity Announces First Quarter 2027 Dividend on Common Stock",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/qnity-announces-first-quarter-2027-213000128.html?.tsrc=rss",
-   "ts": 1796765400,
-   "hora": "08/12 21:30 UTC"
+   "titulo": "The Fed brings a knife to the inflation fight: It sees as many as three rate hikes next year",
+   "link": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
+   "ts": 1796851380,
+   "hora": "09/12 21:23 UTC"
   },
   {
    "fuente": "Investing.com",
-   "titulo": "After-Hours Movers: SNPS, SMCI, AVAV, NAVN, NRIX, LULU",
-   "link": "https://www.investing.com/news/stock-market-news/afterhours-movers-snps-smci-avav-navn-nrix-lulu-432SI-5074726",
-   "ts": 1796765341,
-   "hora": "08/12 21:29 UTC"
+   "titulo": "Russia stocks lower at close of trade; MOEX Russia Index down 0.05%",
+   "link": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-down-005-5077440",
+   "ts": 1796851204,
+   "hora": "09/12 21:20 UTC"
+  },
+  {
+   "fuente": "Investing.com",
+   "titulo": "Rivian starts limited rollout of Point to Point assisted driving tech",
+   "link": "https://www.investing.com/news/stock-market-news/rivian-starts-limited-rollout-of-point-to-point-assisted-driving-tech-5077169",
+   "ts": 1796851177,
+   "hora": "09/12 21:19 UTC"
+  },
+  {
+   "fuente": "Investing.com",
+   "titulo": "Micron ends over 11% higher as $35 billion buyback authorization becomes available",
+   "link": "https://www.investing.com/news/stock-market-news/micron-jumps-10-as-35-billion-buyback-authorization-becomes-available-5077113",
+   "ts": 1796851156,
+   "hora": "09/12 21:19 UTC"
+  },
+  {
+   "fuente": "Investing.com",
+   "titulo": "House Democrats push Musk’s SpaceXSI to disclose details of data center agreements",
+   "link": "https://www.investing.com/news/stock-market-news/house-democrats-push-musks-spacexsi-to-disclose-details-of-data-center-agreements-5077089",
+   "ts": 1796851147,
+   "hora": "09/12 21:19 UTC"
+  },
+  {
+   "fuente": "Investing.com",
+   "titulo": "Exclusive-Shell in talks with buyers looking to restart idled Louisiana refinery, sources say",
+   "link": "https://www.investing.com/news/stock-market-news/exclusiveshell-in-talks-with-buyers-lookingto-restart-idled-louisiana-refinery-sources-say-5077090",
+   "ts": 1796851131,
+   "hora": "09/12 21:18 UTC"
+  },
+  {
+   "fuente": "Investing.com",
+   "titulo": "Rubio says Latin American UN candidate faces ’almost intractable opposition’",
+   "link": "https://www.investing.com/news/stock-market-news/rubio-says-latin-american-un-candidate-faces-almost-intractable-opposition-5077436",
+   "ts": 1796851112,
+   "hora": "09/12 21:18 UTC"
+  },
+  {
+   "fuente": "Investing.com",
+   "titulo": "Nvidia stock ends over 2% higher amid speculation company will meet 10-Q deadline",
+   "link": "https://www.investing.com/news/stock-market-news/nvidia-stock-rises-2-amid-speculation-company-will-meet-10q-deadline-5076818",
+   "ts": 1796851071,
+   "hora": "09/12 21:17 UTC"
+  },
+  {
+   "fuente": "CNBC",
+   "titulo": "Canadian car trips to U.S. in 2026 remain far below pre-Trump period, Democrats say",
+   "link": "https://www.cnbc.com/2026/12/09/trump-tariffs-canada-tourism-congress.html",
+   "ts": 1796851067,
+   "hora": "09/12 21:17 UTC"
   },
   {
    "fuente": "Yahoo Finance",
-   "titulo": "Update: Dow Ends 3-Day Slide Ahead of Fed Rate Decision",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/dow-ends-3-day-slide-212733351.html?.tsrc=rss",
-   "ts": 1796765253,
-   "hora": "08/12 21:27 UTC"
+   "titulo": "Hennessy Advisors, Inc. Reports Fiscal 2026 Results",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/hennessy-advisors-inc-reports-fiscal-211500572.html?.tsrc=rss",
+   "ts": 1796850900,
+   "hora": "09/12 21:15 UTC"
+  },
+  {
+   "fuente": "Investing.com",
+   "titulo": "US Supreme Court broadly interprets 1980s video privacy law for digital era",
+   "link": "https://www.investing.com/news/stock-market-news/us-supreme-court-broadly-interprets-1980s-video-privacy-law-for-digital-era-5077092",
+   "ts": 1796850763,
+   "hora": "09/12 21:12 UTC"
+  },
+  {
+   "fuente": "Investing.com",
+   "titulo": "US coal-fired pollution rebounds from record lows, raising health concerns",
+   "link": "https://www.investing.com/news/stock-market-news/us-coalfired-pollution-rebounds-from-record-lows-raising-health-concerns-5077109",
+   "ts": 1796850747,
+   "hora": "09/12 21:12 UTC"
+  },
+  {
+   "fuente": "Investing.com",
+   "titulo": "U.S. stocks end flat after choppy trading as Fed projects two rate hikes next year",
+   "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5075119",
+   "ts": 1796850618,
+   "hora": "09/12 21:10 UTC"
   },
   {
    "fuente": "MarketWatch",
-   "titulo": "Aside from tech, U.S. stocks are actually holding up this quarter",
-   "link": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
-   "ts": 1796765160,
-   "hora": "08/12 21:26 UTC"
+   "titulo": "Pet owners are delaying vet visits and downsizing prescriptions because of inflation, Petco says",
+   "link": "https://www.marketwatch.com/story/pet-owners-are-delaying-vet-visits-and-downsizing-prescriptions-because-of-inflation-petco-says-002c1417?mod=mw_rss_topstories",
+   "ts": 1796850360,
+   "hora": "09/12 21:06 UTC"
   },
   {
-   "fuente": "Investing.com",
-   "titulo": "Colombia stocks lower at close of trade; COLCAP down 0.97%",
-   "link": "https://www.investing.com/news/stock-market-news/colombia-stocks-lower-at-close-of-trade-colcap-down-097-5074721",
-   "ts": 1796765106,
-   "hora": "08/12 21:25 UTC"
-  },
-  {
-   "fuente": "Investing.com",
-   "titulo": "Lululemon cuts annual revenue forecast, to exit footwear business",
-   "link": "https://www.investing.com/news/stock-market-news/lululemon-cuts-annual-revenue-forecast-to-exit-footwear-business-5074693",
-   "ts": 1796765072,
-   "hora": "08/12 21:24 UTC"
-  },
-  {
-   "fuente": "Investing.com",
-   "titulo": "Trump’s sharp-tongued defender Steven Cheung to leave White House",
-   "link": "https://www.investing.com/news/stock-market-news/white-house-communications-chief-steve-cheung-to-leave-role-5074523",
-   "ts": 1796765059,
-   "hora": "08/12 21:24 UTC"
-  },
-  {
-   "fuente": "FT",
-   "titulo": "SEC charges brokers with fraud linked to alleged China ‘pump and dump’ schemes",
-   "link": "https://www.ft.com/content/908eaa19-36c4-443a-9bbb-63083a7e97bf?syn-25a6b1a6=1",
-   "ts": 1796764913,
-   "hora": "08/12 21:21 UTC"
-  },
-  {
-   "fuente": "Investing.com",
-   "titulo": "Russia stocks lower at close of trade; MOEX Russia Index down 0.30%",
-   "link": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-down-030-5074698",
-   "ts": 1796764803,
-   "hora": "08/12 21:20 UTC"
+   "fuente": "MarketWatch",
+   "titulo": "Bank stocks are flashing a warning about consumers and the economy that the rest of the market hasn’t caught on to yet",
+   "link": "https://www.marketwatch.com/story/bank-stocks-are-flashing-a-warning-about-consumers-and-the-economy-that-the-rest-of-market-hasnt-caught-onto-yet-5472515e?mod=mw_rss_topstories",
+   "ts": 1796850180,
+   "hora": "09/12 21:03 UTC"
   },
   {
    "fuente": "MarketWatch",
    "titulo": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
    "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
-   "ts": 1796764500,
-   "hora": "08/12 21:15 UTC"
-  },
-  {
-   "fuente": "Yahoo Finance",
-   "titulo": "MAA Announces Increase to Quarterly Common Dividend",
-   "link": "https://finance.yahoo.com/real-estate/articles/maa-announces-increase-quarterly-common-211500634.html?.tsrc=rss",
-   "ts": 1796764500,
-   "hora": "08/12 21:15 UTC"
-  },
-  {
-   "fuente": "Yahoo Finance",
-   "titulo": "Why Tesla Stock Could Drop to $300 Now That a SpaceX Deal Is Dead",
-   "link": "https://finance.yahoo.com/m/4019a448-3752-308e-b976-c98802e94664/why-tesla-stock-could-drop-to.html?.tsrc=rss",
-   "ts": 1796764200,
-   "hora": "08/12 21:10 UTC"
-  },
-  {
-   "fuente": "Yahoo Finance",
-   "titulo": "How a Tech Rally Drove the Stock Market Higher Without AI",
-   "link": "https://finance.yahoo.com/m/c5fa0209-7a05-35c5-9ec7-3272dbad421b/how-a-tech-rally-drove-the.html?.tsrc=rss",
-   "ts": 1796763813,
-   "hora": "08/12 21:03 UTC"
-  },
-  {
-   "fuente": "Yahoo Finance",
-   "titulo": "Stocks Break Three-Day Losing Streak as Traders Shift Focus to Fed Rate Decision",
-   "link": "https://www.ibtimes.com/stocks-rebound-fed-rate-hike-nvidia-chip-probe-3810662?.tsrc=rss",
-   "ts": 1796763754,
-   "hora": "08/12 21:02 UTC"
-  },
-  {
-   "fuente": "FT",
-   "titulo": "Market Huangst",
-   "link": "https://www.ft.com/content/23ee2406-025d-46ac-ac42-c2b889a20a54?syn-25a6b1a6=1",
-   "ts": 1796763600,
-   "hora": "08/12 21:00 UTC"
-  },
-  {
-   "fuente": "Yahoo Finance",
-   "titulo": "Update: US Equity Indexes Rise as Technology Gains Ahead of Nvidia's Quarterly Filing Deadline",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-technology-205332548.html?.tsrc=rss",
-   "ts": 1796763212,
-   "hora": "08/12 20:53 UTC"
+   "ts": 1796850000,
+   "hora": "09/12 21:00 UTC"
   },
   {
    "fuente": "MarketWatch",
-   "titulo": "How to stop money anxiety from ruining your holidays — without ignoring your finances",
-   "link": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories",
-   "ts": 1796762400,
-   "hora": "08/12 20:40 UTC"
-  },
-  {
-   "fuente": "Yahoo Finance",
-   "titulo": "Wells Fargo Investment Institute Adjusts Equity Index Targets, Guidance as 2027 Expected to be Challenging Year",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-investment-institute-adjusts-203644998.html?.tsrc=rss",
-   "ts": 1796762204,
-   "hora": "08/12 20:36 UTC"
+   "titulo": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+   "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+   "ts": 1796850000,
+   "hora": "09/12 21:00 UTC"
   },
   {
    "fuente": "CNBC",
-   "titulo": "Congressional Republicans race to pass stock trading ban before Democrats take power",
-   "link": "https://www.cnbc.com/2026/12/08/gop-stock-trading-ban-democrats.html",
-   "ts": 1796761794,
-   "hora": "08/12 20:29 UTC"
-  },
-  {
-   "fuente": "CNBC",
-   "titulo": "Why we're raising our J&J price target — plus, Boeing's latest deliveries",
-   "link": "https://www.cnbc.com/investingclub/2026/12/08/were-raising-our-jj-price-target-plus-boeing-deliveries.html",
-   "ts": 1796761610,
-   "hora": "08/12 20:26 UTC"
-  },
-  {
-   "fuente": "CNBC",
-   "titulo": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
-   "link": "https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html",
-   "ts": 1796760570,
-   "hora": "08/12 20:09 UTC"
+   "titulo": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
+   "link": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
+   "ts": 1796849864,
+   "hora": "09/12 20:57 UTC"
   },
   {
    "fuente": "Yahoo Finance",
-   "titulo": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/interesting-fact-nvidia-took-enron-200846660.html?.tsrc=rss",
-   "ts": 1796760526,
-   "hora": "08/12 20:08 UTC"
-  },
-  {
-   "fuente": "Yahoo Finance",
-   "titulo": "Rocket Companies Stock Climbs as JPMorgan Upgrades It",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/rocket-companies-stock-climbs-jpmorgan-200823435.html?.tsrc=rss",
-   "ts": 1796760503,
-   "hora": "08/12 20:08 UTC"
-  },
-  {
-   "fuente": "Yahoo Finance",
-   "titulo": "President Trump's stocks are up in 2026, but crypto and Truth Social cost him $3 billion",
-   "link": "https://finance.yahoo.com/markets/article/president-trumps-stocks-are-up-in-2026-but-crypto-and-truth-social-cost-him-3-billion-200051457.html?.tsrc=rss",
-   "ts": 1796760051,
-   "hora": "08/12 20:00 UTC"
-  },
-  {
-   "fuente": "CNBC",
-   "titulo": "Young people are ‘hobbymaxxing.’ Financial planners share how much to spend on a new hobby",
-   "link": "https://www.cnbc.com/make-it/2026/12/08/how-much-spend-on-hobbies-budget.html",
-   "ts": 1796760001,
-   "hora": "08/12 20:00 UTC"
-  },
-  {
-   "fuente": "CNBC",
-   "titulo": "401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
-   "link": "https://www.cnbc.com/2026/12/08/401k-alts-rule-labor-department.html",
-   "ts": 1796759947,
-   "hora": "08/12 19:59 UTC"
-  },
-  {
-   "fuente": "Yahoo Finance",
-   "titulo": "3 Vanguard ETFs That Could Beat the Market in 2027",
-   "link": "https://www.fool.com/investing/2026/12/08/3-vanguard-etfs-that-could-beat-the-market-in-2027/?.tsrc=rss",
-   "ts": 1796759821,
-   "hora": "08/12 19:57 UTC"
+   "titulo": "Update: US Equity Indexes Drop as Fed Guides to Policy Tightening Next Year, Investors Await Nvidia's Regulatory Filing",
+   "link": "https://finance.yahoo.com/economy/policy/articles/us-equity-indexes-drop-fed-205610573.html?.tsrc=rss",
+   "ts": 1796849770,
+   "hora": "09/12 20:56 UTC"
   },
   {
    "fuente": "MarketWatch",
-   "titulo": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
-   "link": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
-   "ts": 1796759760,
-   "hora": "08/12 19:56 UTC"
+   "titulo": "COVID cases are spiking as a new ‘perijove’ variant looks ‘primed to infect more people’",
+   "link": "https://www.marketwatch.com/story/covid-cases-are-rising-with-a-new-variant-thats-primed-to-infect-more-people-f2464007?mod=mw_rss_topstories",
+   "ts": 1796849700,
+   "hora": "09/12 20:55 UTC"
   },
   {
-   "fuente": "CNBC",
-   "titulo": "White House communications director Steven Cheung to step down",
-   "link": "https://www.cnbc.com/2026/12/08/steven-cheung-trump-white-house.html",
-   "ts": 1796759538,
-   "hora": "08/12 19:52 UTC"
-  },
-  {
-   "fuente": "CNBC",
-   "titulo": "Anthropic restricts Claude AI models from being used to break cryptography",
-   "link": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
-   "ts": 1796759532,
-   "hora": "08/12 19:52 UTC"
-  },
-  {
-   "fuente": "CNBC",
-   "titulo": "NYC pied-à-terre tax: The biggest bills and taxpayers",
-   "link": "https://www.cnbc.com/2026/12/08/nyc-pied-terre-tax-the-biggest-bills-and-taxpayers.html",
-   "ts": 1796759430,
-   "hora": "08/12 19:50 UTC"
+   "fuente": "MarketWatch",
+   "titulo": "Microsoft’s stock is having its worst day since February. Here’s why.",
+   "link": "https://www.marketwatch.com/story/microsofts-stock-is-having-its-worst-day-since-february-heres-why-41bf5b16?mod=mw_rss_topstories",
+   "ts": 1796849580,
+   "hora": "09/12 20:53 UTC"
   },
   {
    "fuente": "Yahoo Finance",
-   "titulo": "A Tech Stock Rally Is Boosting the Market",
-   "link": "https://finance.yahoo.com/m/66369562-f04b-3d46-9e0a-c195a8c65fa0/a-tech-stock-rally-is.html?.tsrc=rss",
-   "ts": 1796759041,
-   "hora": "08/12 19:44 UTC"
-  },
-  {
-   "fuente": "MarketWatch",
-   "titulo": "Trump failed to stop rising trade deficits — but there’s a big silver lining for the U.S. economy",
-   "link": "https://www.marketwatch.com/story/trump-failed-to-stop-rising-trade-deficits-but-theres-a-big-silver-lining-for-the-u-s-economy-91b0938a?mod=mw_rss_topstories",
-   "ts": 1796758980,
-   "hora": "08/12 19:43 UTC"
+   "titulo": "$1,000 in Amazon 10 Years Ago Is Worth $6,984 Today. $1,000 in the S&P 500? Just $3,324",
+   "link": "https://www.tikr.com/blog/1000-in-amazon-10-years-ago-is-worth-6859-today-1000-in-the-sp-500-just-3324?ref=yahoofinance&tlnk=yf-261209-5wv2wpfg&.tsrc=rss",
+   "ts": 1796849427,
+   "hora": "09/12 20:50 UTC"
   },
   {
    "fuente": "CNBC",
-   "titulo": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-   "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-   "ts": 1796758948,
-   "hora": "08/12 19:42 UTC"
+   "titulo": "How Lowe's plans to gain more market share in a slow housing market",
+   "link": "https://www.cnbc.com/2026/12/09/lowes-market-share-home-improvement.html",
+   "ts": 1796849300,
+   "hora": "09/12 20:48 UTC"
   },
   {
    "fuente": "Yahoo Finance",
-   "titulo": "Wall Street Just Got Its Wish: More Access to Alternative Assets for 401(k) Plans",
-   "link": "https://finance.yahoo.com/m/4bc9b7be-e6a8-3a80-8d83-a455500add6d/wall-street-just-got-its.html?.tsrc=rss",
-   "ts": 1796758440,
-   "hora": "08/12 19:34 UTC"
+   "titulo": "HSBC Sees Major Stock Market Shift Heading Into 2027",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/hsbc-sees-major-stock-market-204204028.html?.tsrc=rss",
+   "ts": 1796848924,
+   "hora": "09/12 20:42 UTC"
   },
   {
-   "fuente": "FT",
-   "titulo": "US regulators keep Citi under consent orders in blow to turnaround effort",
-   "link": "https://www.ft.com/content/1dd6e999-c515-4a8b-ba9e-88f9a15ce81f?syn-25a6b1a6=1",
-   "ts": 1796757906,
-   "hora": "08/12 19:25 UTC"
+   "fuente": "Yahoo Finance",
+   "titulo": "What Just Happened To Target Stock This Year?",
+   "link": "https://www.trefis.com/stock/tgt/articles/632374/what-just-happened-to-target-stock-this-year/2026-12-09?.tsrc=rss",
+   "ts": 1796848788,
+   "hora": "09/12 20:39 UTC"
   },
   {
-   "fuente": "MarketWatch",
-   "titulo": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
-   "link": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
-   "ts": 1796757120,
-   "hora": "08/12 19:12 UTC"
-  },
-  {
-   "fuente": "MarketWatch",
-   "titulo": "4 reasons inflation may have peaked",
-   "link": "https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories",
-   "ts": 1796756700,
-   "hora": "08/12 19:05 UTC"
+   "fuente": "Yahoo Finance",
+   "titulo": "Our Favorite Dividend Stocks For 2027",
+   "link": "https://247wallst.com/videos/our-favorite-dividend-stocks-for-2027/?.tsrc=rss",
+   "ts": 1796848669,
+   "hora": "09/12 20:37 UTC"
   },
   {
    "fuente": "MarketWatch",
-   "titulo": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
-   "link": "https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808?mod=mw_rss_topstories",
-   "ts": 1796755440,
-   "hora": "08/12 18:44 UTC"
+   "titulo": "Micron’s stock is bouncing back from a bruising selloff",
+   "link": "https://www.marketwatch.com/story/microns-stock-is-bouncing-back-from-a-bruising-selloff-3a6e5089?mod=mw_rss_topstories",
+   "ts": 1796848380,
+   "hora": "09/12 20:33 UTC"
   },
   {
    "fuente": "MarketWatch",
-   "titulo": "The right — and wrong — reasons to buy value stocks in 2027",
-   "link": "https://www.marketwatch.com/story/the-right-and-wrong-reasons-to-buy-value-stocks-in-2027-bef14cc0?mod=mw_rss_topstories",
-   "ts": 1796754600,
-   "hora": "08/12 18:30 UTC"
+   "titulo": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
+   "link": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
+   "ts": 1796848200,
+   "hora": "09/12 20:30 UTC"
   },
   {
    "fuente": "CNBC",
-   "titulo": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
-   "link": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
-   "ts": 1796750006,
-   "hora": "08/12 17:13 UTC"
-  },
-  {
-   "fuente": "FT",
-   "titulo": "US stock rebound fizzles as Nvidia falls further",
-   "link": "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1",
-   "ts": 1796749988,
-   "hora": "08/12 17:13 UTC"
+   "titulo": "Options Action live trading: Fed, Nvidia 10-Q, Broadcom earnings",
+   "link": "https://www.cnbc.com/2026/12/09/options-action-live-trading-fed-nvidia-10-q-broadcom-earnings.html",
+   "ts": 1796848188,
+   "hora": "09/12 20:29 UTC"
   },
   {
    "fuente": "CNBC",
-   "titulo": "Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
-   "link": "https://www.cnbc.com/2026/12/08/bessent-iran-depression-economy-war.html",
-   "ts": 1796749086,
-   "hora": "08/12 16:58 UTC"
+   "titulo": "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
+   "link": "https://www.cnbc.com/2026/12/09/venezuela-oil-machado-rubio-trump-nabep.html",
+   "ts": 1796847998,
+   "hora": "09/12 20:26 UTC"
   },
   {
-   "fuente": "FT",
-   "titulo": "US announces final rules opening up retirement funds to private equity",
-   "link": "https://www.ft.com/content/d685539d-a0af-450b-81c4-1d7772bfd4d0?syn-25a6b1a6=1",
-   "ts": 1796747199,
-   "hora": "08/12 16:26 UTC"
+   "fuente": "Yahoo Finance",
+   "titulo": "Stock Market Today: Nasdaq Slumps On Hawkish Warsh Comments; These Software Stocks Tumble (Live Coverage)",
+   "link": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-nasdaq.html?.tsrc=rss",
+   "ts": 1796847605,
+   "hora": "09/12 20:20 UTC"
+  },
+  {
+   "fuente": "Yahoo Finance",
+   "titulo": "Could You Have Seen Fortinet Stock's Run Coming?",
+   "link": "https://www.trefis.com/stock/ftnt/articles/632444/could-you-have-seen-fortinet-stock-s-run-coming/2026-12-09?.tsrc=rss",
+   "ts": 1796847318,
+   "hora": "09/12 20:15 UTC"
   },
   {
    "fuente": "CNBC",
-   "titulo": "Peterson: Why this could be the last boring Fed meeting",
-   "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
-   "ts": 1796745905,
-   "hora": "08/12 16:05 UTC"
+   "titulo": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
+   "link": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
+   "ts": 1796846651,
+   "hora": "09/12 20:04 UTC"
+  },
+  {
+   "fuente": "Yahoo Finance",
+   "titulo": "Can Transocean Stock Fall 50%?",
+   "link": "https://www.trefis.com/stock/rig/articles/632529/can-transocean-stock-fall-50-2/2026-12-09?.tsrc=rss",
+   "ts": 1796846287,
+   "hora": "09/12 19:58 UTC"
+  },
+  {
+   "fuente": "Yahoo Finance",
+   "titulo": "He Doesn’t Need the Money, So He Claims Social Security at 62 and Invests Every Check in the S&P 500. Another Lost Decade Will Leave Him $22,000 a Year Short for Life",
+   "link": "https://247wallst.com/personal-finance/social-security/2026/12/09/he-doesnt-need-the-money-so-he-claims-social-security-at-62-and-invests-every-check-in-the-sp-500-another-lost-decade-will-leave-him-22000-a-year-short-for-life/?.tsrc=rss",
+   "ts": 1796846283,
+   "hora": "09/12 19:58 UTC"
+  },
+  {
+   "fuente": "Yahoo Finance",
+   "titulo": "Did Greg Abel Buy the November Dip? 2 Key Dates for Berkshire Investors in 2027.",
+   "link": "https://www.fool.com/investing/2026/12/09/did-greg-abel-buy-the-november-dip-2-key-dates-for-berkshire-investors-in-2027/?.tsrc=rss",
+   "ts": 1796846162,
+   "hora": "09/12 19:56 UTC"
+  },
+  {
+   "fuente": "Yahoo Finance",
+   "titulo": "Prediction: This Will Be Alphabet's Stock Price by the End of 2027",
+   "link": "https://www.fool.com/investing/2026/12/09/prediction-this-will-be-alphabet-s-stock-price-by-the-end-of-2027/?.tsrc=rss",
+   "ts": 1796846162,
+   "hora": "09/12 19:56 UTC"
+  },
+  {
+   "fuente": "Yahoo Finance",
+   "titulo": "Honeywell International Inc. (HON) Was Sold Despite Strong Earnings Expectations: Why Did the Fund Exit?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/honeywell-international-inc-hon-sold-195420296.html?.tsrc=rss",
+   "ts": 1796846060,
+   "hora": "09/12 19:54 UTC"
+  },
+  {
+   "fuente": "Yahoo Finance",
+   "titulo": "Coherent Corp. (COHR) Dropped Despite Strong AI Demand: Could Optical Networking Drive Its Next Rebound?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/coherent-corp-cohr-dropped-despite-195411500.html?.tsrc=rss",
+   "ts": 1796846051,
+   "hora": "09/12 19:54 UTC"
+  },
+  {
+   "fuente": "Yahoo Finance",
+   "titulo": "Adaptive Biotechnologies Corporation (ADPT) Surged After Raising Its Revenue Outlook: Is More Growth Ahead?",
+   "link": "https://finance.yahoo.com/healthcare/articles/adaptive-biotechnologies-corporation-adpt-surged-195358326.html?.tsrc=rss",
+   "ts": 1796846038,
+   "hora": "09/12 19:53 UTC"
+  },
+  {
+   "fuente": "CNBC",
+   "titulo": "Nvidia prioritized growth over governance. Now it's paying the price",
+   "link": "https://www.cnbc.com/2026/12/09/nvidia-jensen-huang-governance-controls.html",
+   "ts": 1796845899,
+   "hora": "09/12 19:51 UTC"
+  },
+  {
+   "fuente": "CNBC",
+   "titulo": "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings",
+   "link": "https://www.cnbc.com/2026/12/09/fed-december-rate-decision-loans-savings.html",
+   "ts": 1796845289,
+   "hora": "09/12 19:41 UTC"
+  },
+  {
+   "fuente": "CNBC",
+   "titulo": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
+   "link": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
+   "ts": 1796845082,
+   "hora": "09/12 19:38 UTC"
+  },
+  {
+   "fuente": "MarketWatch",
+   "titulo": "Planning to pay off debt and save more in 2027? What more Fed rate hikes mean for your financial resolutions.",
+   "link": "https://www.marketwatch.com/story/planning-to-pay-off-debt-and-save-more-in-2027-why-wednesdays-fed-decision-is-critical-for-your-financial-resolutions-76e94eb6?mod=mw_rss_topstories",
+   "ts": 1796845020,
+   "hora": "09/12 19:37 UTC"
+  },
+  {
+   "fuente": "CNBC",
+   "titulo": "Baseball super-agent Scott Boras: The biggest teams deserve the best players",
+   "link": "https://www.cnbc.com/2026/12/09/baseball-agent-scott-boras-the-biggest-teams-deserve-best-players-.html",
+   "ts": 1796844785,
+   "hora": "09/12 19:33 UTC"
+  },
+  {
+   "fuente": "Fed",
+   "titulo": "Federal Reserve issues FOMC statement",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "ts": 1796842800,
+   "hora": "09/12 19:00 UTC"
+  },
+  {
+   "fuente": "Fed",
+   "titulo": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+   "ts": 1796842800,
+   "hora": "09/12 19:00 UTC"
+  },
+  {
+   "fuente": "CNBC",
+   "titulo": "House advances government shutdown patch, as Senate mulls dueling proposal",
+   "link": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
+   "ts": 1796842016,
+   "hora": "09/12 18:46 UTC"
   },
   {
    "fuente": "FT",
-   "titulo": "Insurers’ clever dealings put US watchdogs on guard",
-   "link": "https://www.ft.com/content/e471ce12-2bb0-43f9-aeee-5b2509a45fd9?syn-25a6b1a6=1",
-   "ts": 1796741264,
-   "hora": "08/12 14:47 UTC"
-  },
-  {
-   "fuente": "FT",
-   "titulo": "Oracle bonds are too big to flail",
-   "link": "https://www.ft.com/content/4f5ecd17-c590-4bcc-9d8f-7762ee707d30",
-   "ts": 1796734803,
-   "hora": "08/12 13:00 UTC"
-  },
-  {
-   "fuente": "FT",
-   "titulo": "AI is telling us the truth about cryptography",
-   "link": "https://www.ft.com/content/edb12fca-f58b-43ff-a5d4-6df387aa4862",
-   "ts": 1796734801,
-   "hora": "08/12 13:00 UTC"
-  },
-  {
-   "fuente": "FT",
-   "titulo": "Singapore still ‘lukewarm’ on financing commodity trading after scandals",
-   "link": "https://www.ft.com/content/1de27eed-6335-4d67-b388-5a53fda9e10b?syn-25a6b1a6=1",
-   "ts": 1796731204,
-   "hora": "08/12 12:00 UTC"
-  },
-  {
-   "fuente": "FT",
-   "titulo": "Alphaville LLC releases its 2027 Outlook",
-   "link": "https://www.ft.com/content/f27f4db9-2e28-4cd5-ac78-ee364b0d7e69",
-   "ts": 1796725464,
-   "hora": "08/12 10:24 UTC"
+   "titulo": "Hargreaves Lansdown client data obtained in cyber attack",
+   "link": "https://www.ft.com/content/f92149cb-ffe5-499d-8135-fec8233b65f0?syn-25a6b1a6=1",
+   "ts": 1796840975,
+   "hora": "09/12 18:29 UTC"
   },
   {
    "fuente": "BCE",
-   "titulo": "Philip R. Lane: Interview with Le Monde",
-   "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
-   "ts": 1796715000,
-   "hora": "08/12 07:30 UTC"
+   "titulo": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+   "ts": 1796837400,
+   "hora": "09/12 17:30 UTC"
   },
   {
    "fuente": "FT",
-   "titulo": "Gold, the anti-robot trade?",
-   "link": "https://www.ft.com/content/6e3db9bd-9a12-46e2-b6b1-bd45ce0feedd?syn-25a6b1a6=1",
-   "ts": 1796711406,
-   "hora": "08/12 06:30 UTC"
+   "titulo": "US stocks waver ahead of Fed decision",
+   "link": "https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1",
+   "ts": 1796836962,
+   "hora": "09/12 17:22 UTC"
+  },
+  {
+   "fuente": "CNBC",
+   "titulo": "November home sales plunge nearly 15%, even as prices finally fall",
+   "link": "https://www.cnbc.com/2026/12/09/november-home-sales-plunge-even-as-prices-finally-fall.html",
+   "ts": 1796831924,
+   "hora": "09/12 15:58 UTC"
+  },
+  {
+   "fuente": "CNBC",
+   "titulo": "Wealthy households are being targeted by AI-driven cyberattacks. Many lack basic protections",
+   "link": "https://www.cnbc.com/2026/12/09/wealthy-households-ai-cyberattacks.html",
+   "ts": 1796826670,
+   "hora": "09/12 14:31 UTC"
   },
   {
    "fuente": "FT",
-   "titulo": "M&S to boost non-executive pay to help directors buy more shares",
-   "link": "https://www.ft.com/content/9076931b-263b-48d6-9778-e56b5c2f59a9?syn-25a6b1a6=1",
-   "ts": 1796706037,
-   "hora": "08/12 05:00 UTC"
+   "titulo": "Apollo puts John Zito in pole position to succeed Marc Rowan as CEO",
+   "link": "https://www.ft.com/content/eb78c7a1-2c1e-4ca9-9e59-a1c64db8d0a5?syn-25a6b1a6=1",
+   "ts": 1796826366,
+   "hora": "09/12 14:26 UTC"
+  },
+  {
+   "fuente": "CNBC",
+   "titulo": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
+   "link": "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html",
+   "ts": 1796826242,
+   "hora": "09/12 14:24 UTC"
   },
   {
    "fuente": "FT",
-   "titulo": "Caribbean island ‘ignored’ critical report on law enabling libertarian enclave",
-   "link": "https://www.ft.com/content/001e823a-d7a9-4aa7-a57a-1a04679fb9f9?syn-25a6b1a6=1",
-   "ts": 1796706029,
-   "hora": "08/12 05:00 UTC"
+   "titulo": "Cinven tries a high-stakes way to beat the private equity cash drought",
+   "link": "https://www.ft.com/content/2268b715-b715-41a8-9d78-bce3e77811af?syn-25a6b1a6=1",
+   "ts": 1796822381,
+   "hora": "09/12 13:19 UTC"
   },
   {
    "fuente": "FT",
-   "titulo": "Cinven explores stake sale to bolster planned fundraising",
-   "link": "https://www.ft.com/content/115887a4-a1e3-4c51-85ec-00bd0d1b150a?syn-25a6b1a6=1",
-   "ts": 1796706029,
-   "hora": "08/12 05:00 UTC"
+   "titulo": "Melrose in talks over £8.8bn private equity takeover",
+   "link": "https://www.ft.com/content/8ad731f6-69cb-4303-882f-8212c6bd884a?syn-25a6b1a6=1",
+   "ts": 1796820353,
+   "hora": "09/12 12:45 UTC"
+  },
+  {
+   "fuente": "FT",
+   "titulo": "Lagarde says digital euro will be ‘much better’ than stablecoins",
+   "link": "https://www.ft.com/content/186d74f5-6985-482a-9954-26703723ea21?syn-25a6b1a6=1",
+   "ts": 1796813625,
+   "hora": "09/12 10:53 UTC"
+  },
+  {
+   "fuente": "FT",
+   "titulo": "Hong Kong passes ‘game-changing’ tax cuts for asset managers",
+   "link": "https://www.ft.com/content/dc396c66-984d-45df-a325-ece36195aad9?syn-25a6b1a6=1",
+   "ts": 1796811264,
+   "hora": "09/12 10:14 UTC"
+  },
+  {
+   "fuente": "FT",
+   "titulo": "Does the Federal Reserve need a bigger balance sheet?",
+   "link": "https://www.ft.com/content/933374cc-c765-4413-85d4-3b54b65d9069?syn-25a6b1a6=1",
+   "ts": 1796797803,
+   "hora": "09/12 06:30 UTC"
+  },
+  {
+   "fuente": "FT",
+   "titulo": "Scotland’s oil and gas specialists turn to defence as North Sea dries up",
+   "link": "https://www.ft.com/content/465aa0ac-9fb2-4338-9742-a63be7515b94?syn-25a6b1a6=1",
+   "ts": 1796792424,
+   "hora": "09/12 05:00 UTC"
+  },
+  {
+   "fuente": "FT",
+   "titulo": "The shrinking UK stock market is doing its job",
+   "link": "https://www.ft.com/content/d6b2311a-aafb-4e6d-a596-407183ffa393",
+   "ts": 1796792413,
+   "hora": "09/12 05:00 UTC"
+  },
+  {
+   "fuente": "FT",
+   "titulo": "Trump media group’s $2.5bn bitcoin bet unravels as crypto prices plummet",
+   "link": "https://www.ft.com/content/16d2bb74-57a5-4391-8149-ed98c8385c58?syn-25a6b1a6=1",
+   "ts": 1796792413,
+   "hora": "09/12 05:00 UTC"
+  },
+  {
+   "fuente": "FT",
+   "titulo": "Polymarket’s $1bn fundraise hits snag as investors balk at association with Trump",
+   "link": "https://www.ft.com/content/c3d005d6-d140-4d17-80f8-954af1337234?syn-25a6b1a6=1",
+   "ts": 1796792406,
+   "hora": "09/12 05:00 UTC"
+  },
+  {
+   "fuente": "FT",
+   "titulo": "Surging dollar hits lucrative carry trades",
+   "link": "https://www.ft.com/content/b86fb1a2-f147-4a71-8da1-8376b93f8bc5?syn-25a6b1a6=1",
+   "ts": 1796788802,
+   "hora": "09/12 04:00 UTC"
   }
  ],
  "mercados": [
   {
    "nombre": "DXY",
    "ticker": "DX-Y.NYB",
-   "precio": 104.732,
-   "var_1d": 0.09,
-   "var_semana": 0.69
+   "precio": 104.61,
+   "var_1d": -0.12,
+   "var_semana": 0.21
   },
   {
    "nombre": "Bono 10 años EE.UU.",
    "ticker": "^TNX",
-   "precio": 5.004,
-   "var_1d": 0.0,
-   "var_semana": 2.04
+   "precio": 4.937,
+   "var_1d": -1.34,
+   "var_semana": 1.84
   },
   {
    "nombre": "S&P 500 (fut.)",
    "ticker": "ES=F",
-   "precio": 7251.75,
-   "var_1d": 0.28,
-   "var_semana": -0.77
+   "precio": 7276.5,
+   "var_1d": 0.21,
+   "var_semana": -1.01
   },
   {
    "nombre": "Nasdaq 100 (fut.)",
    "ticker": "NQ=F",
-   "precio": 26677.75,
-   "var_1d": 0.71,
-   "var_semana": -0.33
+   "precio": 26936.0,
+   "var_1d": 0.83,
+   "var_semana": -0.61
   },
   {
    "nombre": "VIX",
    "ticker": "^VIX",
-   "precio": 21.83,
-   "var_1d": -6.15,
-   "var_semana": -22.83
+   "precio": 20.77,
+   "var_1d": -4.86,
+   "var_semana": -22.5
   },
   {
    "nombre": "Bitcoin",
    "ticker": "BTC-USD",
-   "precio": 47454.0508,
-   "var_1d": 0.11,
-   "var_semana": -20.86
+   "precio": 50164.0312,
+   "var_1d": 6.06,
+   "var_semana": -15.74
   },
   {
    "nombre": "Ethereum",
    "ticker": "ETH-USD",
-   "precio": 1433.72,
-   "var_1d": -0.58,
-   "var_semana": -13.35
+   "precio": 1506.0601,
+   "var_1d": 5.41,
+   "var_semana": -9.44
   },
   {
    "nombre": "Oro",
    "ticker": "GC=F",
-   "precio": 3780.0,
-   "var_1d": -0.13,
-   "var_semana": 3.86
+   "precio": 3853.6001,
+   "var_1d": 1.49,
+   "var_semana": 5.12
   },
   {
    "nombre": "Petróleo WTI",
    "ticker": "CL=F",
-   "precio": 82.35,
-   "var_1d": 0.93,
-   "var_semana": -0.88
+   "precio": 82.32,
+   "var_1d": 0.04,
+   "var_semana": -0.1
   },
   {
    "nombre": "EUR/USD",
    "ticker": "EURUSD=X",
-   "precio": 1.0867,
-   "var_1d": 0.42,
-   "var_semana": -0.87
+   "precio": 1.0894,
+   "var_1d": 0.21,
+   "var_semana": -0.69
   },
   {
    "nombre": "USD/JPY",
    "ticker": "JPY=X",
-   "precio": 160.741,
-   "var_1d": 0.0,
-   "var_semana": 0.93
+   "precio": 161.107,
+   "var_1d": 0.48,
+   "var_semana": 1.19
   }
  ],
  "analisis": {
-  "titular": "Mañana es el FOMC (16:00 Montevideo): el consenso apunta a suba de 25 pb a 4.25%, con el 10 años en 5.00% y el mercado atento a proyecciones y tono de Powell.",
-  "resumen": "Hoy es día de espera antes del FOMC de mañana. Las acciones cortaron una racha de tres caídas (Dow +0.63%) y los futuros del Nasdaq suben 0.71%, mientras el VIX baja a 21.83. El rendimiento del 10 años está clavado en 5.004%, con +2.04% en la semana, y el dólar sube leve. Bitcoin sigue golpeado (-20.9% semanal) y no acompaña el rebote de las tecnológicas.",
+  "titular": "El Fed subió tasas a 4.25% y proyecta hasta tres subas más el año que viene; mañana el CPI (10:30) puede confirmar o desarmar ese camino.",
+  "resumen": "Según los titulares, el FOMC ya publicó decisión, proyecciones y statement (19:00 UTC). La mediana apunta a dos subas en 2026-27, con titulares que hablan de hasta tres. Wall Street cerró plano tras una rueda cortada, con el Nasdaq golpeado por comentarios duros de Warsh. Después del cierre, Broadcom reportó fuerte, con guía sólida y ventas de chips de IA +245%. El 10 años está en 4.94%, pegado al 5%, y el USD/JPY en 161 con el dólar fuerte complicando los carry trades. El Bitcoin rebota +6% en el día pero sigue -15.7% en la semana.",
   "sesgo": "mixto",
   "mueve_mercado": [
    {
-    "tema": "FOMC de mañana: decisión, proyecciones (dot plot), comunicado y conferencia",
+    "tema": "Decisión y proyecciones del FOMC (Fed sube a 4.25%, sendero de más subas)",
     "puntaje": 5,
-    "por_que": "El consenso es una suba a 4.25% desde 4.00%, con el 10 años en 5%. Lo que define el movimiento es la guía: si hay más subas en las proyecciones o un tono duro. Hoy se posiciona, mañana se mueve.",
-    "activos": "Hoy: volatilidad contenida y posicionamiento. Tono duro: DXY y rendimientos al alza, Nasdaq y BTC a la baja. Tono más suave: lo inverso."
+    "por_que": "Es un giro restrictivo con más subas a la vista, y el mercado todavía lo está digiriendo. Los titulares dicen 'dos' y 'hasta tres' subas, así que el sendero exacto no queda claro con lo que me pasaste.",
+    "activos": "Sostiene al DXY y los rendimientos altos (10 años cerca de 5%). Es un viento en contra para el Nasdaq de larga duración y para Bitcoin."
    },
    {
-    "tema": "Rendimiento del 10 años en 5.00%",
+    "tema": "CPI de EE.UU. (mañana 10:30)",
+    "puntaje": 5,
+    "por_que": "Con el Fed en modo suba, el dato decide si el sendero de tasas se acelera o se frena. El 10 años está a un paso del 5%.",
+    "activos": "Dato caliente: DXY y 10 años arriba, Nasdaq y BTC abajo. Dato frío: lo contrario."
+   },
+   {
+    "tema": "Comentarios duros de Warsh y reacción del Nasdaq",
     "puntaje": 4,
-    "por_que": "Es un nivel psicológico y subió 2% en la semana. Una ruptura al alza presionaría a las tecnológicas de larga duración y a cripto.",
-    "activos": "Sobre 5.05-5.10%: presión sobre Nasdaq y BTC, apoyo al dólar. Por debajo de 4.95%: alivio de riesgo."
+    "por_que": "El Nasdaq cayó durante la rueda por esos comentarios y software lideró las bajas. Microsoft tuvo su peor día desde febrero. No tengo el detalle de lo que dijo.",
+    "activos": "Presión sobre tecnología y software. Los futuros del Nasdaq (+0.83%) rebotan igual."
    },
    {
-    "tema": "Bessent habla hoy 11:30 (Montevideo)",
+    "tema": "Broadcom, Micron y Nvidia (IA)",
     "puntaje": 3,
-    "por_que": "Sus comentarios sobre presión económica a Irán, el déficit o las emisiones del Tesoro pueden mover rendimientos y petróleo antes del FOMC.",
-    "activos": "Petróleo (WTI 82.35), 10 años y DXY."
+    "por_que": "Broadcom superó estimaciones con guía fuerte tras el cierre, Micron subió más de 11% y Nvidia +2% a la espera de su 10-Q. Es soporte para el Nasdaq y contrapeso al tono del Fed.",
+    "activos": "Nasdaq (NQ) con sesgo a sostenerse. El semis puede liderar."
    },
    {
-    "tema": "Irán y energía",
+    "tema": "Dólar fuerte y USD/JPY en 161",
     "puntaje": 3,
-    "por_que": "Bessent dijo que Irán está 'en depresión' ante la presión económica de EE.UU., y el FT anticipa diésel caro en 2027. El WTI en 82 alimenta el temor a una inflación persistente.",
-    "activos": "Petróleo al alza refuerza el sesgo restrictivo de la Fed: positivo para el dólar, negativo para bonos y Nasdaq."
+    "por_que": "El FT habla de un dólar en alza golpeando los carry trades. El USD/JPY sube 1.19% en la semana y está en niveles extremos.",
+    "activos": "Riesgo de movimientos bruscos en yen. Un desarme de carry sería negativo para activos de riesgo, Bitcoin incluido."
    },
    {
-    "tema": "Nvidia: 10-Q pendiente y presión previa",
+    "tema": "Bitcoin: rebote en un mercado débil",
     "puntaje": 3,
-    "por_que": "El FT dice que el rebote se desinfló con Nvidia cayendo, y se espera su presentación trimestral. Además, hay casos del DOJ por contrabando de chips a China. Pesa mucho en el Nasdaq.",
-    "activos": "Nasdaq 100 (NQ)."
+    "por_que": "BTC +6% en el día pero -15.7% en la semana, en 50.164. El FT cuenta que la apuesta de $2.5bn en bitcoin del grupo de medios de Trump 'se deshace' con la caída. Faltó CoinDesk, así que hay poco color específico de cripto.",
+    "activos": "Rebote frágil: sensible al CPI y a los rendimientos."
    },
    {
-    "tema": "Posible cierre de gobierno (shutdown) en días",
+    "tema": "Deterioro de crédito y consumidor",
     "puntaje": 2,
-    "por_que": "El Congreso corre para evitarlo. Si se acerca el plazo sin acuerdo, suma incertidumbre, pero hoy está en segundo plano frente al FOMC.",
-    "activos": "Leve impacto en bonos y dólar si se agrava."
+    "por_que": "Gundlach advierte 'señales clásicas de deterioro crediticio' y MarketWatch señala que los bancos alertan sobre el consumidor. Las ventas de casas cayeron casi 15% en noviembre. Es un riesgo de fondo, no un catalizador de hoy.",
+    "activos": "Si se acelera, favorece bonos (menor rendimiento) y castiga acciones cíclicas."
    },
    {
-    "tema": "Bitcoin débil (-20.9% en la semana)",
-    "puntaje": 3,
-    "por_que": "Cae mucho más que las acciones y no sigue el rebote del Nasdaq. Hay desacople negativo, sin catalizador cripto claro en las noticias (CoinDesk falló).",
-    "activos": "BTC en 47.4K: sensible a un tono duro de la Fed."
+    "tema": "Oro +1.49% (3,853) y +5.12% en la semana",
+    "puntaje": 2,
+    "por_que": "Sube pese al dólar y los rendimientos altos, lo que sugiere demanda defensiva.",
+    "activos": "Termómetro de cobertura. No es el centro del día para tu portafolio."
    }
   ],
   "datos_clave": [
    {
-    "evento": "Discurso de Bessent (Tesoro)",
-    "cuando": "Hoy 11:30",
-    "consenso": "—",
-    "previo": "—",
-    "espera_mercado": "Sin consenso numérico; se buscan pistas sobre emisión de deuda, aranceles e Irán.",
-    "sorpresa_alza": "Mensaje que sume presión inflacionaria o más emisión de deuda larga (rendimientos al alza).",
-    "sorpresa_baja": "Señales de menor emisión, recompras o foco en bajar el costo de financiamiento.",
+    "evento": "CPI m/m (EE.UU.)",
+    "cuando": "Mañana 10:30",
+    "consenso": "-0.1%",
+    "previo": "0.4%",
+    "espera_mercado": "Una baja del nivel de precios en el mes, tras el 0.4% previo.",
+    "sorpresa_alza": "0.0% o más (0.1%+ sería fuerte)",
+    "sorpresa_baja": "-0.3% o menos",
     "reaccion": {
-     "dolar": "Con comentarios duros o de más emisión, DXY sube; con tono conciliador, cede.",
-     "bonos": "Más emisión: 10 años por encima de 5.00%. Menos emisión: baja hacia 4.95%.",
-     "nasdaq": "Presión si el 10 años rompe 5%; alivio si baja.",
-     "bitcoin": "Sigue al rendimiento y al dólar; con mercado cauteloso, reacción limitada."
+     "dolar": "Alza: DXY sube y el USD/JPY va a nuevos máximos. Baja: DXY cede.",
+     "bonos": "Alza: 10 años rompe el 5%. Baja: rendimiento cae, con bajada fuerte desde 4.94%.",
+     "nasdaq": "Alza: caída, con software y tecnología largos más golpeados. Baja: rally.",
+     "bitcoin": "Alza: pierde el rebote y vuelve a la baja. Baja: extiende el rebote."
     }
    },
    {
-    "evento": "Discurso de Lagarde (BCE)",
-    "cuando": "Mañana 06:10",
-    "consenso": "—",
-    "previo": "—",
-    "espera_mercado": "Sin consenso; se mira si da pistas de política del BCE antes del FOMC.",
-    "sorpresa_alza": "Tono duro del BCE (más restricción): apoya al euro.",
-    "sorpresa_baja": "Tono suave o preocupación por el crecimiento: debilita al euro.",
+    "evento": "Core CPI m/m (EE.UU.)",
+    "cuando": "Mañana 10:30",
+    "consenso": "0.2%",
+    "previo": "0.3%",
+    "espera_mercado": "Leve desaceleración de la inflación subyacente. Es la lectura que más mira el Fed.",
+    "sorpresa_alza": "0.3% o más",
+    "sorpresa_baja": "0.1% o menos",
     "reaccion": {
-     "dolar": "Tono duro: EUR/USD (1.0867) sube y DXY cede. Tono suave: DXY sube.",
-     "bonos": "Impacto limitado en el 10 años de EE.UU.; algo de contagio vía bunds.",
-     "nasdaq": "Efecto menor.",
-     "bitcoin": "Efecto menor."
+     "dolar": "Alza: DXY firme, el mercado asume que el Fed cumple las tres subas. Baja: DXY retrocede.",
+     "bonos": "Alza: rendimientos arriba, 10 años presiona el 5%. Baja: compra de bonos y rendimiento a la baja.",
+     "nasdaq": "Alza: venta, sobre todo en crecimiento y software. Baja: suba, con semis liderando.",
+     "bitcoin": "Alza: presión bajista. Baja: rebote extendido."
     }
    },
    {
-    "evento": "Tasa de fondos federales (Fed)",
-    "cuando": "Mañana 16:00",
-    "consenso": "4.25%",
-    "previo": "4.00%",
-    "espera_mercado": "Suba de 25 pb, ya descontada en gran medida.",
-    "sorpresa_alza": "Suba de 50 pb (4.50%): shock restrictivo.",
-    "sorpresa_baja": "Pausa en 4.00%: sorpresa dovish, aunque habría que ver si el mercado la lee como falta de credibilidad.",
+    "evento": "CPI y/y (EE.UU.)",
+    "cuando": "Mañana 10:30",
+    "consenso": "3.7%",
+    "previo": "3.7%",
+    "espera_mercado": "Inflación general estable en 3.7%.",
+    "sorpresa_alza": "3.8% o más",
+    "sorpresa_baja": "3.6% o menos",
     "reaccion": {
-     "dolar": "50 pb: DXY sube con fuerza. Pausa: DXY cae, con riesgo de reversión según el mensaje.",
-     "bonos": "50 pb: tramo corto sube más; el 10 años puede perforar 5.05-5.10%. Pausa: rendimientos bajan.",
-     "nasdaq": "50 pb: caída marcada. Pausa: rebote, que dependerá del comunicado.",
-     "bitcoin": "50 pb: presión bajista sobre 47K. Pausa: rebote fuerte."
+     "dolar": "Alza: DXY sube. Baja: DXY baja.",
+     "bonos": "Alza: rendimiento sube. Baja: rendimiento baja.",
+     "nasdaq": "Alza: negativo. Baja: positivo.",
+     "bitcoin": "Alza: negativo. Baja: positivo."
     }
    },
    {
-    "evento": "Proyecciones económicas FOMC (dot plot)",
-    "cuando": "Mañana 16:00",
-    "consenso": "—",
-    "previo": "—",
-    "espera_mercado": "Sin consenso en los datos que me pasaste; se mira la trayectoria de tasas, inflación y crecimiento.",
-    "sorpresa_alza": "Dots que muestren más subas o una tasa terminal más alta; inflación proyectada al alza.",
-    "sorpresa_baja": "Dots que indiquen fin del ciclo o recortes más cerca; inflación proyectada a la baja.",
+    "evento": "Core CPI y/y (EE.UU.)",
+    "cuando": "Mañana 10:30",
+    "consenso": "2.9%",
+    "previo": "2.6%",
+    "espera_mercado": "Aceleración anual de 0.3 puntos, aunque el m/m esperado baja. Puede reflejar un efecto base, pero el consenso es raro.",
+    "sorpresa_alza": "3.0% o más",
+    "sorpresa_baja": "2.8% o menos",
     "reaccion": {
-     "dolar": "Más duro: DXY sube. Más blando: DXY cae.",
-     "bonos": "Más duro: 10 años sobre 5.05%. Más blando: baja hacia 4.90%.",
-     "nasdaq": "Más duro: Nasdaq cae. Más blando: Nasdaq rebota.",
-     "bitcoin": "Más duro: BTC prueba mínimos recientes. Más blando: rebote."
-    }
-   },
-   {
-    "evento": "Comunicado FOMC",
-    "cuando": "Mañana 16:00",
-    "consenso": "—",
-    "previo": "—",
-    "espera_mercado": "Se mira cualquier cambio de lenguaje sobre futuras subas y la evolución de la inflación.",
-    "sorpresa_alza": "Lenguaje que abra la puerta a más subas o mencione riesgos inflacionarios persistentes.",
-    "sorpresa_baja": "Lenguaje que sugiera pausa o 'cerca del fin del ciclo'.",
-    "reaccion": {
-     "dolar": "Duro: DXY sube. Blando: baja.",
-     "bonos": "Duro: rendimientos suben. Blando: bajan.",
-     "nasdaq": "Duro: baja. Blando: sube.",
-     "bitcoin": "Mismo patrón, con más amplitud."
-    }
-   },
-   {
-    "evento": "Conferencia de prensa de la Fed",
-    "cuando": "Mañana 16:30",
-    "consenso": "—",
-    "previo": "—",
-    "espera_mercado": "Suele definir el cierre de la jornada: se espera claridad sobre la guía.",
-    "sorpresa_alza": "Powell enfatiza que no descarta más subas o que la inflación es persistente.",
-    "sorpresa_baja": "Powell sugiere que el ciclo está cerca del final o que hay datos que justifican pausa.",
-    "reaccion": {
-     "dolar": "Puede revertir el movimiento del comunicado en cualquier dirección.",
-     "bonos": "Alta volatilidad en el 10 años alrededor de 5%.",
-     "nasdaq": "Pueden darse giros bruscos intradía.",
-     "bitcoin": "Volatilidad alta; sigue a la liquidez y al dólar."
+     "dolar": "Alza: DXY sube. Baja: DXY cae.",
+     "bonos": "Alza: 10 años pasa el 5%. Baja: rendimiento cede.",
+     "nasdaq": "Alza: venta. Baja: alivio.",
+     "bitcoin": "Alza: baja. Baja: suba."
     }
    }
   ],
   "ruido": [
-   "Lululemon sale del calzado y recorta pronóstico: caso corporativo, sin efecto macro.",
-   "Consejos de inversión (IRA, hipoteca, ETFs de Vanguard, 'hobbymaxxing', pied-à-terre): contenido de servicio, no mueve nada.",
-   "Dividendos de Qnity y MAA: irrelevantes para operar índices o macro.",
-   "Cierres de bolsas de México, Canadá, Colombia y Rusia: movimientos menores sin conexión con tus activos.",
-   "Steven Cheung deja la Casa Blanca: cambio político menor.",
-   "Volkswagen y BlackRock (crédito privado): sectoriales, sin efecto en el día.",
-   "Tesla/SpaceX, SEC por esquemas 'pump and dump' en China: ruido idiosincrático.",
-   "Reglas de 401(k) con activos alternativos: tema estructural de largo plazo.",
-   "Prohibición de trading de acciones para congresistas, Citi, Oracle: sin impacto de mercado inmediato.",
-   "Microsoft y Anthropic hablando de IA y criptografía: narrativa, no catalizador de corto plazo."
+   "Lagarde (06:10): ya pasó y los titulares sobre euro digital vs stablecoins no mueven nada para tu operativa.",
+   "Notas de finanzas personales (herencias, IRA, Social Security, hipotecas): consejos para lectores, cero impacto.",
+   "Hargreaves Lansdown (ciberataque), Apollo (sucesión de CEO), Melrose, Cinven, Polymarket: corporativo o privado, sin impacto macro.",
+   "Rivian, Anthropic, OpenAI, Petco, Target, Lowe's, Fortinet, Transocean, Hennessy: empresas individuales sin efecto en índices.",
+   "Rubio (Venezuela, ONU), Suprema Corte (privacidad), carbón, COVID, autos canadienses: política o temas sociales sin impacto de mercado hoy.",
+   "Notas de predicciones 2027 (Alphabet, dividendos, HSBC, Amazon vs S&P): contenido editorial.",
+   "Shell/refinería de Luisiana: sectorial, el WTI casi no se mueve (+0.04%).",
+   "Shutdown en el Congreso: seguirlo, pero sin urgencia hoy."
   ],
-  "limitaciones": "Falló CoinDesk (error 429), así que hay poca cobertura específica de cripto. El calendario muestra solo eventos de la Fed, Bessent y Lagarde; no hay datos macro de EE.UU. (inflación, empleo) ni consenso para las proyecciones, el comunicado ni la conferencia. Una noticia habla de 'subas de tasas', coherente con el consenso de 4.25%, pero no tengo el detalle de probabilidades implícitas (por ejemplo, la chance de 50 pb), así que el escenario de 50 pb es hipotético. Los umbrales de rendimiento (5.05%, 4.95%) son referencias técnicas mías sobre el precio actual, no datos provistos."
+  "limitaciones": "Falló CoinDesk (429), así que hay poco color específico de cripto. Hay un desfase temporal: el calendario marca el FOMC como 'Hoy 16:00-16:30', pero las noticias (hasta 21:26 UTC del 09/12) ya lo muestran publicado, así que lo traté como ya ocurrido. No tengo el texto del statement, la mediana de tasas ni la conferencia de prensa; los titulares dicen 'dos subas' y 'hasta tres' y no pude conciliarlos. Los datos del CPI son dudosos: el consenso de CPI m/m -0.1% convive con CPI y/y 3.7% estable, y el core y/y esperado salta de 2.6% a 2.9% mientras el core m/m baja de 0.3% a 0.2%. Verificá consensos y fechas en una fuente primaria antes de operar. Las sorpresas están definidas respecto a esos consensos."
  },
  "fallos": [
   "Noticias CoinDesk: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/"
  ],
- "fecha": "08/12/2026",
- "generado": "08/12/2026 19:00"
+ "fecha": "09/12/2026",
+ "generado": "09/12/2026 18:40"
 }

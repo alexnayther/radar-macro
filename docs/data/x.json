@@ -1,81 +1,85 @@
 {
  "x": {
   "ventana_horas": 24,
-  "generado": "2026-12-08T21:51:45.626444+00:00",
-  "publicaciones_leidas": 73,
-  "telegram": 72,
-  "blogs": 1,
+  "generado": "2026-12-09T21:28:38.653784+00:00",
+  "publicaciones_leidas": 82,
+  "telegram": 75,
+  "blogs": 7,
   "resumen": {
-   "titular": "Pánico cuántico/IA sobre la criptografía de Bitcoin con BTC golpeado (~46-47k según los montos on-chain), y mañana FOMC donde el mercado descuenta una suba de tasas.",
+   "titular": "La Fed subió tasas 25 bps con proyección de 2-3 subas más en 2027, pero BTC rebotó de ~$41K a más de $51K tras un desplome de ~32% por miedo a cripto/IA/quantum.",
    "sentimiento": "mixto",
    "temas": [
     {
-     "titulo": "Susto cuántico/IA: ¿se puede romper la criptografía de Bitcoin?",
-     "resumen": "Cointelegraph, citando al NYT, dice que modelos de Anthropic y OpenAI encontraron una debilidad en la criptografía de curva elíptica y que eso alarmó a la NSA (una sola fuente, sin confirmación independiente en el material). En respuesta, devs de Bitcoin propusieron un nuevo tipo de output con firmas SHRINCS, y Adam Back habla de un Taproot v2 en 2028, opt-in. Back también bajó el tono: la lista CNSA 1.0 es de hace más de diez años y el mercado la reinterpretó, y romper las claves requeriría una memoria absurda. Ethereum Foundation puso la seguridad post-cuántica y post-IA como prioridad (Hegotá, Q1 2027), Anthropic prohibió usar Claude para romper criptografía y Microsoft pide legislación al Congreso. Armstrong y Cathie Wood salieron a decir que Bitcoin responde a tiempo.",
+     "titulo": "Fed hawkish: suba de 25 bps y más subas en 2027",
+     "resumen": "La Fed subió la tasa 25 bps a 4,00%-4,25% con voto 12-0. 17 de 18 funcionarios esperan más subas en 2027 (mediana +50 bps), proyectan inflación PCE de 3,7% y subieron el PIB 2026 de 2,3% a 2,9%. Warsh dice que la inflación está 'demasiado alta'. Trump respondió que la Fed 'está haciendo todo lo posible para matar' la economía y pidió bajar tasas. El dot plot fue más hawkish de lo esperado según Timiraos (WSJ).",
      "tipo": "mixto",
      "relevancia": 5,
-     "impacto": "Narrativa bajista de corto plazo para BTC (y ETH, que comparte la criptografía), con riesgo de más movimientos de coins a wallets nuevas. Si se confirma una debilidad real, el impacto sería estructural; por ahora son propuestas a futuro (2027-2028), no una vulnerabilidad explotada.",
-     "fuentes": [
-      "Cointelegraph",
-      "WuBlockchain",
-      "WatcherGuru"
-     ]
-    },
-    {
-     "titulo": "Macro: FOMC mañana con suba de tasas casi descontada",
-     "resumen": "WatcherGuru informa 97% de probabilidad de una suba de 25 pb en el FOMC de mañana (dato de mercado, una sola fuente en este lote). Mike Wilson (Morgan Stanley) opina que noviembre marcó el inicio de un nuevo mercado alcista. China registró un superávit comercial de USD 117.500 M en noviembre, por debajo de lo esperado. Según el Tesoro de EE.UU., Trump y Xi coinciden en que Irán no debe tener armas nucleares y en que el Estrecho de Ormuz siga abierto.",
-     "tipo": "mixto",
-     "relevancia": 5,
-     "impacto": "Una suba ya descontada pesa menos que el tono de Powell: si suena más duro, presión sobre BTC, alts y bolsa y fortaleza del dólar. Lo de Ormuz baja algo el riesgo geopolítico/petróleo. La visión de Wilson es opinión.",
+     "impacto": "Presión bajista para BTC, alts y bolsa por tasas más altas por más tiempo; dólar con sesgo alcista. Ojo con el choque Trump-Fed como fuente de volatilidad. BTC igual subió tras el anuncio, así que parte del golpe parece ya descontado (observación, no confirmado como causa).",
      "fuentes": [
       "WatcherGuru",
-      "Cointelegraph"
+      "Cointelegraph",
+      "WuBlockchain"
      ]
     },
     {
-     "titulo": "Flujos y posicionamiento en BTC: ventas fuertes, pero compradores en la caída",
-     "resumen": "Hechos: los ETF de BTC tuvieron entradas de +USD 213,9 M el 7/12 y +USD 242,8 M el 8/12, pero acumulan -USD 1.040 M en 7 días. Las tenencias de BlackRock en ETF de BTC y ETH cayeron USD 11.690 M en lo que va de diciembre, la realized cap bajó 3,8% en 30 días (la mayor caída desde FTX, según CryptoQuant) y las reservas de BTC de usuarios en Binance bajaron 1,89%. Del lado comprador: una wallet nueva retiró 2.000 BTC de Binance, Twenty One Capital sumó BTC y un trader acumula tras haber vendido antes. Ionic Digital vendió todo su BTC (2.991) a ~USD 58.446 y sale de la minería. Hubo muchos movimientos grandes hacia y desde Coinbase sin dirección clara, y se acuñaron USD 500 M de USDC.",
+     "titulo": "Capitulación de BTC y rebote sobre $50K",
+     "resumen": "Según Binance Research, BTC cayó ~32% hasta ~$40.800 entre el 1 y el 5 de diciembre. Checkmatey reporta la mayor pérdida realizada on-chain de la historia (más de USD 4.000M en un día). Hoy BTC recuperó $50K, $51K (+7,3% en el día) y los USD 1 billón de capitalización. Hayes opina que el piso fue $41K; el análisis de Checkmatey es de fondo y no confirma un piso.",
+     "tipo": "mixto",
+     "relevancia": 5,
+     "impacto": "BTC: rebote fuerte pero tras una capitulación histórica; la zona $50-52K es clave. Hay un short 40x de Aguila Trades con liquidación en $52.004, que podría generar un squeeze si BTC sube más (hecho on-chain, un solo trader).",
+     "fuentes": [
+      "WatcherGuru",
+      "Cointelegraph",
+      "WuBlockchain",
+      "Checkmatey",
+      "Lookonchain"
+     ]
+    },
+    {
+     "titulo": "Miedo cripto/quantum e IA: el motor de la caída",
+     "resumen": "El selloff se atribuye a temores de que IA y computación cuántica rompan la criptografía. Binance Research dice que no hay evidencia de que secp256k1 o RSA-2048 hayan sido rotos, y que hoy harían falta unos 420 veces más qubits que el mayor equipo existente; 35,4% del suministro de BTC tiene claves públicas expuestas. Google Quantum AI estima un ataque teórico, y Cointelegraph aclara que hoy ninguna tecnología puede ejecutarlo. Anthropic prohibió usar Claude para romper criptografía. La Ethereum Foundation entró en 'war mode' post-quantum, con la actualización Hegotá apuntada a Q1 2027. Phong Le (Strategy) dice que un consenso en BTC podría lograrse en semanas, pero la migración completa llevaría hasta al menos fines del Q2 2027. Musk dice que hay tiempo.",
+     "tipo": "mixto",
+     "relevancia": 4,
+     "impacto": "Es un riesgo de narrativa más que un riesgo técnico inmediato. Si se calma, favorece BTC; nuevas noticias de quantum pueden reactivar ventas. ETH podría beneficiarse de su hoja de ruta más concreta.",
+     "fuentes": [
+      "WuBlockchain",
+      "Cointelegraph",
+      "Binance Research (vía WuBlockchain)",
+      "Checkmatey"
+     ]
+    },
+    {
+     "titulo": "Flujos on-chain y ETFs: ballenas comprando, pero también presión vendedora",
+     "resumen": "Los ETFs spot de BTC tuvieron entradas de USD 418M el 8/12 según Cointelegraph (Lookonchain reporta +USD 141,7M el 9/12), aunque en 7 días acumulan salidas de ~USD 612M. ETH, SOL y XRP tuvieron salidas. Whale Alert muestra grandes movimientos de BTC hacia Coinbase, Kraken y FalconX. Lookonchain destaca ballenas acumulando BTC y ETH. Del lado vendedor, los ingresos a Binance están en máximo de 2 años (más de 9.000 BTC diarios en promedio de 30 días, según CryptoQuant). Además, GameStop vendió sus 3.858 BTC por USD 328,7M y ya no tiene bitcoin, y las billeteras de Clifton Collins depositaron 3.000 BTC en Coinbase Prime, con 3.000 más en billeteras. El hacker de Binance sigue vendiendo ETH.",
      "tipo": "hecho",
      "relevancia": 4,
-     "impacto": "BTC: panorama de capitulación parcial con absorción de ballenas. Los ETF vuelven a tener entradas diarias, pero el balance semanal sigue negativo. Los mintings de USDC pueden ser pólvora para compras, aunque no es señal confirmada.",
+     "impacto": "Señales mixtas para BTC: compradores grandes y entradas a ETFs contra oferta potencial de GameStop, Collins y las entradas a exchanges. Los depósitos a exchanges suelen preceder ventas, pero las transferencias de Whale Alert no indican por sí solas dirección. ETH, SOL y XRP con flujos más débiles.",
      "fuentes": [
+      "Cointelegraph",
+      "Lookonchain",
       "Whale Alert",
-      "Lookonchain",
-      "Cointelegraph",
       "WuBlockchain"
      ]
     },
     {
-     "titulo": "Regulación e infraestructura: más puertas institucionales",
-     "resumen": "WatcherGuru dice que EE.UU. finalizó la regla que permite cripto en planes 401(k); Cointelegraph, citando a Bloomberg, dice que el gobierno está \"por presentar\" la regla final, así que hay discrepancia en el estado exacto sobre un mercado de USD 15 billones. La SEC propone que los broker-dealers puedan custodiar cripto, el Banco de Inglaterra y la FCA aprobaron probar USDC y EURC para liquidar valores tokenizados, y Robinhood lanzó perps cripto 24/7. En contra: la Comisión Europea propone prohibir transacciones con KuCoin en el paquete de sanciones a Rusia (requiere unanimidad de la UE). Malaysia lanzó su política nacional blockchain 2026-2030.",
+     "titulo": "Regulación e infraestructura: Francia vs. privacidad y avance de la tokenización",
+     "resumen": "Un proyecto de ley en Francia (propuesta de legisladores, aún no aprobada) castigaría con hasta 5 años de cárcel y multa de €375.000 el uso de mixers y privacy coins, sin exigir vínculo con actividad criminal. Por otro lado, Cboe se asoció con Ondo Finance para explorar la tokenización de acciones y ETFs, Stripe amplió los pagos con stablecoins de 9 a 51 monedas, y la Fed habilitará pagos transfronterizos en FedNow desde el 4/1/2027. Ejecutivos de Kalshi, Polymarket y Coinbase testificarán el 14/12 ante el Concejo de Nueva York por prácticas de marketing en mercados de predicción.",
      "tipo": "hecho",
-     "relevancia": 4,
-     "impacto": "Positivo de mediano plazo para BTC/ETH y stablecoins por acceso institucional (401(k), custodia). Riesgo puntual para KuCoin y su token si avanza la sanción.",
+     "relevancia": 2,
+     "impacto": "Negativo para monedas de privacidad (XMR, ZEC) si el proyecto avanza, aunque es solo una propuesta. Positivo de fondo para stablecoins y tokenización (ONDO, ETH como infraestructura).",
      "fuentes": [
       "WatcherGuru",
-      "Cointelegraph",
-      "WuBlockchain"
-     ]
-    },
-    {
-     "titulo": "Alts: récord de Hyperliquid, posibles ventas en SOL y delistings",
-     "resumen": "Hyperliquid marcó ingresos semanales récord de USD 32,8 M (+84% semanal, según DefiLlama) y hay wallets nuevas y Arthur Hayes retirando HYPE de exchanges. En Solana, Forward Industries depositó 636.000 SOL (USD 38,65 M) en FalconX y una ballena mandó ~959.000 SOL a varios exchanges: es presión potencial de venta, pero Lookonchain solo lo plantea como pregunta, no confirmado. Tether anunció una inversión estratégica en Ethena, y ETH tuvo salidas en ETF (-USD 33,6 M el 7/12) aunque una ballena acumula. Binance deslistará GLMR, GNS, HEI y MOVR el 22/12.",
-     "tipo": "mixto",
-     "relevancia": 3,
-     "impacto": "HYPE con fuerza relativa; SOL con riesgo de oferta si esos depósitos se venden; los cuatro tokens deslistados, bajistas; ENA/ecosistema Ethena con viento a favor por Tether.",
-     "fuentes": [
       "WuBlockchain",
-      "Lookonchain",
       "Cointelegraph"
      ]
     }
    ],
    "alertas": [
-    "FOMC mañana: el mercado descuenta ~97% de suba de 25 pb (probabilidad reportada por WatcherGuru, no es decisión oficial).",
-    "Binance deslista GLMR, GNS, HEI y MOVR el 22/12 a las 03:00 UTC (anuncio de Binance).",
-    "Bitkey (Block) confirmó una filtración de datos vía AfterShip: 8.708 emails expuestos, no se menciona robo de fondos.",
-    "Solo WatcherGuru reporta que el Departamento de Estado de EE.UU. cerró una herramienta de pagos tras un hackeo y que Principal Financial (proveedor de 401(k)) lleva casi una semana caído tras un incidente de seguridad: sin confirmación adicional.",
-    "La UE propone sancionar a KuCoin; aún no es ley y requiere unanimidad."
+    "La Fed subió tasas 25 bps a 4,00%-4,25% (12-0) y 17 de 18 funcionarios esperan más subas en 2027.",
+    "GameStop confirmó en su 10-Q que vendió 3.858 BTC y quedó sin bitcoin.",
+    "Corrió el rumor de ventas de Clifton Collins: 3.000 BTC ya depositados en Coinbase Prime y otros 3.000 en billeteras (dato on-chain de Lookonchain).",
+    "Short 40x de 500 BTC con liquidación en $52.004 (Aguila Trades, vía Lookonchain): posible squeeze si BTC sigue subiendo.",
+    "Audiencia en el Concejo de Nueva York el 14/12 con Kalshi, Polymarket, Coinbase y Gemini."
    ]
   }
  }
