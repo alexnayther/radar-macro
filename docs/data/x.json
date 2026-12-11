@@ -1,85 +1,87 @@
 {
  "x": {
   "ventana_horas": 24,
-  "generado": "2026-12-10T10:35:51.927455+00:00",
-  "publicaciones_leidas": 81,
-  "telegram": 74,
+  "generado": "2026-12-11T10:16:56.225905+00:00",
+  "publicaciones_leidas": 76,
+  "telegram": 69,
   "blogs": 7,
   "resumen": {
-   "titular": "La Fed subió tasas 25 pb y anticipa más subas en 2027, mientras BTC rebota arriba de los USD 50.000 después de una capitulación histórica.",
-   "sentimiento": "mixto",
+   "titular": "Sell-off fuerte: Wall Street pierde más de 2 billones de dólares (2 trillion), BTC cae por debajo de 50k y Trump le echa la culpa a la Fed.",
+   "sentimiento": "bajista",
    "temas": [
     {
-     "titulo": "Fed sube tasas y el mensaje es más duro de lo esperado",
-     "resumen": "La Fed subió 25 pb a 4,00%-4,25% con voto unánime 12-0. 17 de 18 funcionarios esperan más subas en 2027 (mediana: +50 pb), y proyectan PCE en 3,7% y PIB 2026 en 2,9%. Warsh dijo que la inflación está \"demasiado alta\" y que están listos para actuar. Trump respondió que la Fed está \"haciendo todo para matar\" la economía y pidió tasas más bajas. Aparte, las ventas de casas en EE.UU. cayeron al nivel más bajo desde 2010, según WatcherGuru.",
-     "tipo": "hecho",
+     "titulo": "Caída de la bolsa USA, BTC bajo 50k y Trump contra la Fed",
+     "resumen": "HECHO (WatcherGuru): se borraron más de US$2 billones (2 trillion) de la bolsa de EE.UU. hoy, US$1,5 billones solo en las primeras 3 horas. Trump (opinión suya) dice que la Fed provocó una pérdida de US$2,3 billones, que su política de tasas es «INSANE» y que «la Fed está matando al mercado». Checkmatey (analista, dato on-chain sin confirmar por otra fuente) dice que BTC cayó bajo US$50k con el mayor evento de pérdida realizada de la historia (más de US$4.000M en un día). Los montos de Whale Alert implican un BTC cerca de US$47.600, consistente con eso. Contexto macro: el IPC de noviembre dio 3,7% interanual (núcleo 2,9%) en línea con lo esperado, y los pedidos de desempleo fueron 193k contra 191k esperados. Trump también dijo que extenderá la tregua comercial con China. SBI tiene una pérdida no realizada de ~US$111M en Evernorth (tesorería XRP), señal de estrés en las empresas tesorería. Jim Cramer dice «buy the dip», que es opinión y poco más que color.",
+     "tipo": "mixto",
      "relevancia": 5,
-     "impacto": "Un dot plot más duro suele fortalecer el dólar y presionar a la bolsa, a BTC y a las alts. La tensión Trump-Fed agrega volatilidad. Falta ver cómo reacciona el mercado a esta guía, que es un riesgo para el rebote.",
+     "impacto": "Risk-off generalizado: presión bajista sobre BTC, ETH y alts, y sobre bolsa USA. La inflación en 3,7% sin sorpresa y la presión política sobre la Fed meten incertidumbre sobre tasas. La tregua con China es un posible alivio. Las fuentes no dicen nada sobre el dólar.",
      "fuentes": [
       "WatcherGuru",
+      "Cointelegraph",
+      "WuBlockchain",
+      "Checkmatey",
+      "Whale Alert"
+     ]
+    },
+    {
+     "titulo": "On-chain y flujos: ballenas, ETFs y stablecoins con señales cruzadas",
+     "resumen": "HECHOS on-chain (Whale Alert, Lookonchain): 163.000 ETH (US$235,7M) pasaron de una wallet desconocida a Binance. También se despertaron wallets dormidas hace ~11 años, con 87.293 ETH movidos (comprados a US$1,47) y una wallet de la ICO con 3.000 ETH que hizo una transferencia de prueba de 0,1 ETH. Hubo 74.240 ETH enviados al Beacon Depositor (staking) en dos transferencias de 37.120, y se emitieron US$750M en USDC en tres mints de 250M. Los datos de ETFs se contradicen: WuBlockchain y Cointelegraph reportan BTC -US$41M y ETH +US$19M (Wu lo fecha el 10/12 y Cointelegraph el 8/12), mientras Lookonchain reporta para el 10/12 BTC +US$340M y ETH casi plano. A 7 días ambos ETFs están en salidas netas (BTC -US$492M, ETH -US$197M, según Lookonchain).",
+     "tipo": "hecho",
+     "relevancia": 4,
+     "impacto": "Los 163k ETH a Binance pueden ser presión vendedora sobre ETH, pero no se sabe quién es ni qué va a hacer. Las ballenas dormidas se mueven sin motivo declarado. Los mints de USDC son liquidez potencial para comprar la caída. Los ETFs de BTC y ETH vienen con salidas en la semana, y el dato diario es inconsistente entre fuentes.",
+     "fuentes": [
+      "Whale Alert",
+      "Lookonchain",
       "WuBlockchain",
       "Cointelegraph"
      ]
     },
     {
-     "titulo": "BTC rebota tras una capitulación fuerte, con posicionamiento dividido",
-     "resumen": "Binance Research reporta que BTC cayó cerca de 32% hasta USD 40.800 entre el 1 y el 5 de diciembre. Ahora recuperó los USD 50.000-51.000 (+7,3% en el día, según WatcherGuru). Los ETF spot de BTC tuvieron entradas el 9/12 (USD 177 M según SoSoValue, USD 141,7 M según Lookonchain; las dos fuentes no coinciden), pero siguen con salidas de unos USD 612 M en 7 días. Los ETF de ETH tuvieron entradas mínimas y salen USD 183 M en la semana. Hay ballenas comprando (2.000 BTC retirados de FalconX a wallets nuevas y 1.250 BTC recibidos desde Galaxy), pero también shorts apalancados: un 40x sobre 500 BTC con liquidación en USD 52.004 y otro trader \"smart\" short desde USD 50.742. En su análisis on-chain, Checkmatey habla de la mayor pérdida realizada diaria de la historia (más de USD 4.000 M en un día), un dato de un solo analista que no vi confirmado por otra fuente.",
-     "tipo": "mixto",
-     "relevancia": 5,
-     "impacto": "BTC lateraliza entre USD 50.000 y 52.000. Un cierre arriba de USD 52.000 podría disparar liquidaciones de shorts, y perder los USD 50.000 reabre el riesgo de volver al piso. ETH está más débil en flujos.",
-     "fuentes": [
-      "WatcherGuru",
-      "Cointelegraph",
-      "WuBlockchain",
-      "Lookonchain",
-      "Checkmatey"
-     ]
-    },
-    {
-     "titulo": "Miedo cuántico y a la IA sobre la criptografía",
-     "resumen": "Investigadores de Google Quantum AI estiman que hasta 37 computadoras cuánticas en paralelo podrían recuperar claves privadas en 21 segundos, aunque hoy ninguna tecnología puede hacerlo. Binance Research dice que el 35,4% del suministro de BTC tiene claves públicas expuestas, pero que no hay evidencia de que se haya roto secp256k1. Para romperla harían falta menos de 500.000 qubits, unas 420 veces la capacidad de la mayor máquina actual. CZ opina que las divulgaciones opacas alimentan el pánico. Haseeb Qureshi (opinión) advierte que la IA podría romper criptografía que los matemáticos no lograron. Vitalik propone subir Ethereum a SHA3-384 como parte de cambios para 2027-2028. En paralelo, Axios reporta miles de hackeados por ciberataques con IA, y 17 estados de EE.UU. sufrieron ataques a sus sistemas de desempleo.",
+     "titulo": "Amenaza cuántica/IA: Ethereum acelera y Bitcoin debate cómo responder",
+     "resumen": "HECHOS: según Vitalik (reportado por WatcherGuru y WuBlockchain), los core devs de Ethereum acordaron sacar EIPs no críticos de la actualización H* para priorizar un upgrade post-cuántico. Coinbase espera que el 100% del BTC en su plataforma sea resistente a cuántica al 19/01/2027, Bybit apunta a migrar su plataforma a criptografía post-cuántica para fines de Q3 2027 y Aptos nombró CTO con foco en consenso post-cuántico. OPINIONES: Vitalik propone cambios mínimos para Bitcoin (nueva versión de Taproot y un opcode SHRINCS) y Adam Back advierte que apurarse puede introducir nuevas vulnerabilidades. Checkmatey (tesis de analista) dice que ya hay una migración temprana de monedas desde direcciones con clave pública expuesta.",
      "tipo": "mixto",
      "relevancia": 4,
-     "impacto": "Es la narrativa que explica la caída reciente de BTC. Mientras no haya evidencia de una ruptura, es un riesgo de sentimiento. Cualquier novedad concreta sobre claves expuestas movería BTC a la baja. ETH tiene un plan de endurecimiento más visible.",
+     "impacto": "Es un tema de narrativa de fondo, no un evento inminente. Suma un riesgo percibido para BTC (direcciones con clave expuesta) y a la vez una hoja de ruta clara para ETH. Las fuentes no vinculan la caída de hoy con este tema, ni explican por qué se mueven las ballenas dormidas, así que no hay que asumir causalidad.",
      "fuentes": [
-      "Cointelegraph",
-      "WuBlockchain",
       "WatcherGuru",
+      "WuBlockchain",
+      "Cointelegraph",
       "Checkmatey"
      ]
     },
     {
-     "titulo": "Oferta on-chain: hacker de Binance, Clifton Collins y Upbit",
-     "resumen": "Lookonchain reporta que el hacker de Binance vendió otros 12.626 ETH (unos USD 18,5 M) en 24 h y los pasa a USDT y luego a BTC vía THORChain, para lavarlos en WabiSabi CoinJoin. También que de los 6.000 BTC recuperados por Irlanda a Clifton Collins, ya se depositaron 3.000 BTC (unos USD 210 M) en Coinbase Prime y quedan otros 3.000 en las wallets. Un depósito no confirma que se venda. Upbit explicó que sus grandes transferencias de BTC (varias de 2.000 a 8.000 BTC en Whale Alert) fueron una migración interna a cold wallets, sin cambios en activos de usuarios. Una wallet vinculada a Braiins (568 BTC) se movió tras más de 15 años dormida.",
-     "tipo": "hecho",
+     "titulo": "Ciberataques y caídas operativas: riesgo en los rieles fiat y de custodia",
+     "resumen": "HECHOS: NBC reporta que un adversario extranjero vulneró dos redes del US Cyber Command (WatcherGuru y Cointelegraph), y el banco central de Nueva Zelanda bajó su web por precaución ante un posible exploit. Una caída del proveedor Finzly afecta transferencias bancarias y ACH desde el 8/12 en bancos y exchanges, potencialmente Coinbase, Kraken, Bullish, Paxos y Mercury (según el periodista Jason Mikula, confirmado por varias fuentes). Galaxy Research detectó una falla en versiones viejas de la app de Bitcoin de Ledger que pone en riesgo ~1.211 BTC en direcciones Taproot muy reutilizadas. SIN CONFIRMAR (una sola fuente, WatcherGuru): Nestlé habría sido hackeada con un pedido de rescate de US$80M en cripto, y habría un robo de datos de más de 100.000 personas en un ataque al FBI.",
+     "tipo": "mixto",
      "relevancia": 3,
-     "impacto": "Las ventas del hacker y los depósitos de Collins son presión vendedora potencial sobre ETH y BTC. Las transferencias de Upbit no son señal de venta. El resto de los movimientos \"unknown to unknown\" de Whale Alert no dice nada sobre intención.",
+     "impacto": "Posibles demoras en depósitos y retiros en USD en los exchanges afectados. Para holders de Ledger con Taproot, conviene revisar la versión de la app. En lo macro suma un clima de riesgo, sin impacto directo en precios que se pueda atribuir.",
      "fuentes": [
-      "Lookonchain",
-      "Whale Alert",
-      "WuBlockchain"
+      "WatcherGuru",
+      "Cointelegraph",
+      "WuBlockchain",
+      "Galaxy Research"
      ]
     },
     {
-     "titulo": "Estrés en la industria y novedades regulatorias",
-     "resumen": "Tether dice que sus reservas excedentes bajaron a poco más de USD 6.000 M desde unos USD 8.000 M a fines de septiembre, tras la caída del mercado. CoinDesk reporta (fuentes anónimas) que Amber Group busca comprador a una valuación muy por debajo de sus USD 1.000 M, y OP Labs habría despedido a la mitad del personal según un ingeniero afectado (un solo testimonio). Binance endurece la seguridad interna tras el hackeo de USD 6.300 M de octubre (Semafor) y enfrenta escrutinio regulatorio en Abu Dhabi. En regulación, legisladores franceses proponen hasta 5 años de cárcel por usar mixers o privacy coins (es solo un proyecto), Lagarde dice que las cuentas de euro digital tendrán un tope de unos €3.000, y Stripe amplía los pagos con stablecoins de 9 a 51 monedas.",
-     "tipo": "mixto",
+     "titulo": "Regulación e institucionalización: stablecoins bancarias, staking y tokenización",
+     "resumen": "HECHOS: el directorio de la FDIC aprobó la regla final de la GENIUS Act, que habilita a los bancos a emitir stablecoins a través de subsidiarias (WatcherGuru y Cointelegraph). Un juez de Washington dictaminó que el staking de Coinbase no es un valor, cerrando una disputa de 3,5 años, aunque el estado puede apelar en 20 días. Clear Street (~US$10 billones anuales procesados) usará Avalanche para liquidar operaciones en una futura plataforma de valores tokenizados afiliada a NYSE (solo Cointelegraph).",
+     "tipo": "hecho",
      "relevancia": 3,
-     "impacto": "Los despidos y ventas de empresas pesan en el sentimiento de alts e infraestructura (OP, L2). El proyecto francés afectaría a XMR y herramientas de privacidad. La noticia de Stripe es positiva para las stablecoins. El tope al euro digital es neutral para cripto.",
+     "impacto": "Es positivo para la adopción de stablecoins, el staking (ETH y otros PoS), Coinbase y AVAX en el mediano plazo. Es poco probable que contrarreste el sell-off de hoy.",
      "fuentes": [
-      "WuBlockchain",
       "WatcherGuru",
-      "Whale Alert",
-      "Cointelegraph"
+      "Cointelegraph",
+      "WuBlockchain"
      ]
     }
    ],
    "alertas": [
-    "Fed: suba de 25 pb a 4,00%-4,25% (12-0) y 17 de 18 funcionarios esperan más subas en 2027.",
-    "El hacker de Binance sigue vendiendo ETH (12.626 ETH en 24 h) y lava fondos vía THORChain y CoinJoin (Lookonchain).",
-    "Clifton Collins: 3.000 BTC ya depositados en Coinbase Prime y 3.000 BTC más en sus wallets.",
-    "Zona de liquidación de un short 40x sobre 500 BTC en USD 52.004, nivel clave para un posible squeeze.",
-    "La Cámara de EE.UU. aprobó extender el financiamiento del gobierno hasta el 19/03/2027 (344-74), pero el Senado se demora."
+    "Wall Street perdió más de US$2 billones (2 trillion) hoy, según WatcherGuru. Trump atribuye US$2,3 billones a la Fed.",
+    "BTC operaría por debajo de US$50k (Checkmatey; los montos de Whale Alert implican ~US$47.600). Checkmatey reporta más de US$4.000M de pérdidas realizadas en un día, un récord.",
+    "163.000 ETH (US$235,7M) fueron a Binance desde una wallet desconocida.",
+    "La caída de Finzly afecta transferencias bancarias y ACH desde el 8/12 y puede demorar depósitos y retiros fiat en Coinbase, Kraken y otros.",
+    "Vulnerabilidad en versiones viejas de la app de Bitcoin de Ledger: unas 52.000 direcciones Taproot, con 1.211 BTC en riesgo (Galaxy Research).",
+    "NBC reporta que el US Cyber Command fue vulnerado, y el banco central de Nueva Zelanda bajó su web por precaución."
    ]
   }
  }
