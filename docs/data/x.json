@@ -1,3 +1,81 @@
 {
- "x": null
+ "x": {
+  "ventana_horas": 24,
+  "generado": "2026-12-16T19:52:03.619510+00:00",
+  "publicaciones_leidas": 65,
+  "telegram": 65,
+  "blogs": 0,
+  "resumen": {
+   "titular": "Cripto en caída libre: BTC pierde los USD 43.000 con liquidaciones, cuatro días de salidas de ETFs y Strategy con pérdida no realizada mayor a su market cap",
+   "sentimiento": "bajista",
+   "temas": [
+    {
+     "titulo": "Selloff cripto: BTC bajo USD 43K, ETH bajo 1.320, liquidaciones y salidas de ETFs",
+     "resumen": "BTC cayó de USD 43.000, ETH de 1.320, XRP de 0,75 y SOL de 55, con liquidaciones en vivo según WatcherGuru. Los ETFs spot de BTC acumulan cuatro días seguidos de salidas (USD 251M el 15/12 según SoSoValue; Lookonchain marca -USD 363M para el 16/12, con datos de corte distintos). Hay retiros netos récord de exchanges (46.601 BTC en 7 días, CryptoQuant) y el open interest de futuros está en mínimos de un año. Un trader (0xcf90) abrió un tercer short de 572 BTC (USD 25M) con entrada en USD 43.770, y la ballena 0xc70a lleva USD 193M en ETH liquidados en diciembre y aún tiene 43.411 ETH en Aave con precio de liquidación en USD 1.283. Sobre los mercados de predicción, WatcherGuru dice que subieron las chances de ver BTC bajo USD 40K (sin cifras).",
+     "tipo": "hecho",
+     "relevancia": 5,
+     "impacto": "BTC: soporte psicológico en USD 40K; riesgo de más liquidaciones. ETH: si pierde ~USD 1.283 puede haber otra ola de liquidaciones en Aave. Alts (SOL, XRP) con más beta a la baja. Los retiros de exchanges y el OI bajo podrían sugerir limpieza de apalancamiento, pero no es señal de piso confirmada.",
+     "fuentes": [
+      "WatcherGuru",
+      "WuBlockchain",
+      "Lookonchain",
+      "Cointelegraph"
+     ]
+    },
+    {
+     "titulo": "Strategy (Saylor): pérdida no realizada supera su capitalización y movió 26.967 BTC",
+     "resumen": "Cointelegraph informa que Strategy tiene una pérdida no realizada de USD 25,4B en BTC, por encima de su market cap de USD 24,2B. Peter Schiff habla de 'espiral de muerte' (opinión) y dice que las acciones cayeron 74% desde noviembre de 2025. Lookonchain detectó que wallets de Strategy movieron 26.967 BTC (USD 1.18B) hace unas horas; no hay confirmación del motivo ni de si es venta o reorganización interna.",
+     "tipo": "mixto",
+     "relevancia": 5,
+     "impacto": "BTC: el mayor riesgo de cola sería una venta forzada o de Strategy; por ahora el movimiento on-chain no confirma venta. MSTR/Strategy: muy presionada. Un dato clave a vigilar es si esos BTC llegan a exchanges.",
+     "fuentes": [
+      "Cointelegraph",
+      "Lookonchain"
+     ]
+    },
+    {
+     "titulo": "Computación cuántica: de la teoría a las medidas concretas",
+     "resumen": "Coinbase moverá más BTC de cold storage a direcciones de clave de un solo uso para protegerse de ataques cuánticos, sin vender fondos ni tener downtime. SHRINCS, un framework de firmas poscuánticas para Bitcoin, recibió el BIP 363. Zcash lanza Zebra 8.0.0 con NU8 (activación estimada el 17/12) y transacciones transparentes con firmas resistentes a cuánticos, y Vitalik dice que el aumento de ~3x del gas limit en Glamsterdam ayudará a Ethereum a absorber firmas poscuánticas más pesadas. WatcherGuru también reporta (fuente única, sin confirmar) que un investigador chino usó un modelo de OpenAI para hallar una vía teórica de ataque a criptografía de curva elíptica; es teórico, sin ataque práctico.",
+     "tipo": "mixto",
+     "relevancia": 4,
+     "impacto": "BTC/ETH: narrativa de riesgo cuántico sumando presión sobre el sentimiento; Coinbase moviendo fondos puede generar ruido on-chain (mucho movimiento de whales sin destino conocido). ZEC: catalizador técnico con NU8 el 17/12.",
+     "fuentes": [
+      "Cointelegraph",
+      "WuBlockchain",
+      "WatcherGuru"
+     ]
+    },
+    {
+     "titulo": "Macro y bolsa: banca en bear market, hipotecas congeladas, IA bajo lupa",
+     "resumen": "WatcherGuru dice que el sector bancario de EE.UU. entró en bear market (sin más detalle). Según la MBA, el mercado hipotecario sigue 'congelado' pese a tasas a 30 años en 7,32%: refinanciaciones -56% interanual y compras -16%. Steve Eisman dice que cubrió casi toda su cartera tech con shorts hace cuatro meses (opinión/posicionamiento). El gobernador del Banco de Canadá advierte sobre deuda ligada a IA, ciberamenazas y cuántica como riesgos de estabilidad. Además, OpenAI enfrenta resistencia de bancos para ampliar su línea de crédito de USD 5.200M antes de un IPO (Reuters vía Cointelegraph).",
+     "tipo": "mixto",
+     "relevancia": 4,
+     "impacto": "Bolsa: tono de aversión al riesgo (banca, tech con coberturas). Dólar: sin dato directo, pero el estrés financiero suele favorecer refugio. BTC sigue correlacionado con riesgo, así que el clima macro no ayuda.",
+     "fuentes": [
+      "WatcherGuru",
+      "Cointelegraph",
+      "WuBlockchain"
+     ]
+    },
+    {
+     "titulo": "Hackeos, ciberseguridad y regulación en el sector",
+     "resumen": "El Departamento de Justicia de EE.UU. sufrió ciberataques con IA que expusieron datos de personal federal (WatcherGuru y Cointelegraph citando a Forbes). En cripto, Thredd, procesador tercerizado de Bybit Card, sufrió una brecha que expuso nombres, emails y direcciones postales de algunos usuarios (según emails de usuarios). Initia frenó la producción de bloques y Upbit y Bithumb suspendieron retiros de INIT. Robinhood pidió una carta fiduciaria nacional (OCC) para custodia cripto, y Turquía detuvo a 20 personas por mercados de predicción en blockchain.",
+     "tipo": "hecho",
+     "relevancia": 3,
+     "impacto": "INIT: riesgo operativo hasta que se reanude la red. Robinhood: positivo estructural para custodia cripto en EE.UU. a mediano plazo, sin efecto inmediato en precio. Bybit: riesgo reputacional menor, sin fondos comprometidos informados.",
+     "fuentes": [
+      "WatcherGuru",
+      "Cointelegraph",
+      "WuBlockchain"
+     ]
+    }
+   ],
+   "alertas": [
+    "Initia (INIT) sin producir bloques desde las 12:56 UTC del 16/12; Upbit y Bithumb suspendieron retiros.",
+    "Brecha de datos en Thredd (procesador de Bybit Card): nombres, emails y direcciones postales expuestos.",
+    "Wallets de Strategy movieron 26.967 BTC (USD 1.18B): destino y motivo sin confirmar.",
+    "Whale 0xc70a (ETH) con precio de liquidación en USD 1.283 en Aave: cerca del precio actual."
+   ]
+  }
+ }
 }
