@@ -1,80 +1,80 @@
 {
  "x": {
   "ventana_horas": 24,
-  "generado": "2026-12-16T19:52:03.619510+00:00",
-  "publicaciones_leidas": 65,
+  "generado": "2026-12-17T16:25:03.107574+00:00",
+  "publicaciones_leidas": 69,
   "telegram": 65,
-  "blogs": 0,
+  "blogs": 4,
   "resumen": {
-   "titular": "Cripto en caída libre: BTC pierde los USD 43.000 con liquidaciones, cuatro días de salidas de ETFs y Strategy con pérdida no realizada mayor a su market cap",
-   "sentimiento": "bajista",
+   "titular": "Rebote de riesgo en bolsa y cripto (BTC recupera 46K, Nvidia +9%), pero con flujos vendedores de fondo y un miedo creciente a ataques con IA contra la criptografía.",
+   "sentimiento": "mixto",
    "temas": [
     {
-     "titulo": "Selloff cripto: BTC bajo USD 43K, ETH bajo 1.320, liquidaciones y salidas de ETFs",
-     "resumen": "BTC cayó de USD 43.000, ETH de 1.320, XRP de 0,75 y SOL de 55, con liquidaciones en vivo según WatcherGuru. Los ETFs spot de BTC acumulan cuatro días seguidos de salidas (USD 251M el 15/12 según SoSoValue; Lookonchain marca -USD 363M para el 16/12, con datos de corte distintos). Hay retiros netos récord de exchanges (46.601 BTC en 7 días, CryptoQuant) y el open interest de futuros está en mínimos de un año. Un trader (0xcf90) abrió un tercer short de 572 BTC (USD 25M) con entrada en USD 43.770, y la ballena 0xc70a lleva USD 193M en ETH liquidados en diciembre y aún tiene 43.411 ETH en Aave con precio de liquidación en USD 1.283. Sobre los mercados de predicción, WatcherGuru dice que subieron las chances de ver BTC bajo USD 40K (sin cifras).",
-     "tipo": "hecho",
+     "titulo": "Riesgo cuántico/IA sobre la criptografía de curva elíptica",
+     "resumen": "Justin Drake (Ethereum Foundation) dice haber encontrado un ataque potencialmente mucho más devastador y pidió a los usuarios de Tornado Cash retirar fondos en días (antes decía semanas) por el algoritmo BN254. Aclaró que el avance anterior todavía requiere demasiado poder de cómputo para ser una amenaza cercana. Mientras tanto, los proyectos se mueven: Optimism (post-cuántico en 2027, migración de wallets en 2029), Zcash activó NU8 con direcciones transparentes resistentes a lo cuántico, Solana apunta a Q1, Vitalik habla de un Ethereum 3.0 y MoneyGram/Crossmint probaron firmas post-cuánticas en Stellar. La noticia de un investigador chino que usó un modelo de OpenAI para hallar un ataque teórico viene solo de WatcherGuru y no está confirmada. Checkmatey (blog, opinión de fondo) habla de migración temprana de coins desde direcciones con clave pública expuesta y de dos propuestas en debate para Bitcoin.",
+     "tipo": "mixto",
      "relevancia": 5,
-     "impacto": "BTC: soporte psicológico en USD 40K; riesgo de más liquidaciones. ETH: si pierde ~USD 1.283 puede haber otra ola de liquidaciones en Aave. Alts (SOL, XRP) con más beta a la baja. Los retiros de exchanges y el OI bajo podrían sugerir limpieza de apalancamiento, pero no es señal de piso confirmada.",
+     "impacto": "Narrativa de riesgo para BTC y ETH, que puede pesar en las valuaciones si escala el miedo. Las cadenas con hoja de ruta post-cuántica clara (Solana, Zcash, Ethereum) pueden ganar atención relativa. Mientras no haya un ataque práctico, es riesgo de titulares y no de fundamentals inmediatos.",
+     "fuentes": [
+      "WatcherGuru",
+      "WuBlockchain",
+      "Whale Alert",
+      "Cointelegraph",
+      "Checkmatey"
+     ]
+    },
+    {
+     "titulo": "Cripto: rebote con liquidaciones de shorts, pero flujos vendedores y ETFs en rojo",
+     "resumen": "BTC recuperó 46K y ETH 1.475, con unos 100M de shorts liquidados en 15 minutos. Los ETF spot de BTC acumulan salidas: 282M el 16/12 (liderado por FBTC con 138M, según SoSoValue) y unos 780M en 7 días según Lookonchain. Hay depósitos de ballenas a exchanges (FalconX 2.163 BTC a Binance, otra ballena 2.240 BTC) y Whale Alert cita un análisis sobre holders de corto plazo mandando BTC a exchanges con pérdidas (capitulación). En on-chain hubo un movimiento de 40.887 BTC (~1.850M USD) desde Deribit a una wallet desconocida, sin contexto sobre el motivo, además de muchos movimientos USDT entre Bitfinex y Tether Treasury y 250M USDC minteados.",
+     "tipo": "hecho",
+     "relevancia": 4,
+     "impacto": "BTC y ETH: el rebote parece en parte un short squeeze, con presión vendedora de fondo por ETFs y depósitos a exchanges. Vigilar si los outflows de ETF se frenan. Los mints de USDC dan algo de liquidez de entrada, pero no indican dirección por sí solos.",
      "fuentes": [
       "WatcherGuru",
       "WuBlockchain",
       "Lookonchain",
+      "Whale Alert"
+     ]
+    },
+    {
+     "titulo": "Macro y bolsa: rally fuerte, bancos débiles y banco central europeo subiendo tasas",
+     "resumen": "Nvidia sube 9% (+250.000M de capitalización) y el mercado de EE.UU. sumó más de 1,6 billones de dólares en los primeros 30 minutos; Cramer dice que estaba muy sobrevendido. EE.UU. autorizó a Nvidia a vender 127.000 chips a China y ambos países buscan extender la tregua comercial. En contraste, el sector bancario de EE.UU. entró en bear market y JPMorgan dice que los bancos cotizan como si viniera una recesión. El BCE subió 25 pb la tasa de depósito a 2,75%.",
+     "tipo": "hecho",
+     "relevancia": 4,
+     "impacto": "Bolsa: tono risk-on tech pero con señal de alerta en bancos. Cripto: el rebote acompaña a las acciones, aunque el alza de tasas del BCE es un viento en contra para activos de riesgo. Un dólar más fuerte o más estrés bancario podría cortar el rebote.",
+     "fuentes": [
+      "WatcherGuru",
       "Cointelegraph"
      ]
     },
     {
-     "titulo": "Strategy (Saylor): pérdida no realizada supera su capitalización y movió 26.967 BTC",
-     "resumen": "Cointelegraph informa que Strategy tiene una pérdida no realizada de USD 25,4B en BTC, por encima de su market cap de USD 24,2B. Peter Schiff habla de 'espiral de muerte' (opinión) y dice que las acciones cayeron 74% desde noviembre de 2025. Lookonchain detectó que wallets de Strategy movieron 26.967 BTC (USD 1.18B) hace unas horas; no hay confirmación del motivo ni de si es venta o reorganización interna.",
-     "tipo": "mixto",
-     "relevancia": 5,
-     "impacto": "BTC: el mayor riesgo de cola sería una venta forzada o de Strategy; por ahora el movimiento on-chain no confirma venta. MSTR/Strategy: muy presionada. Un dato clave a vigilar es si esos BTC llegan a exchanges.",
-     "fuentes": [
-      "Cointelegraph",
-      "Lookonchain"
-     ]
-    },
-    {
-     "titulo": "Computación cuántica: de la teoría a las medidas concretas",
-     "resumen": "Coinbase moverá más BTC de cold storage a direcciones de clave de un solo uso para protegerse de ataques cuánticos, sin vender fondos ni tener downtime. SHRINCS, un framework de firmas poscuánticas para Bitcoin, recibió el BIP 363. Zcash lanza Zebra 8.0.0 con NU8 (activación estimada el 17/12) y transacciones transparentes con firmas resistentes a cuánticos, y Vitalik dice que el aumento de ~3x del gas limit en Glamsterdam ayudará a Ethereum a absorber firmas poscuánticas más pesadas. WatcherGuru también reporta (fuente única, sin confirmar) que un investigador chino usó un modelo de OpenAI para hallar una vía teórica de ataque a criptografía de curva elíptica; es teórico, sin ataque práctico.",
-     "tipo": "mixto",
-     "relevancia": 4,
-     "impacto": "BTC/ETH: narrativa de riesgo cuántico sumando presión sobre el sentimiento; Coinbase moviendo fondos puede generar ruido on-chain (mucho movimiento de whales sin destino conocido). ZEC: catalizador técnico con NU8 el 17/12.",
-     "fuentes": [
-      "Cointelegraph",
-      "WuBlockchain",
-      "WatcherGuru"
-     ]
-    },
-    {
-     "titulo": "Macro y bolsa: banca en bear market, hipotecas congeladas, IA bajo lupa",
-     "resumen": "WatcherGuru dice que el sector bancario de EE.UU. entró en bear market (sin más detalle). Según la MBA, el mercado hipotecario sigue 'congelado' pese a tasas a 30 años en 7,32%: refinanciaciones -56% interanual y compras -16%. Steve Eisman dice que cubrió casi toda su cartera tech con shorts hace cuatro meses (opinión/posicionamiento). El gobernador del Banco de Canadá advierte sobre deuda ligada a IA, ciberamenazas y cuántica como riesgos de estabilidad. Además, OpenAI enfrenta resistencia de bancos para ampliar su línea de crédito de USD 5.200M antes de un IPO (Reuters vía Cointelegraph).",
-     "tipo": "mixto",
-     "relevancia": 4,
-     "impacto": "Bolsa: tono de aversión al riesgo (banca, tech con coberturas). Dólar: sin dato directo, pero el estrés financiero suele favorecer refugio. BTC sigue correlacionado con riesgo, así que el clima macro no ayuda.",
-     "fuentes": [
-      "WatcherGuru",
-      "Cointelegraph",
-      "WuBlockchain"
-     ]
-    },
-    {
-     "titulo": "Hackeos, ciberseguridad y regulación en el sector",
-     "resumen": "El Departamento de Justicia de EE.UU. sufrió ciberataques con IA que expusieron datos de personal federal (WatcherGuru y Cointelegraph citando a Forbes). En cripto, Thredd, procesador tercerizado de Bybit Card, sufrió una brecha que expuso nombres, emails y direcciones postales de algunos usuarios (según emails de usuarios). Initia frenó la producción de bloques y Upbit y Bithumb suspendieron retiros de INIT. Robinhood pidió una carta fiduciaria nacional (OCC) para custodia cripto, y Turquía detuvo a 20 personas por mercados de predicción en blockchain.",
+     "titulo": "Regulación y mercado: SEC afloja con DeFi lending, sanciones a KuCoin",
+     "resumen": "El staff de la SEC (Corporation Finance) dijo que ciertos pools de préstamos on-chain permissionless con activos no-security no implican oferta de valores, siempre que sean inmutables o nadie pueda modificar parámetros que afecten los retornos. Es una postura del staff, no una ley. La SEC también abrió consulta pública sobre cambios en la taxonomía US GAAP para transferencias y préstamos de activos digitales. En contra, la UE incluyó una prohibición de transacciones con KuCoin en su 22º paquete de sanciones a Rusia, que KuCoin rechaza. Binance buscará licencia en Ucrania para 2027 y Kraken lanzó xPO para tokenizar equity privado, con ofertas desde enero.",
      "tipo": "hecho",
      "relevancia": 3,
-     "impacto": "INIT: riesgo operativo hasta que se reanude la red. Robinhood: positivo estructural para custodia cripto en EE.UU. a mediano plazo, sin efecto inmediato en precio. Bybit: riesgo reputacional menor, sin fondos comprometidos informados.",
+     "impacto": "Positivo para tokens y protocolos de DeFi lending y para ETH como infraestructura. KuCoin es un riesgo puntual de contraparte para quienes operan ahí. Lo de Kraken y Binance es de mediano plazo.",
      "fuentes": [
-      "WatcherGuru",
-      "Cointelegraph",
-      "WuBlockchain"
+      "WuBlockchain",
+      "Cointelegraph"
+     ]
+    },
+    {
+     "titulo": "Ciberseguridad y filtraciones de datos",
+     "resumen": "Bybit avisó que Thredd, procesador de pagos de su tarjeta, sufrió una brecha que expuso nombres, mails y direcciones postales de algunos titulares; no se menciona robo de fondos. WatcherGuru reporta, como única fuente, un ciberataque con IA al Departamento de Justicia de EE.UU. con datos de personal federal expuestos. Nueva Zelanda publicó una guía preventiva para tener efectivo y suministros ante un gran ciberataque, aclarando que no hay uno inminente.",
+     "tipo": "mixto",
+     "relevancia": 2,
+     "impacto": "Impacto de precio limitado. Para usuarios de Bybit Card, riesgo de phishing por datos filtrados. Refuerza el clima de preocupación por ataques asistidos por IA.",
+     "fuentes": [
+      "WuBlockchain",
+      "WatcherGuru"
      ]
     }
    ],
    "alertas": [
-    "Initia (INIT) sin producir bloques desde las 12:56 UTC del 16/12; Upbit y Bithumb suspendieron retiros.",
-    "Brecha de datos en Thredd (procesador de Bybit Card): nombres, emails y direcciones postales expuestos.",
-    "Wallets de Strategy movieron 26.967 BTC (USD 1.18B): destino y motivo sin confirmar.",
-    "Whale 0xc70a (ETH) con precio de liquidación en USD 1.283 en Aave: cerca del precio actual."
+    "Justin Drake pidió a los usuarios de Tornado Cash retirar fondos en días por el riesgo sobre BN254 (reportado por WuBlockchain y Whale Alert).",
+    "Brecha en Thredd, procesador de la Bybit Card: datos personales de algunos titulares expuestos (según mails de Bybit compartidos por usuarios).",
+    "La UE incluyó una prohibición de transacciones con KuCoin en su 22º paquete de sanciones a Rusia; KuCoin lo rechazó públicamente.",
+    "Movimiento on-chain de 40.887 BTC (~1.850M USD) desde Deribit a una wallet desconocida; destino y motivo sin confirmar."
    ]
   }
  }

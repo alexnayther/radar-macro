@@ -2,84 +2,111 @@
  "calendario": [
   {
    "dia": "Hoy",
+   "hora": "08:15",
+   "pais": "EUR",
+   "evento": "EU Economic Summit",
+   "impacto": "Medium",
+   "consenso": "—",
+   "previo": "—"
+  },
+  {
+   "dia": "Hoy",
+   "hora": "09:00",
+   "pais": "GBP",
+   "evento": "Monetary Policy Summary",
+   "impacto": "High",
+   "consenso": "—",
+   "previo": "—"
+  },
+  {
+   "dia": "Hoy",
+   "hora": "09:00",
+   "pais": "GBP",
+   "evento": "MPC Official Bank Rate Votes",
+   "impacto": "High",
+   "consenso": "5-0-4",
+   "previo": "9-0-0"
+  },
+  {
+   "dia": "Hoy",
+   "hora": "09:00",
+   "pais": "GBP",
+   "evento": "Official Bank Rate",
+   "impacto": "High",
+   "consenso": "4.25%",
+   "previo": "4.00%"
+  },
+  {
+   "dia": "Hoy",
+   "hora": "10:15",
+   "pais": "EUR",
+   "evento": "Main Refinancing Rate",
+   "impacto": "High",
+   "consenso": "2.90%",
+   "previo": "2.65%"
+  },
+  {
+   "dia": "Hoy",
+   "hora": "10:15",
+   "pais": "EUR",
+   "evento": "Monetary Policy Statement",
+   "impacto": "High",
+   "consenso": "—",
+   "previo": "—"
+  },
+  {
+   "dia": "Hoy",
+   "hora": "10:30",
+   "pais": "USD",
+   "evento": "Philly Fed Manufacturing Index",
+   "impacto": "Medium",
+   "consenso": "12.3",
+   "previo": "6.3"
+  },
+  {
+   "dia": "Hoy",
+   "hora": "10:45",
+   "pais": "EUR",
+   "evento": "ECB Press Conference",
+   "impacto": "High",
+   "consenso": "—",
+   "previo": "—"
+  },
+  {
+   "dia": "Mañana",
+   "hora": "00:30",
+   "pais": "JPY",
+   "evento": "BOJ Policy Rate",
+   "impacto": "High",
+   "consenso": "<1.50%",
+   "previo": "<1.25%"
+  },
+  {
+   "dia": "Mañana",
+   "hora": "00:30",
+   "pais": "JPY",
+   "evento": "Monetary Policy Statement",
+   "impacto": "High",
+   "consenso": "—",
+   "previo": "—"
+  },
+  {
+   "dia": "Mañana",
+   "hora": "03:30",
+   "pais": "JPY",
+   "evento": "BOJ Press Conference",
+   "impacto": "High",
+   "consenso": "—",
+   "previo": "—"
+  },
+  {
+   "dia": "Mañana",
    "hora": "04:00",
    "pais": "GBP",
-   "evento": "CPI y/y",
-   "impacto": "High",
-   "consenso": "3.7%",
-   "previo": "3.6%"
-  },
-  {
-   "dia": "Hoy",
-   "hora": "05:15",
-   "pais": "EUR",
-   "evento": "French Flash Manufacturing PMI",
-   "impacto": "Medium",
-   "consenso": "47.9",
-   "previo": "47.9"
-  },
-  {
-   "dia": "Hoy",
-   "hora": "05:15",
-   "pais": "EUR",
-   "evento": "French Flash Services PMI",
-   "impacto": "Medium",
-   "consenso": "48.1",
-   "previo": "46.6"
-  },
-  {
-   "dia": "Hoy",
-   "hora": "05:30",
-   "pais": "EUR",
-   "evento": "German Flash Manufacturing PMI",
-   "impacto": "Medium",
-   "consenso": "54.8",
-   "previo": "55.0"
-  },
-  {
-   "dia": "Hoy",
-   "hora": "05:30",
-   "pais": "EUR",
-   "evento": "German Flash Services PMI",
-   "impacto": "Medium",
-   "consenso": "54.6",
-   "previo": "54.0"
-  },
-  {
-   "dia": "Hoy",
-   "hora": "06:30",
-   "pais": "GBP",
-   "evento": "Flash Manufacturing PMI",
-   "impacto": "Medium",
-   "consenso": "52.9",
-   "previo": "52.7"
-  },
-  {
-   "dia": "Hoy",
-   "hora": "06:30",
-   "pais": "GBP",
-   "evento": "Flash Services PMI",
-   "impacto": "Medium",
-   "consenso": "53.0",
-   "previo": "52.0"
-  },
-  {
-   "dia": "Hoy",
-   "hora": "10:30",
-   "pais": "USD",
-   "evento": "Core Retail Sales m/m",
-   "impacto": "High",
-   "consenso": "-0.1%",
-   "previo": "0.6%"
-  },
-  {
-   "dia": "Hoy",
-   "hora": "10:30",
-   "pais": "USD",
    "evento": "Retail Sales m/m",
-   "impacto": "High",
-   "consenso": "0.0%",
-   "previo": "0.2%"
+   "impacto": "Medium",
+   "consenso": "-0.3%",
+   "previo": "0.7%"
   },
   {
    "dia": "Mañana",
@@ -92,744 +119,716 @@
   },
   {
    "dia": "Mañana",
-   "hora": "09:00",
-   "pais": "GBP",
-   "evento": "Monetary Policy Summary",
-   "impacto": "High",
-   "consenso": "—",
-   "previo": "—"
-  },
-  {
-   "dia": "Mañana",
-   "hora": "09:00",
-   "pais": "GBP",
-   "evento": "MPC Official Bank Rate Votes",
-   "impacto": "High",
-   "consenso": "5-0-4",
-   "previo": "9-0-0"
-  },
-  {
-   "dia": "Mañana",
-   "hora": "09:00",
-   "pais": "GBP",
-   "evento": "Official Bank Rate",
-   "impacto": "High",
-   "consenso": "4.25%",
-   "previo": "4.00%"
-  },
-  {
-   "dia": "Mañana",
-   "hora": "10:15",
-   "pais": "EUR",
-   "evento": "Main Refinancing Rate",
-   "impacto": "High",
-   "consenso": "2.90%",
-   "previo": "2.65%"
-  },
-  {
-   "dia": "Mañana",
-   "hora": "10:15",
-   "pais": "EUR",
-   "evento": "Monetary Policy Statement",
-   "impacto": "High",
-   "consenso": "—",
-   "previo": "—"
-  },
-  {
-   "dia": "Mañana",
-   "hora": "10:30",
+   "hora": "12:00",
    "pais": "USD",
-   "evento": "Philly Fed Manufacturing Index",
+   "evento": "Revised UoM Consumer Sentiment",
    "impacto": "Medium",
-   "consenso": "12.3",
-   "previo": "6.3"
+   "consenso": "55.8",
+   "previo": "55.7"
   },
   {
    "dia": "Mañana",
-   "hora": "10:45",
-   "pais": "EUR",
-   "evento": "ECB Press Conference",
-   "impacto": "High",
+   "hora": "12:00",
+   "pais": "USD",
+   "evento": "Revised UoM Inflation Expectations",
+   "impacto": "Medium",
    "consenso": "—",
-   "previo": "—"
+   "previo": "3.5%"
   }
  ],
  "noticias": [
   {
    "fuente": "CNBC",
-   "titulo": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
-   "link": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
-   "ts": 1797450398,
-   "hora": "16/12 19:46 UTC"
+   "titulo": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+   "link": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+   "ts": 1797524307,
+   "hora": "17/12 16:18 UTC"
   },
   {
    "fuente": "CNBC",
-   "titulo": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
-   "link": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
-   "ts": 1797450351,
-   "hora": "16/12 19:45 UTC"
-  },
-  {
-   "fuente": "Investing.com",
-   "titulo": "Why is Whirlpool stock climbing today?",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-whirlpool-stock-climbing-today-93CH-5090802",
-   "ts": 1797450164,
-   "hora": "16/12 19:42 UTC"
-  },
-  {
-   "fuente": "Investing.com",
-   "titulo": "Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
-   "link": "https://www.investing.com/news/stock-market-news/exclusivegoogle-to-pay-1-billion-let-schools-opt-out-of-ai-mode-in-ftc-settlement-5090532",
-   "ts": 1797450143,
-   "hora": "16/12 19:42 UTC"
+   "titulo": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
+   "link": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
+   "ts": 1797524241,
+   "hora": "17/12 16:17 UTC"
   },
   {
    "fuente": "CNBC",
-   "titulo": "Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom",
-   "link": "https://www.cnbc.com/make-it/2026/12/16/jensen-huang-ceo-accountability.html",
-   "ts": 1797450034,
-   "hora": "16/12 19:40 UTC"
-  },
-  {
-   "fuente": "FT",
-   "titulo": "US extends $5bn loan to geothermal group with ties to energy secretary",
-   "link": "https://www.ft.com/content/616c28ce-1be7-4025-b94b-0d6db58806f3?syn-25a6b1a6=1",
-   "ts": 1797449882,
-   "hora": "16/12 19:38 UTC"
-  },
-  {
-   "fuente": "CNBC",
-   "titulo": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
-   "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
-   "ts": 1797449870,
-   "hora": "16/12 19:37 UTC"
-  },
-  {
-   "fuente": "Investing.com",
-   "titulo": "Canadian yields rise amid elevated Fed rate hike odds, move into stocks",
-   "link": "https://www.investing.com/news/stock-market-news/canadian-yields-rise-amid-elevated-fed-rate-hike-odds-move-into-stocks-5090798",
-   "ts": 1797449823,
-   "hora": "16/12 19:37 UTC"
-  },
-  {
-   "fuente": "Investing.com",
-   "titulo": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
-   "link": "https://www.investing.com/news/stock-market-news/nvidia-ceo-huang-disclosed-more-sexual-encounters-with-foreign-nationals-nyt-reports-5088665",
-   "ts": 1797449781,
-   "hora": "16/12 19:36 UTC"
-  },
-  {
-   "fuente": "Investing.com",
-   "titulo": "Mizuho’s top biotech picks for 2027: Six stocks to watch",
-   "link": "https://www.investing.com/news/stock-market-news/mizuhos-top-biotech-picks-for-2027-six-stocks-to-watch-5090796",
-   "ts": 1797449689,
-   "hora": "16/12 19:34 UTC"
-  },
-  {
-   "fuente": "CNBC",
-   "titulo": "A massive trade just happened in Anthropic. Watch Options Action live",
-   "link": "https://www.cnbc.com/2026/12/16/a-massive-trade-just-happened-in-anthropic-watch-options-action-live.html",
-   "ts": 1797449502,
-   "hora": "16/12 19:31 UTC"
-  },
-  {
-   "fuente": "Yahoo Finance",
-   "titulo": "Wednesday Rally Trims Weekly Losses as Semiconductor Gauge Jumps Over 5% on the Day",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/wednesday-rally-trims-weekly-losses-192800831.html?.tsrc=rss",
-   "ts": 1797449280,
-   "hora": "16/12 19:28 UTC"
-  },
-  {
-   "fuente": "Yahoo Finance",
-   "titulo": "Why RocketLab Stock Is Down Today",
-   "link": "https://www.fool.com/investing/2026/12/16/why-rocketlab-stock-is-down-today/?.tsrc=rss",
-   "ts": 1797449101,
-   "hora": "16/12 19:25 UTC"
-  },
-  {
-   "fuente": "Investing.com",
-   "titulo": "Why is Flex stock surging today?",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-flex-stock-surging-today-93CH-5090781",
-   "ts": 1797449023,
-   "hora": "16/12 19:23 UTC"
-  },
-  {
-   "fuente": "Investing.com",
-   "titulo": "Why is Corpay stock rallying today?",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-corpay-stock-rallying-today-93CH-5090779",
-   "ts": 1797448914,
-   "hora": "16/12 19:21 UTC"
-  },
-  {
-   "fuente": "Investing.com",
-   "titulo": "Why is Accenture stock sliding today?",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-accenture-stock-sliding-today-93CH-5090777",
-   "ts": 1797448770,
-   "hora": "16/12 19:19 UTC"
-  },
-  {
-   "fuente": "Investing.com",
-   "titulo": "New York AG probes Nvidia board’s knowledge of Huang affairs, source says",
-   "link": "https://www.investing.com/news/stock-market-news/new-york-ag-probes-nvidia-boards-knowledge-of-huang-affairs-source-says-5090301",
-   "ts": 1797448716,
-   "hora": "16/12 19:18 UTC"
-  },
-  {
-   "fuente": "Investing.com",
-   "titulo": "Why is Heico stock tumbling today?",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-heico-stock-tumbling-today-93CH-5090773",
-   "ts": 1797448579,
-   "hora": "16/12 19:16 UTC"
-  },
-  {
-   "fuente": "CNBC",
-   "titulo": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
-   "link": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
-   "ts": 1797448544,
-   "hora": "16/12 19:15 UTC"
+   "titulo": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+   "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+   "ts": 1797524069,
+   "hora": "17/12 16:14 UTC"
   },
   {
    "fuente": "MarketWatch",
-   "titulo": "Missed RMDs cost Americans over $1 billion a year. Here’s an easy fix.",
-   "link": "https://www.marketwatch.com/story/missed-rmds-cost-americans-over-1-billion-a-year-heres-an-easy-fix-9b3afca5?mod=mw_rss_topstories",
-   "ts": 1797448320,
-   "hora": "16/12 19:12 UTC"
-  },
-  {
-   "fuente": "MarketWatch",
-   "titulo": "Here’s how to get your spark back at work",
-   "link": "https://www.marketwatch.com/story/feeling-checked-out-at-work-heres-how-to-get-your-spark-back-8fa14903?mod=mw_rss_topstories",
-   "ts": 1797447840,
-   "hora": "16/12 19:04 UTC"
-  },
-  {
-   "fuente": "Yahoo Finance",
-   "titulo": "Why Advanced Micro Devices Stock Is Up Today",
-   "link": "https://www.fool.com/investing/2026/12/16/why-advanced-micro-devices-stock-is-up-today/?.tsrc=rss",
-   "ts": 1797447301,
-   "hora": "16/12 18:55 UTC"
+   "titulo": "Why the E.U. just fined TikTok $2 billion for acting like a ‘slot machine’ — and ordered it to kill infinite scroll",
+   "link": "https://www.marketwatch.com/story/why-the-e-u-just-fined-tiktok-2-billion-for-acting-like-a-slot-machine-and-ordered-it-to-kill-infinite-scroll-a0166743?mod=mw_rss_topstories",
+   "ts": 1797523860,
+   "hora": "17/12 16:11 UTC"
   },
   {
    "fuente": "CNBC",
-   "titulo": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
-   "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
-   "ts": 1797447121,
-   "hora": "16/12 18:52 UTC"
+   "titulo": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
+   "link": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+   "ts": 1797523478,
+   "hora": "17/12 16:04 UTC"
   },
   {
-   "fuente": "MarketWatch",
-   "titulo": "Bond-market warnings about an economic slowdown are growing louder by the day",
-   "link": "https://www.marketwatch.com/story/bond-market-warnings-about-an-economic-slowdown-are-growing-louder-by-the-day-ab5b6959?mod=mw_rss_topstories",
-   "ts": 1797446940,
-   "hora": "16/12 18:49 UTC"
-  },
-  {
-   "fuente": "Yahoo Finance",
-   "titulo": "Stock Market Today: Dow, Nasdaq Rebounding As Nvidia Turns Up; Bitcoin, Crypto Names Drop (Live Coverage)",
-   "link": "https://finance.yahoo.com/m/e984e570-ded6-3ce1-bf95-659486a14b54/stock-market-today%3A-dow%2C.html?.tsrc=rss",
-   "ts": 1797446934,
-   "hora": "16/12 18:48 UTC"
-  },
-  {
-   "fuente": "FT",
-   "titulo": "MPs slam UK regulator over botched car finance compensation scheme",
-   "link": "https://www.ft.com/content/ee5c6850-960d-42cf-b707-841f8193a38d?syn-25a6b1a6=1",
-   "ts": 1797446782,
-   "hora": "16/12 18:46 UTC"
-  },
-  {
-   "fuente": "Yahoo Finance",
-   "titulo": "Update: US Equity Indexes Advance Amid Thin Volumes as Chipmakers Attempt to Bounce",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-advance-amid-183556565.html?.tsrc=rss",
-   "ts": 1797446156,
-   "hora": "16/12 18:35 UTC"
+   "fuente": "Investing.com",
+   "titulo": "Iambic stock jumps after IND filing and Takeda milestone payment",
+   "link": "https://www.investing.com/news/stock-market-news/iambic-stock-jumps-after-ind-filing-and-takeda-milestone-payment-5093110",
+   "ts": 1797523434,
+   "hora": "17/12 16:03 UTC"
   },
   {
    "fuente": "CNBC",
-   "titulo": "Can the government, and billions of dollars, make flying safer and more efficient?",
-   "link": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
-   "ts": 1797446110,
-   "hora": "16/12 18:35 UTC"
+   "titulo": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
+   "link": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
+   "ts": 1797523368,
+   "hora": "17/12 16:02 UTC"
   },
   {
-   "fuente": "FT",
-   "titulo": "Thank you for playing the markets",
-   "link": "https://www.ft.com/content/b8f7bc77-c2f0-425c-aec0-b6eee2deb73a",
-   "ts": 1797446102,
-   "hora": "16/12 18:35 UTC"
+   "fuente": "Yahoo Finance",
+   "titulo": "Before the bell: Bitcoin bounces, but fund money keeps heading out",
+   "link": "https://www.thestreet.com/crypto/markets/before-the-bell-bitcoin-bounces-but-fund-money-keeps-heading-out?.tsrc=rss",
+   "ts": 1797523368,
+   "hora": "17/12 16:02 UTC"
   },
   {
-   "fuente": "FT",
-   "titulo": "US ‘debanking’ probe alleges political bias but finds no legal violations",
-   "link": "https://www.ft.com/content/b5c2cded-f5ce-4ff4-a9eb-906b76d774f8?syn-25a6b1a6=1",
-   "ts": 1797446022,
-   "hora": "16/12 18:33 UTC"
+   "fuente": "Fed",
+   "titulo": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+   "ts": 1797523200,
+   "hora": "17/12 16:00 UTC"
+  },
+  {
+   "fuente": "Fed",
+   "titulo": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+   "ts": 1797523200,
+   "hora": "17/12 16:00 UTC"
   },
   {
    "fuente": "MarketWatch",
-   "titulo": "Bitcoin is trading 31% below its fair-value estimate. Why contrarian investors see a buying opportunity.",
-   "link": "https://www.marketwatch.com/story/is-bitcoins-slump-an-ai-driven-existential-threat-or-just-normal-market-noise-8b9781cf?mod=mw_rss_topstories",
-   "ts": 1797445800,
-   "hora": "16/12 18:30 UTC"
+   "titulo": "Gen Z and millennials are saving in their 401(k)s earlier than any generation before them. So why are they raiding them?",
+   "link": "https://www.marketwatch.com/story/gen-z-and-millennials-are-saving-in-their-401-k-s-earlier-than-any-generation-before-them-so-why-are-they-raiding-them-ab4a207e?mod=mw_rss_topstories",
+   "ts": 1797523200,
+   "hora": "17/12 16:00 UTC"
+  },
+  {
+   "fuente": "Investing.com",
+   "titulo": "Brand Engagement Network stock rises after receiving U.S. AI patent",
+   "link": "https://www.investing.com/news/stock-market-news/brand-engagement-network-stock-rises-after-receiving-us-ai-patent-5093099",
+   "ts": 1797523183,
+   "hora": "17/12 15:59 UTC"
   },
   {
    "fuente": "Yahoo Finance",
-   "titulo": "Update: Equities Rise Intraday as Markets Parse Retail Sales Data",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/equities-rise-intraday-markets-parse-182614205.html?.tsrc=rss",
-   "ts": 1797445574,
-   "hora": "16/12 18:26 UTC"
+   "titulo": "The S&P 500 Fell Nearly 12% From Its Record. Apollo's Chief Economist Warns of 2 AI Bubble Risks. Here's What to Do Now.",
+   "link": "https://www.fool.com/investing/2026/12/17/the-s-and-p-500-fell-nearly-12-from-its-record-apollo-s-chief-economist-warns-of-2-ai-bubble-risks-here-s-what-to-do-now/?.tsrc=rss",
+   "ts": 1797523074,
+   "hora": "17/12 15:57 UTC"
   },
   {
-   "fuente": "Yahoo Finance",
-   "titulo": "Why The Cryptocurrency XRP Is Falling Again",
-   "link": "https://www.fool.com/investing/2026/12/16/why-the-cryptocurrency-xrp-is-falling-again/?.tsrc=rss",
-   "ts": 1797445501,
-   "hora": "16/12 18:25 UTC"
+   "fuente": "MarketWatch",
+   "titulo": "AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
+   "link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
+   "ts": 1797523020,
+   "hora": "17/12 15:57 UTC"
+  },
+  {
+   "fuente": "Investing.com",
+   "titulo": "Norway stocks higher at close of trade; Oslo OBX up 0.93%",
+   "link": "https://www.investing.com/news/stock-market-news/norway-stocks-higher-at-close-of-trade-oslo-obx-up-093-5093094",
+   "ts": 1797522928,
+   "hora": "17/12 15:55 UTC"
   },
   {
    "fuente": "CNBC",
-   "titulo": "The 'Santa Claus' rally looks in doubt. Here's how to hedge",
-   "link": "https://www.cnbc.com/2026/12/16/santa-claus-rally-qqq-put-spread-hedge.html",
-   "ts": 1797445150,
-   "hora": "16/12 18:19 UTC"
+   "titulo": "House votes to override Trump veto of Epstein files bill",
+   "link": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
+   "ts": 1797522922,
+   "hora": "17/12 15:55 UTC"
+  },
+  {
+   "fuente": "Investing.com",
+   "titulo": "Israel stocks higher at close of trade; TA 35 up 0.85%",
+   "link": "https://www.investing.com/news/stock-market-news/israel-stocks-higher-at-close-of-trade-ta-35-up-085-5093093",
+   "ts": 1797522903,
+   "hora": "17/12 15:55 UTC"
+  },
+  {
+   "fuente": "Investing.com",
+   "titulo": "Greece stocks higher at close of trade; Athens General Composite up 2.75%",
+   "link": "https://www.investing.com/news/stock-market-news/greece-stocks-higher-at-close-of-trade-athens-general-composite-up-275-5093089",
+   "ts": 1797522603,
+   "hora": "17/12 15:50 UTC"
   },
   {
    "fuente": "MarketWatch",
-   "titulo": "Don’t blame your doctor for being burned out and distracted. Take these steps instead to make sure you’re heard.",
-   "link": "https://www.marketwatch.com/story/your-doctor-is-probably-distracted-how-to-make-them-listen-to-you-anyway-2aa24a24?mod=mw_rss_topstories",
-   "ts": 1797445140,
-   "hora": "16/12 18:19 UTC"
+   "titulo": "Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing",
+   "link": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories",
+   "ts": 1797522420,
+   "hora": "17/12 15:47 UTC"
   },
   {
    "fuente": "Yahoo Finance",
-   "titulo": "Can Suppliers Bring Honeywell Aerospace Stock Back?",
-   "link": "https://www.trefis.com/stock/hona/articles/635357/can-suppliers-bring-honeywell-aerospace-stock-back/2026-12-16?.tsrc=rss",
-   "ts": 1797445068,
-   "hora": "16/12 18:17 UTC"
+   "titulo": "What Next For Applied Digital Stock After The Jump?",
+   "link": "https://www.trefis.com/stock/apld/articles/635931/what-next-for-applied-digital-stock-after-the-jump/2026-12-17?.tsrc=rss",
+   "ts": 1797522366,
+   "hora": "17/12 15:46 UTC"
+  },
+  {
+   "fuente": "Investing.com",
+   "titulo": "Opus Genetics stock rises after dosing first Phase 3 trial patient",
+   "link": "https://www.investing.com/news/stock-market-news/opus-genetics-stock-rises-after-dosing-first-phase-3-trial-patient-5093083",
+   "ts": 1797522329,
+   "hora": "17/12 15:45 UTC"
+  },
+  {
+   "fuente": "Investing.com",
+   "titulo": "Investar Holding stock rises on new 685,000-share buyback plan",
+   "link": "https://www.investing.com/news/stock-market-news/investar-holding-stock-rises-on-new-685000share-buyback-plan-5093076",
+   "ts": 1797522235,
+   "hora": "17/12 15:43 UTC"
+  },
+  {
+   "fuente": "Investing.com",
+   "titulo": "Bitcoin vs MSTR: structural differences as the premium fades",
+   "link": "https://www.investing.com/news/stock-market-news/bitcoin-vs-mstr-structural-differences-as-the-premium-fades-93CH-5093075",
+   "ts": 1797522157,
+   "hora": "17/12 15:42 UTC"
+  },
+  {
+   "fuente": "Investing.com",
+   "titulo": "Moderna and Merck say bladder cancer vaccine trial suggests broader use, shares rise",
+   "link": "https://www.investing.com/news/stock-market-news/moderna-and-merck-say-midstage-bladder-cancer-vaccine-trial-results-encouraging-shares-jump-5092688",
+   "ts": 1797521799,
+   "hora": "17/12 15:36 UTC"
+  },
+  {
+   "fuente": "Investing.com",
+   "titulo": "Nvidia and AMD among market cap stock movers on Thursday",
+   "link": "https://www.investing.com/news/stock-market-news/nvidia-and-amd-among-market-cap-stock-movers-on-thursday-93CH-5093068",
+   "ts": 1797521734,
+   "hora": "17/12 15:35 UTC"
   },
   {
    "fuente": "MarketWatch",
-   "titulo": "The Senate is set to hammer Howard Lutnick over Nvidia tomorrow. Here’s the possible danger to markets.",
-   "link": "https://www.marketwatch.com/story/the-senate-is-set-to-hammer-howard-lutnick-over-nvidia-tomorrow-heres-the-possible-danger-to-markets-01a63056?mod=mw_rss_topstories",
-   "ts": 1797444900,
-   "hora": "16/12 18:15 UTC"
+   "titulo": "Nvidia’s stock heads for its biggest gain since the day of Jensen Huang’s return",
+   "link": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
+   "ts": 1797521700,
+   "hora": "17/12 15:35 UTC"
+  },
+  {
+   "fuente": "Yahoo Finance",
+   "titulo": "The Stock Market Just Started December in a Way Seen Only 7 Times in 99 Years. History Says What Comes Next.",
+   "link": "https://www.fool.com/investing/2026/12/17/the-stock-market-just-started-december-in-a-way-seen-only-7-times-in-99-years-history-says-what-comes-next/?.tsrc=rss",
+   "ts": 1797521641,
+   "hora": "17/12 15:34 UTC"
+  },
+  {
+   "fuente": "CNBC",
+   "titulo": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+   "link": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
+   "ts": 1797521443,
+   "hora": "17/12 15:30 UTC"
+  },
+  {
+   "fuente": "MarketWatch",
+   "titulo": "We planned a trip to Italy on our Social Security budget — and saved hundreds of dollars by using AI",
+   "link": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
+   "ts": 1797521400,
+   "hora": "17/12 15:30 UTC"
+  },
+  {
+   "fuente": "MarketWatch",
+   "titulo": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
+   "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+   "ts": 1797520500,
+   "hora": "17/12 15:15 UTC"
+  },
+  {
+   "fuente": "Yahoo Finance",
+   "titulo": "Jobless Claims Decreased More Than Expected",
+   "link": "https://finance.yahoo.com/economy/articles/jobless-claims-decreased-more-expected-151100338.html?.tsrc=rss",
+   "ts": 1797520260,
+   "hora": "17/12 15:11 UTC"
+  },
+  {
+   "fuente": "MarketWatch",
+   "titulo": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
+   "link": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
+   "ts": 1797520200,
+   "hora": "17/12 15:10 UTC"
+  },
+  {
+   "fuente": "Yahoo Finance",
+   "titulo": "Bruker Climbs 30.2% in a Year: What's Fueling the Stock?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/bruker-climbs-30-2-whats-151000379.html?.tsrc=rss",
+   "ts": 1797520200,
+   "hora": "17/12 15:10 UTC"
+  },
+  {
+   "fuente": "CNBC",
+   "titulo": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
+   "link": "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
+   "ts": 1797520101,
+   "hora": "17/12 15:08 UTC"
+  },
+  {
+   "fuente": "MarketWatch",
+   "titulo": "Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
+   "link": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
+   "ts": 1797520080,
+   "hora": "17/12 15:08 UTC"
   },
   {
    "fuente": "MarketWatch",
    "titulo": "My best friend paused paying off her $61,000 in student loans for years. Here’s what experts say she should do.",
    "link": "https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories",
-   "ts": 1797444840,
-   "hora": "16/12 18:14 UTC"
+   "ts": 1797520020,
+   "hora": "17/12 15:07 UTC"
   },
   {
    "fuente": "Yahoo Finance",
-   "titulo": "Why Bitcoin Is Down Again",
-   "link": "https://www.fool.com/investing/2026/12/16/why-bitcoin-is-down-again/?.tsrc=rss",
-   "ts": 1797444662,
-   "hora": "16/12 18:11 UTC"
-  },
-  {
-   "fuente": "FT",
-   "titulo": "UK investment trusts undergo biggest manager shake-up on record",
-   "link": "https://www.ft.com/content/a389dd25-d941-4364-a59f-eba95516337a?syn-25a6b1a6=1",
-   "ts": 1797444630,
-   "hora": "16/12 18:10 UTC"
+   "titulo": "The Stock Market Is Flashing Warning Signs. Here's Why I Just Invested $3,000 in This Dividend ETF.",
+   "link": "https://www.fool.com/investing/2026/12/17/the-stock-market-is-flashing-warning-signs-here-s-why-i-just-invested-usd3-000-in-this-dividend-etf/?.tsrc=rss",
+   "ts": 1797519961,
+   "hora": "17/12 15:06 UTC"
   },
   {
    "fuente": "Yahoo Finance",
-   "titulo": "Does GRAIL Stock's Climb Since March Change Your View?",
-   "link": "https://www.trefis.com/stock/gral/articles/635224/does-grail-stock-s-climb-since-march-change-your-view/2026-12-16?.tsrc=rss",
-   "ts": 1797444588,
-   "hora": "16/12 18:09 UTC"
-  },
-  {
-   "fuente": "MarketWatch",
-   "titulo": "How AI helped us plan a trip to Italy on our Social Security budget — and save hundreds of dollars",
-   "link": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
-   "ts": 1797444240,
-   "hora": "16/12 18:04 UTC"
+   "titulo": "Should You Continue to Hold Abbott Stock in Your Portfolio?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/continue-hold-abbott-stock-portfolio-150200928.html?.tsrc=rss",
+   "ts": 1797519720,
+   "hora": "17/12 15:02 UTC"
   },
   {
    "fuente": "Yahoo Finance",
-   "titulo": "Gains Intensify as the Rest of the Market Follows Tech Stocks' Lead",
-   "link": "https://finance.yahoo.com/m/eeb2a656-70b1-357c-90b3-5f4f90b9364f/gains-intensify-as-the-rest.html?.tsrc=rss",
-   "ts": 1797444139,
-   "hora": "16/12 18:02 UTC"
+   "titulo": "Cboe Vs S&P Global: Which Stock Is The Better Buy?",
+   "link": "https://www.trefis.com/stock/cboe/articles/635737/cboe-vs-s-p-global-which-stock-is-the-better-buy/2026-12-17?.tsrc=rss",
+   "ts": 1797519570,
+   "hora": "17/12 14:59 UTC"
+  },
+  {
+   "fuente": "Yahoo Finance",
+   "titulo": "Founder-Led Giants Leading the Next Wave of Market Innovation",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/founder-led-giants-leading-next-145600320.html?.tsrc=rss",
+   "ts": 1797519360,
+   "hora": "17/12 14:56 UTC"
+  },
+  {
+   "fuente": "Yahoo Finance",
+   "titulo": "PL Falls 28% in 3 Months as Contracts Grow. Is a Recovery in Sight?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/pl-falls-28-3-months-145600802.html?.tsrc=rss",
+   "ts": 1797519360,
+   "hora": "17/12 14:56 UTC"
+  },
+  {
+   "fuente": "Yahoo Finance",
+   "titulo": "Diageo Plc (DEO) Is Gaining Traction From Its New Operating Strategy",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/diageo-plc-deo-gaining-traction-145323018.html?.tsrc=rss",
+   "ts": 1797519203,
+   "hora": "17/12 14:53 UTC"
   },
   {
    "fuente": "CNBC",
-   "titulo": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
-   "link": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
-   "ts": 1797444101,
-   "hora": "16/12 18:01 UTC"
+   "titulo": "Chipotle’s removal of nonstick grill liners may be a tougher sell for other chains",
+   "link": "https://www.cnbc.com/2026/12/17/chipotle-nonstick-grill-liners.html",
+   "ts": 1797518782,
+   "hora": "17/12 14:46 UTC"
+  },
+  {
+   "fuente": "CNBC",
+   "titulo": "New York City Council votes on delivery bill Amazon has fought for months",
+   "link": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+   "ts": 1797518363,
+   "hora": "17/12 14:39 UTC"
   },
   {
    "fuente": "Yahoo Finance",
-   "titulo": "What the latest VIX spike may be trying to tell investors",
-   "link": "https://finance.yahoo.com/video/what-the-latest-vix-spike-may-be-trying-to-tell-investors-175831474.html?.tsrc=rss",
-   "ts": 1797443911,
-   "hora": "16/12 17:58 UTC"
-  },
-  {
-   "fuente": "CNBC",
-   "titulo": "United Airlines taps former American exec Raja to run lucrative loyalty program",
-   "link": "https://www.cnbc.com/2026/12/16/united-airlines-vasu-raja-mileageplus.html",
-   "ts": 1797443848,
-   "hora": "16/12 17:57 UTC"
-  },
-  {
-   "fuente": "CNBC",
-   "titulo": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
-   "link": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
-   "ts": 1797443521,
-   "hora": "16/12 17:52 UTC"
+   "titulo": "Estee Lauder Stock Up 13% in the Past 3 Months: Is It Still a Buy?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/estee-lauder-stock-13-past-143400064.html?.tsrc=rss",
+   "ts": 1797518040,
+   "hora": "17/12 14:34 UTC"
   },
   {
    "fuente": "Yahoo Finance",
-   "titulo": "Are You Underestimating CSX Stock's Risk?",
-   "link": "https://www.trefis.com/stock/csx/articles/635199/are-you-underestimating-csx-stock-s-risk/2026-12-16?.tsrc=rss",
-   "ts": 1797443501,
-   "hora": "16/12 17:51 UTC"
+   "titulo": "The Stock Market Relief Rally Rages On",
+   "link": "https://finance.yahoo.com/m/9ed7e802-4297-3ec7-b69f-2cb878afcddc/the-stock-market-relief-rally.html?.tsrc=rss",
+   "ts": 1797517902,
+   "hora": "17/12 14:31 UTC"
+  },
+  {
+   "fuente": "CNBC",
+   "titulo": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+   "link": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+   "ts": 1797517801,
+   "hora": "17/12 14:30 UTC"
+  },
+  {
+   "fuente": "CNBC",
+   "titulo": "SpaceX shares could reach Trump Accounts Tuesday, Musk says",
+   "link": "https://www.cnbc.com/2026/12/17/trump-accounts-spacex-shares.html",
+   "ts": 1797517544,
+   "hora": "17/12 14:25 UTC"
+  },
+  {
+   "fuente": "CNBC",
+   "titulo": "Proptech funding falls in 2026, but construction is a clear winner",
+   "link": "https://www.cnbc.com/2026/12/17/proptech-funding-falls-in-2026-but-construction-is-a-clear-winner.html",
+   "ts": 1797516269,
+   "hora": "17/12 14:04 UTC"
+  },
+  {
+   "fuente": "BCE",
+   "titulo": "Christine Lagarde, Boris Vujčić: Monetary policy statement",
+   "link": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+   "ts": 1797516000,
+   "hora": "17/12 14:00 UTC"
   },
   {
    "fuente": "Yahoo Finance",
-   "titulo": "Stock Market Midday, Dec. 16: Markets Muted, Micron Gains 6%",
-   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-midday-dec-16-markets-muted-micron-gains-6/?.tsrc=rss",
-   "ts": 1797442709,
-   "hora": "16/12 17:38 UTC"
+   "titulo": "Why Costco Stock Beat McDonald's, 289% To 69%",
+   "link": "https://www.trefis.com/stock/cost/articles/635454/why-costco-stock-beat-mcdonald-s-289-to-69/2026-12-17?.tsrc=rss",
+   "ts": 1797515823,
+   "hora": "17/12 13:57 UTC"
   },
   {
-   "fuente": "MarketWatch",
-   "titulo": "Software stocks could stage a comeback next year — and these 6 were just named top picks",
-   "link": "https://www.marketwatch.com/story/software-stocks-could-stage-a-comeback-next-year-and-these-6-were-just-named-top-picks-6aa632b5?mod=mw_rss_topstories",
-   "ts": 1797442500,
-   "hora": "16/12 17:35 UTC"
-  },
-  {
-   "fuente": "Yahoo Finance",
-   "titulo": "Volatility's The Price of Admission Says Ponczek",
-   "link": "https://finance.yahoo.com/video/volatilitys-price-admission-says-ponczek-173154886.html?.tsrc=rss",
-   "ts": 1797442314,
-   "hora": "16/12 17:31 UTC"
-  },
-  {
-   "fuente": "MarketWatch",
-   "titulo": "Nvidia’s stock edges higher, but the company’s challenges are mounting",
-   "link": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
-   "ts": 1797441360,
-   "hora": "16/12 17:16 UTC"
-  },
-  {
-   "fuente": "FT",
-   "titulo": "Pound sinks after inflation data casts doubt on extent of rate rises",
-   "link": "https://www.ft.com/content/555446e9-b171-45e0-9788-4eaa1b84a55e?syn-25a6b1a6=1",
-   "ts": 1797441126,
-   "hora": "16/12 17:12 UTC"
+   "fuente": "BCE",
+   "titulo": "Monetary policy decisions",
+   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+   "ts": 1797513300,
+   "hora": "17/12 13:15 UTC"
   },
   {
    "fuente": "CNBC",
-   "titulo": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
-   "link": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
-   "ts": 1797439182,
-   "hora": "16/12 16:39 UTC"
+   "titulo": "'Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend",
+   "link": "https://www.cnbc.com/2026/12/17/dunesday-disney-vs-warner-bros-opening-weekend.html",
+   "ts": 1797512101,
+   "hora": "17/12 12:55 UTC"
   },
   {
    "fuente": "FT",
-   "titulo": "Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade",
-   "link": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1",
-   "ts": 1797438993,
-   "hora": "16/12 16:36 UTC"
-  },
-  {
-   "fuente": "FT",
-   "titulo": "Top Fed official warns of threat to financial stability from AI boom",
-   "link": "https://www.ft.com/content/23ab4256-96d2-4321-b0ef-de661412e14e?syn-25a6b1a6=1",
-   "ts": 1797438549,
-   "hora": "16/12 16:29 UTC"
+   "titulo": "Is the market too bearish on oil?",
+   "link": "https://www.ft.com/content/9e4dd02c-427a-4efd-b92a-b1d263303ad2?syn-25a6b1a6=1",
+   "ts": 1797508802,
+   "hora": "17/12 12:00 UTC"
   },
   {
    "fuente": "CNBC",
-   "titulo": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
-   "link": "https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html",
-   "ts": 1797434827,
-   "hora": "16/12 15:27 UTC"
+   "titulo": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
+   "link": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
+   "ts": 1797508801,
+   "hora": "17/12 12:00 UTC"
   },
   {
    "fuente": "FT",
-   "titulo": "Nvidia stock halves from October’s record high",
-   "link": "https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867?syn-25a6b1a6=1",
-   "ts": 1797432973,
-   "hora": "16/12 14:56 UTC"
-  },
-  {
-   "fuente": "CNBC",
-   "titulo": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-   "link": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
-   "ts": 1797425728,
-   "hora": "16/12 12:55 UTC"
+   "titulo": "Europe’s monetary plumbing",
+   "link": "https://www.ft.com/content/d7d65b4f-bce8-44ab-89ef-91538baa852c?syn-25a6b1a6=1",
+   "ts": 1797489006,
+   "hora": "17/12 06:30 UTC"
   },
   {
    "fuente": "FT",
-   "titulo": "The world should tell China to strengthen its currency",
-   "link": "https://www.ft.com/content/805a508b-e611-4828-8f6d-f88eb74dea27",
-   "ts": 1797421447,
-   "hora": "16/12 11:44 UTC"
+   "titulo": "Reliance and Repsol join forces to drill Venezuelan oil",
+   "link": "https://www.ft.com/content/efbbbf96-8920-428d-8816-324e23da71a5?syn-25a6b1a6=1",
+   "ts": 1797488803,
+   "hora": "17/12 06:26 UTC"
   },
   {
    "fuente": "FT",
-   "titulo": "A little Christmas cheer for stocks",
-   "link": "https://www.ft.com/content/23b80ef5-7937-4d0b-bc19-03f0ff35d9ab?syn-25a6b1a6=1",
-   "ts": 1797402604,
-   "hora": "16/12 06:30 UTC"
+   "titulo": "Miss the short sellers yet?",
+   "link": "https://www.ft.com/content/5c786d9a-fc8a-4a87-a435-9c8f8878bf3f",
+   "ts": 1797487206,
+   "hora": "17/12 06:00 UTC"
   },
   {
    "fuente": "FT",
-   "titulo": "UK fintech survivors show the value of hard-won self-knowledge",
-   "link": "https://www.ft.com/content/3cfc59a2-83e5-4160-836f-aa9e9e0d2c22?syn-25a6b1a6=1",
-   "ts": 1797397224,
-   "hora": "16/12 05:00 UTC"
+   "titulo": "US and UK banks enjoy $2.2tn boost from watered-down capital rules",
+   "link": "https://www.ft.com/content/ac36022c-be20-4b5e-943e-bae562df7d25?syn-25a6b1a6=1",
+   "ts": 1797483616,
+   "hora": "17/12 05:00 UTC"
   },
   {
    "fuente": "FT",
-   "titulo": "UK regulator apologises after scrapping car finance redress scheme",
-   "link": "https://www.ft.com/content/00cd2b9f-fe96-44cc-b71d-94fd2b794ed1?syn-25a6b1a6=1",
-   "ts": 1797397224,
-   "hora": "16/12 05:00 UTC"
+   "titulo": "BP just made itself a more attractive takeover target",
+   "link": "https://www.ft.com/content/582fcaaa-c875-46a4-bd55-05f9d0c257d3?syn-25a6b1a6=1",
+   "ts": 1797483616,
+   "hora": "17/12 05:00 UTC"
   },
   {
    "fuente": "FT",
-   "titulo": "EU and UK close to steel tariffs deal, says Brussels trade negotiator",
-   "link": "https://www.ft.com/content/eda016ec-f37c-49dc-9dff-201f8d81d844?syn-25a6b1a6=1",
-   "ts": 1797397215,
-   "hora": "16/12 05:00 UTC"
+   "titulo": "The ghosts of corrections past",
+   "link": "https://www.ft.com/content/4ee03488-a81c-4dad-91e3-bf3e5d8b79a3?syn-25a6b1a6=1",
+   "ts": 1797483616,
+   "hora": "17/12 05:00 UTC"
   },
   {
    "fuente": "FT",
-   "titulo": "Investors hunt for bonds poised to benefit from 2027 rate cuts",
-   "link": "https://www.ft.com/content/0f3f155a-5055-476a-a3db-350149d33a6c?syn-25a6b1a6=1",
-   "ts": 1797397214,
-   "hora": "16/12 05:00 UTC"
+   "titulo": "CVC sues rival investors alleging they seized UK outdoor furniture business",
+   "link": "https://www.ft.com/content/e8e3d5df-382c-49fb-ae63-527f7b757499?syn-25a6b1a6=1",
+   "ts": 1797483609,
+   "hora": "17/12 05:00 UTC"
+  },
+  {
+   "fuente": "FT",
+   "titulo": "‘Not for the faint-hearted’: What happens when Apollo buys your airline",
+   "link": "https://www.ft.com/content/e4417947-dc10-4fb5-9375-2734f1d5021c?syn-25a6b1a6=1",
+   "ts": 1797483609,
+   "hora": "17/12 05:00 UTC"
+  },
+  {
+   "fuente": "FT",
+   "titulo": "Adyen is fintech’s answer to the luxury ‘dupe’ trend",
+   "link": "https://www.ft.com/content/4d775c22-bf77-4dc3-a53a-e5d28714ce05?syn-25a6b1a6=1",
+   "ts": 1797483609,
+   "hora": "17/12 05:00 UTC"
+  },
+  {
+   "fuente": "FT",
+   "titulo": "Anthropic data centre partner pays steep borrowing cost on $5bn debt sale",
+   "link": "https://www.ft.com/content/6fbf3c08-04f2-4a45-9553-7e4ffdb92c02?syn-25a6b1a6=1",
+   "ts": 1797466441,
+   "hora": "17/12 00:14 UTC"
   }
  ],
  "mercados": [
   {
    "nombre": "DXY",
    "ticker": "DX-Y.NYB",
-   "precio": 106.601,
-   "var_1d": 0.83,
-   "var_semana": 1.87
+   "precio": 106.226,
+   "var_1d": -0.37,
+   "var_semana": 1.52
   },
   {
    "nombre": "Bono 10 años EE.UU.",
    "ticker": "^TNX",
-   "precio": 4.891,
-   "var_1d": 1.07,
-   "var_semana": -3.64
+   "precio": 4.969,
+   "var_1d": 1.51,
+   "var_semana": -1.06
   },
   {
    "nombre": "S&P 500 (fut.)",
    "ticker": "ES=F",
-   "precio": 7038.0,
-   "var_1d": 2.01,
-   "var_semana": -2.67
+   "precio": 7209.0,
+   "var_1d": 3.4,
+   "var_semana": -0.31
   },
   {
    "nombre": "Nasdaq 100 (fut.)",
    "ticker": "NQ=F",
-   "precio": 26513.5,
-   "var_1d": 2.97,
-   "var_semana": 0.09
+   "precio": 27424.5,
+   "var_1d": 4.48,
+   "var_semana": 3.52
   },
   {
    "nombre": "VIX",
    "ticker": "^VIX",
-   "precio": 23.51,
-   "var_1d": -7.44,
-   "var_semana": 27.36
+   "precio": 21.1,
+   "var_1d": -11.23,
+   "var_semana": -2.63
   },
   {
    "nombre": "Bitcoin",
    "ticker": "BTC-USD",
-   "precio": 43731.3086,
-   "var_1d": -1.14,
-   "var_semana": -7.75
+   "precio": 45556.3008,
+   "var_1d": 3.56,
+   "var_semana": -3.68
   },
   {
    "nombre": "Ethereum",
    "ticker": "ETH-USD",
-   "precio": 1349.29,
-   "var_1d": -2.2,
-   "var_semana": -6.44
+   "precio": 1467.27,
+   "var_1d": 7.98,
+   "var_semana": 2.69
   },
   {
    "nombre": "Oro",
    "ticker": "GC=F",
-   "precio": 3661.1001,
-   "var_1d": -2.06,
-   "var_semana": -3.27
+   "precio": 3692.7,
+   "var_1d": 1.48,
+   "var_semana": -2.43
   },
   {
    "nombre": "Petróleo WTI",
    "ticker": "CL=F",
-   "precio": 78.47,
-   "var_1d": 3.14,
-   "var_semana": -3.82
+   "precio": 80.87,
+   "var_1d": 3.23,
+   "var_semana": -0.88
   },
   {
    "nombre": "EUR/USD",
    "ticker": "EURUSD=X",
-   "precio": 1.0668,
-   "var_1d": -0.7,
-   "var_semana": -1.63
+   "precio": 1.0715,
+   "var_1d": -0.42,
+   "var_semana": -0.91
   },
   {
    "nombre": "USD/JPY",
    "ticker": "JPY=X",
-   "precio": 162.242,
-   "var_1d": 0.3,
-   "var_semana": 1.04
+   "precio": 161.472,
+   "var_1d": -0.2,
+   "var_semana": 0.33
   }
  ],
  "analisis": {
-  "titular": "Mañana decide el BoE y el BCE con suba de 25 pb en el consenso, en un mercado que ya descuenta suba de la Fed, con tasa a 10 años en 4,89% y petróleo subiendo por Irán/Hormuz.",
-  "resumen": "El Nasdaq rebota fuerte (NQ +2,97% en el día, semis +5%) después de una semana fea: VIX +27% y S&P -2,7% semanal. El dólar sube (DXY 106,6, EUR/USD 1,0668) y el 10 años está en 4,89%, con titulares sobre probabilidades elevadas de suba de la Fed. El petróleo avanza (WTI +3,1%) por los ataques de Irán a buques cerca de Ormuz, el oro cae 2% y Bitcoin sigue débil (43.731, -7,75% en la semana). Hay tensión de fondo: bancos en bear market, Nvidia a la mitad de su máximo de octubre y advertencias de desaceleración desde los bonos.",
+  "titular": "Jueves de bancos centrales: BoE (09:00) y BCE (10:15) con alzas de 25 pb en el consenso, BOJ de madrugada, y el 10 años en 4,97% con petróleo subiendo por Irán.",
+  "resumen": "Los futuros vienen fuertes (Nasdaq +4,5%, S&P +3,4% en 1 día) y el VIX cae 11% a 21,1, pero el rendimiento del 10 años sube a 4,97% y el WTI sube 3% a 80,9 por los ataques de Irán a petroleros. El DXY retrocede 0,37% a 106,2, aunque en la semana sigue +1,5%. Bitcoin rebota 3,6% a 45,6k, pero con salida de fondos según Yahoo. El riesgo central es que una sorpresa hawkish de BoE/BCE, sumada al petróleo y al comentario de Goolsbee sobre inflación por IA, empuje los rendimientos y frene el rally tecnológico.",
   "sesgo": "mixto",
   "mueve_mercado": [
    {
-    "tema": "BoE y BCE mañana, con suba de tasas en consenso",
+    "tema": "BCE: decisión, comunicado y conferencia de Lagarde (10:15 y 10:45)",
     "puntaje": 5,
-    "por_que": "Ambos esperan +25 pb (BoE 4,25%, BCE refi 2,90%) y el voto del BoE viene dividido (5-0-4). Conferencia de Lagarde a las 10:45. Con la Fed también en modo suba, cualquier sorpresa mueve tasas globales.",
-    "activos": "Mensaje hawkish: yields y DXY al alza, Nasdaq y BTC presionados. Mensaje dovish o pausa: yields abajo y alivio para tech, con EUR y GBP débiles."
+    "por_que": "El consenso es una suba de 25 pb, de 2,65% a 2,90%. Lo que mueve el mercado es la guía futura, no la tasa en sí.",
+    "activos": "Tono hawkish: EUR sube, DXY baja, rendimientos globales suben, presión sobre Nasdaq y BTC. Tono dovish: lo contrario, con el DXY rebotando."
    },
    {
-    "tema": "Probabilidad de suba de la Fed y 10 años en 4,89%",
+    "tema": "BoE: tasa, votos y resumen (09:00)",
     "puntaje": 5,
-    "por_que": "Los titulares hablan de odds elevadas de suba (rendimientos canadienses subiendo por eso). El 10 años subió 1,07% en el día. El calendario que me pasaste no trae eventos de la Fed.",
-    "activos": "Más suba descontada: DXY arriba, Nasdaq y BTC abajo. Si el mercado ve desaceleración, los yields caen y el dólar cede."
+    "por_que": "El consenso es una suba de 25 pb, de 4,00% a 4,25%. El reparto de votos (consenso 5-0-4, previo 9-0-0) define si el mensaje es hawkish o dovish.",
+    "activos": "GBP y DXY directos. Si hay más votos a favor de subir de lo esperado, suben los rendimientos globales. Si el reparto es dividido y dovish, alivio en bonos."
    },
    {
-    "tema": "Retail Sales EE.UU.",
+    "tema": "Petróleo e Irán (WTI +3%, ataques a petroleros)",
     "puntaje": 4,
-    "por_que": "Consenso: core -0,1% (previo 0,6%) y general 0,0%. Según los titulares ya salió ('Markets Parse Retail Sales Data') pero no tengo el número. Define si la historia es consumo fuerte (suba de Fed) o desaceleración.",
-    "activos": "Ver datos_clave."
+    "por_que": "Un petróleo en alza reaviva la inflación justo con los bancos centrales en modo restrictivo y el 10 años cerca de 5%.",
+    "activos": "Petróleo y oro arriba, rendimientos al alza, presión sobre el Nasdaq si escala. Dólar con sesgo de refugio."
    },
    {
-    "tema": "Irán / Estrecho de Ormuz",
+    "tema": "BOJ mañana 00:30 (con USD/JPY en 161,5)",
     "puntaje": 4,
-    "por_que": "Irán intensifica ataques a petroleros. WTI en 78,47 (+3,1% en el día). Un petróleo más caro alimenta inflación y presiona a los bancos centrales.",
-    "activos": "Petróleo arriba, yields y DXY con sesgo alcista, tech vulnerable si escala. Puede ser refugio para el dólar."
+    "por_que": "El consenso apunta a una suba (<1,50% vs <1,25% previo). Con el yen tan débil, cualquier sorpresa mueve el carry trade global.",
+    "activos": "Si el BOJ sube o suena hawkish, el yen se fortalece, USD/JPY cae y puede haber deshacimiento de carry (malo para Nasdaq y BTC). Si no sube y no da guía, USD/JPY va para arriba."
    },
    {
-    "tema": "Nvidia / IA",
-    "puntaje": 4,
-    "por_que": "La acción está a la mitad de su máximo de octubre, hay escándalo por Huang con investigación del fiscal de NY, y mañana el Senado cuestiona a Lutnick por Nvidia. Además, un funcionario de la Fed advirtió sobre riesgo financiero por el boom de IA. Hoy los semis rebotan con fuerza.",
-    "activos": "Nasdaq depende de NVDA y semis: el rebote puede cortarse con cualquier titular negativo."
-   },
-   {
-    "tema": "Sector bancario en bear market y advertencias desde los bonos",
+    "tema": "Rendimiento del 10 años y comentario de Goolsbee (IA como amenaza inflacionaria)",
     "puntaje": 3,
-    "por_que": "Racha perdedora récord de bancos, y MarketWatch señala que el mercado de bonos advierte cada vez más sobre desaceleración. Suma el sentimiento de constructoras en mínimo de 15 años.",
-    "activos": "Riesgo de estrés financiero: pesa sobre S&P y sube la volatilidad (VIX 23,5)."
+    "por_que": "El 10 años sube 1,5% en el día hasta 4,97%. Un miembro de la Fed marca riesgo de inflación y refuerza la idea de tasas altas.",
+    "activos": "Un 10 años cerca o por encima de 5% es un freno para el Nasdaq y BTC, y apoya al dólar."
    },
    {
-    "tema": "Libra tras el CPI UK",
+    "tema": "Nvidia/chips y rally tecnológico",
     "puntaje": 3,
-    "por_que": "FT: la libra se hundió porque la inflación sembró dudas sobre cuánto va a subir el BoE. El dato de hoy (3,7% vs 3,6% previo) ya habría salido, pero no tengo el número real.",
-    "activos": "GBP débil, DXY con apoyo. Condiciona el tono del BoE de mañana."
+    "por_que": "Nvidia va por su mayor suba en meses, y Lutnick recibe críticas bipartidistas por el manejo de los chips. Es el motor del Nasdaq (+4,5%).",
+    "activos": "Nasdaq depende de que se sostenga Nvidia. Si se da vuelta, el movimiento puede ser fuerte."
    },
    {
-    "tema": "Cripto",
-    "puntaje": 3,
-    "por_que": "BTC -1,14% en el día y -7,75% en la semana, ETH -2,2%, XRP cayendo. No se ve catalizador propio: sigue la liquidez y los yields. Falló CoinDesk, así que hay poca cobertura cripto.",
-    "activos": "BTC reacciona a DXY y yields. Si suben ambos, presión bajista."
-   },
-   {
-    "tema": "PMIs flash Europa/UK",
+    "tema": "Philly Fed (10:30) y reclamos de desempleo",
     "puntaje": 2,
-    "por_que": "Impacto medio, y por la hora ya habrían salido. Alemania manufacturero 54,8 (previo 55,0) y servicios 54,6 (previo 54,0). Sirve de contexto para BCE y BoE.",
-    "activos": "Impacto limitado en activos de EE.UU."
+    "por_que": "Dato regional de actividad. Los reclamos de desempleo bajaron más de lo esperado según Yahoo, pero no tengo las cifras.",
+    "activos": "Efecto moderado en el DXY y el 10 años. Un dato fuerte sumado a los reclamos suma presión a los rendimientos."
    }
   ],
   "datos_clave": [
    {
-    "evento": "Retail Sales y Core Retail Sales m/m (EE.UU.)",
-    "cuando": "Hoy 10:30 (según titulares, ya publicado; no tengo el resultado)",
-    "consenso": "General 0,0% / Core -0,1%",
-    "previo": "General 0,2% / Core 0,6%",
-    "espera_mercado": "Enfriamiento del consumo tras un mes fuerte en el core.",
-    "sorpresa_alza": "General ≥ +0,3% o core ≥ +0,2% (criterio mío)",
-    "sorpresa_baja": "General ≤ -0,3% o core ≤ -0,4% (criterio mío)",
+    "evento": "Bank of England: tasa oficial y votos MPC",
+    "cuando": "Hoy 09:00",
+    "consenso": "4,25% (votos 5-0-4)",
+    "previo": "4,00% (votos 9-0-0)",
+    "espera_mercado": "Suba de 25 pb con un comité dividido. El orden de los votos del consenso es ambiguo en la fuente.",
+    "sorpresa_alza": "Más de 5 votos por subir, o una suba de 50 pb.",
+    "sorpresa_baja": "Mantiene en 4,00% o la suba sale con 4 o menos votos a favor.",
     "reaccion": {
-     "dolar": "Alza: DXY sube. Baja: DXY cae, aunque un dato muy flojo puede dar rebote por refugio.",
-     "bonos": "Alza: 10 años sube por encima de 4,89% con más suba de Fed descontada. Baja: yields caen.",
-     "nasdaq": "Alza: presión por tasas. Baja: alivio por tasas, pero hay riesgo de miedo a recesión.",
-     "bitcoin": "Alza: débil por DXY y yields. Baja: leve rebote si caen los yields."
+     "dolar": "Sorpresa hawkish: GBP sube y DXY cede un poco. Sorpresa dovish: GBP cae y DXY sube.",
+     "bonos": "Hawkish: rendimientos globales suben y el 10 años presiona 5%. Dovish: alivio de 3-5 pb.",
+     "nasdaq": "Hawkish: presión moderada. Dovish: apoyo al rally.",
+     "bitcoin": "Hawkish: cae junto con el Nasdaq. Dovish: sigue el rebote."
     }
    },
    {
-    "evento": "Official Bank Rate, votos MPC y resumen (BoE)",
-    "cuando": "Mañana 09:00",
-    "consenso": "4,25% (suba de 25 pb), votos 5-0-4",
-    "previo": "4,00%, votos 9-0-0",
-    "espera_mercado": "Suba de 25 pb con comité dividido; el orden de los votos del formato no es claro con lo que tengo.",
-    "sorpresa_alza": "Tasa en 4,50%, o voto mucho más inclinado a la suba que 5-0-4",
-    "sorpresa_baja": "Mantiene en 4,00%, o suba con apenas una minoría votando suba, más guía dovish",
-    "reaccion": {
-     "dolar": "Hawkish: GBP sube y DXY cede. Dovish: GBP cae y DXY sube, con efecto moderado.",
-     "bonos": "Hawkish: yields globales suben, incluido el 10 años de EE.UU. Dovish: bajan.",
-     "nasdaq": "Hawkish: leve presión. Dovish: leve alivio.",
-     "bitcoin": "Sigue al DXY: sube si el dólar cede, baja si se fortalece."
-    }
-   },
-   {
-    "evento": "Main Refinancing Rate, comunicado y conferencia de Lagarde (BCE)",
-    "cuando": "Mañana 10:15 (decisión) y 10:45 (conferencia)",
-    "consenso": "2,90% (suba de 25 pb)",
+    "evento": "BCE: tasa de refinanciación y conferencia de Lagarde",
+    "cuando": "Hoy 10:15 (decisión) y 10:45 (conferencia)",
+    "consenso": "2,90%",
     "previo": "2,65%",
-    "espera_mercado": "Suba de 25 pb y tono atento a la inflación; el foco es la guía para 2027.",
-    "sorpresa_alza": "Tasa en 3,15% (+50 pb) o guía de más subas",
-    "sorpresa_baja": "Mantiene en 2,65% o sugiere pausa",
+    "espera_mercado": "Suba de 25 pb. El foco está en si Lagarde deja la puerta abierta a más subas.",
+    "sorpresa_alza": "Suba de 50 pb, o 25 pb con guía de más subas.",
+    "sorpresa_baja": "Mantiene en 2,65% o sube 25 pb con tono de pausa.",
     "reaccion": {
-     "dolar": "Hawkish: EUR sube (hoy en 1,0668) y DXY baja. Dovish: EUR cae y DXY se fortalece.",
-     "bonos": "Hawkish: bunds y Treasuries suben en yield. Dovish: bajan.",
-     "nasdaq": "Hawkish: tech sufre por tasas largas. Dovish: respiro.",
-     "bitcoin": "Lo mueve vía dólar y yields: se beneficia de un DXY más débil."
+     "dolar": "Hawkish: EUR/USD arriba de 1,0715 y DXY por debajo de 106. Dovish: EUR/USD cae y DXY sube.",
+     "bonos": "Hawkish: Bund y Treasuries suben en rendimiento. Dovish: bajan.",
+     "nasdaq": "Hawkish: toma de ganancias en tecnología. Dovish: sostiene el rally.",
+     "bitcoin": "Reacciona al Nasdaq y a la liquidez: pierde con hawkish, gana con dovish."
     }
    },
    {
     "evento": "Philly Fed Manufacturing Index",
-    "cuando": "Mañana 10:30",
+    "cuando": "Hoy 10:30",
     "consenso": "12,3",
     "previo": "6,3",
-    "espera_mercado": "Mejora de la actividad manufacturera regional.",
-    "sorpresa_alza": "Por encima de 18 (criterio mío)",
-    "sorpresa_baja": "Por debajo de 5 (criterio mío)",
+    "espera_mercado": "Mejora marcada de la actividad manufacturera regional.",
+    "sorpresa_alza": "Más de 18",
+    "sorpresa_baja": "Menos de 6 (por debajo del previo)",
     "reaccion": {
-     "dolar": "Alza: DXY apenas arriba. Baja: apenas abajo.",
-     "bonos": "Alza: yields suben, con más sustento para la Fed. Baja: yields bajan.",
-     "nasdaq": "Impacto chico. Un número muy flojo suma al miedo a desaceleración.",
-     "bitcoin": "Impacto marginal; sigue al DXY y a los yields."
+     "dolar": "Alto: DXY sube levemente. Bajo: DXY cae levemente.",
+     "bonos": "Alto: 10 años +2-4 pb. Bajo: baja de rendimiento.",
+     "nasdaq": "Alto: efecto neutro o leve negativo por rendimientos. Bajo: leve apoyo por menos presión de tasas, aunque con dudas de crecimiento.",
+     "bitcoin": "Efecto menor, sigue al Nasdaq y a los rendimientos."
+    }
+   },
+   {
+    "evento": "BOJ: tasa de política monetaria, comunicado y conferencia",
+    "cuando": "Mañana 00:30 (comunicado) y 03:30 (conferencia)",
+    "consenso": "<1,50%",
+    "previo": "<1,25%",
+    "espera_mercado": "Suba de 25 pb. Con USD/JPY en 161,5, el mercado vigila la guía y una posible intervención.",
+    "sorpresa_alza": "Suba más agresiva o guía de más subas rápidas.",
+    "sorpresa_baja": "Mantiene tasas o conferencia sin guía clara.",
+    "reaccion": {
+     "dolar": "Hawkish: USD/JPY cae con fuerza desde 161 y el DXY cede. Dovish: USD/JPY sube hacia nuevos máximos.",
+     "bonos": "Hawkish: sube el rendimiento de los JGB y puede contagiar al 10 años de EE.UU. Dovish: efecto menor.",
+     "nasdaq": "Hawkish: riesgo de deshacimiento de carry, presión. Dovish: sin efecto o leve apoyo.",
+     "bitcoin": "Hawkish: puede caer fuerte por carry y liquidez. Dovish: neutro."
+    }
+   },
+   {
+    "evento": "Reino Unido: ventas minoristas m/m",
+    "cuando": "Mañana 04:00",
+    "consenso": "-0,3%",
+    "previo": "0,7%",
+    "espera_mercado": "Caída moderada del consumo.",
+    "sorpresa_alza": "Mayor a 0,3%",
+    "sorpresa_baja": "Menor a -0,8%",
+    "reaccion": {
+     "dolar": "Sorpresa alta: GBP sube y DXY cede. Baja: GBP cae.",
+     "bonos": "Efecto menor en EE.UU. Impacto principalmente en los gilts.",
+     "nasdaq": "Sin efecto relevante.",
+     "bitcoin": "Sin efecto relevante."
+    }
+   },
+   {
+    "evento": "Universidad de Michigan: sentimiento revisado y expectativas de inflación",
+    "cuando": "Mañana 12:00",
+    "consenso": "Sentimiento 55,8 (expectativas de inflación sin consenso)",
+    "previo": "Sentimiento 55,7; expectativas de inflación 3,5%",
+    "espera_mercado": "Revisión casi sin cambios. Las expectativas de inflación son lo que importa, con el petróleo subiendo.",
+    "sorpresa_alza": "Sentimiento sobre 57, o inflación esperada sobre 3,7%.",
+    "sorpresa_baja": "Sentimiento bajo 54, o inflación esperada bajo 3,3%.",
+    "reaccion": {
+     "dolar": "Inflación esperada alta: DXY sube. Baja: DXY cede.",
+     "bonos": "Inflación alta: rendimientos suben, el 10 años presiona 5%. Baja: alivio.",
+     "nasdaq": "Inflación alta: presión. Baja: apoyo.",
+     "bitcoin": "Sigue al Nasdaq y a los rendimientos."
     }
    }
   ],
   "ruido": [
-   "Jeffries y su 'AI bill of rights': política sin efecto inmediato en precios",
-   "Principal CEO y ciberataque, Google/FTC por US$1.000 M, demandas de cuatro estados a las empresas de IA: no mueven el índice hoy",
-   "Whirlpool, Flex, Corpay, Accenture, Heico, RocketLab, AMD, GRAIL, CSX, Honeywell: movimientos de acciones individuales",
-   "Operación grande en opciones de Anthropic: curiosidad, no macro",
-   "Préstamo de US$5.000 M a empresa geotérmica y 'debanking' (Pirro/JPMorgan): ruido político",
-   "Mizuho biotech 2027, software 2027, Minshew, flying safer: notas de opinión o de largo plazo",
-   "Chips de Nvidia robados en camiones: anecdótico",
-   "UK: esquema de car finance, investment trusts, fintech: local sin impacto global",
-   "Notas de finanzas personales de MarketWatch (RMDs, préstamos estudiantiles, burnout, viaje a Italia)",
-   "Acuerdo de aranceles al acero UE-UK: interesa, pero con efecto marginal para tus activos",
-   "Rally navideño y 'Thank you for playing the markets': comentario sin dato duro"
+   "Congreso aprueba prohibir vehículos chinos: tema sectorial, sin impacto macro.",
+   "Caída de Thinkorswim (Schwab) y ciberseguridad: puntual, no sistémico.",
+   "Multa de la UE a TikTok: sin impacto en los activos que operás.",
+   "Votación sobre Epstein files y ética de Dr. Oz: político y de titulares, sin efecto en precios.",
+   "Acciones individuales (Iambic, Moderna/Merck, Opus Genetics, Investar, Applied Digital, etc.): no mueven los índices.",
+   "Cierres de bolsas de Noruega, Israel y Grecia: no relevantes para tu operativa.",
+   "Notas de Yahoo y MarketWatch (jubilación, ahorro, ETFs de dividendos, 'qué hacer ahora'): relleno de consumo minorista.",
+   "Acciones corporativas de Fed (Heritage State Bank, Peoples-Marion): trámite regulatorio.",
+   "EU Economic Summit (hoy y mañana): sin consenso ni dato duro, solo declaraciones.",
+   "Notas de FT sobre BP, CVC, Apollo y Adyen: corporativas, sin efecto macro."
   ],
-  "limitaciones": "Los titulares llegan hasta las 19:46 UTC del 16/12, bastante después de las 7:00 de Montevideo, y mencionan que ya salieron el CPI de UK y las Retail Sales de EE.UU. Sin embargo, no tengo los resultados reales, así que los eventos de 'Hoy' del calendario pueden estar desactualizados y mi lectura sobre ellos es solo de escenarios. Los precios parecen corresponder al cierre o a la tarde del 16/12. Falló CoinDesk (429), así que la cobertura cripto es pobre. El calendario no trae eventos ni datos de la Fed, pese a los titulares sobre suba. El orden de los votos del BoE (5-0-4) no está explicado. Los umbrales de sorpresa son criterio mío, no vienen de las fuentes."
+  "limitaciones": "Falló CoinDesk (error 429), así que hay poca cobertura específica de cripto; solo tengo la nota de Yahoo sobre salida de fondos. Las noticias traen horarios (hasta 16:18 UTC = 13:18 Montevideo) posteriores a las 7:00, incluida la decisión del BCE de las 13:15 UTC sin contenido. Revisá si el BCE ya salió y cuál fue el resultado real, porque no tengo el texto. Tampoco tengo la cifra de reclamos de desempleo, solo que fue mejor de lo esperado. Los datos de mercado son llamativos (Nasdaq +4,5% y S&P +3,4% en 1 día, VIX -11%, BTC en 45k, oro en 3.693) y conviene verificarlos en pantalla antes de operar. El consenso del BOJ viene como '<1,50%' y el de votos del BoE (5-0-4) no aclara el orden, así que ambos están interpretados. Los niveles de sorpresa que doy son criterios propios, no vienen de las fuentes."
  },
  "fallos": [
   "Noticias CoinDesk: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/"
  ],
- "fecha": "16/12/2026",
- "generado": "16/12/2026 17:00"
+ "fecha": "17/12/2026",
+ "generado": "17/12/2026 13:39"
 }
