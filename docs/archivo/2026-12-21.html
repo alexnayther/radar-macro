@@ -1,0 +1,2158 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0d1117">
+<title>Radar Macro · 21/12/2026</title>
+<style>
+:root{
+  --bg:#0d1117; --panel:#161b22; --panel2:#1c2330; --borde:#30363d;
+  --texto:#c9d1d9; --fuerte:#f0f6fc; --tenue:#8b949e; --acento:#1f6feb; --link:#58a6ff;
+  --sube:#3fb950; --baja:#f85149; --alerta:#d29922; --naranja:#db6d28; --verde2:#2ea043;
+  --violeta:#a371f7; --cian:#39c5cf; --cono:#e3b341;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--texto);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--link);text-decoration:none}
+main{max-width:760px;margin:0 auto;padding:0 16px 3rem}
+h1,h2,h3,h4{color:var(--fuerte)}
+h2{font-size:1.1rem;margin:1.8rem 0 .7rem;padding-bottom:.35rem;border-bottom:1px solid var(--borde)}
+.cab{padding:1rem 0 .4rem}
+.cab h1{margin:0;font-size:1.35rem}
+.cab .meta{color:var(--tenue);font-size:.85rem}
+.demo{display:inline-block;background:var(--alerta);color:#000;font-weight:700;font-size:.75rem;padding:.1rem .45rem;border-radius:6px;margin-left:.4rem;vertical-align:middle}
+.aviso-legal{font-size:.8rem;color:var(--tenue);border:1px dashed var(--borde);border-radius:10px;padding:.5rem .8rem;margin:.6rem 0}
+.tarjeta{background:var(--panel);border:1px solid var(--borde);border-radius:12px;padding:1rem;margin-bottom:.8rem}
+.titular{font-size:1.1rem;font-weight:600;color:var(--fuerte);margin:0 0 .5rem}
+.sesgo{display:inline-block;font-size:.78rem;font-weight:700;text-transform:uppercase;padding:.15rem .5rem;border-radius:6px;background:var(--panel2);border:1px solid var(--borde)}
+.sesgo.risk-on{color:var(--sube)}.sesgo.risk-off{color:var(--baja)}.sesgo.mixto,.sesgo.neutral{color:var(--alerta)}
+.mueve{display:flex;gap:.7rem;align-items:flex-start}
+.fuego{flex:none;width:2.2rem;height:2.2rem;border-radius:10px;display:grid;place-items:center;font-weight:800;color:#000}
+.p5{background:var(--baja)}.p4{background:var(--naranja)}.p3{background:var(--alerta)}.p2{background:#6e7681}.p1{background:#484f58;color:var(--texto)}
+.mueve h3{margin:0;font-size:1rem}
+.mueve p{margin:.25rem 0 0;font-size:.92rem}
+.tenue{color:var(--tenue)}
+.dato h3{margin:0 0 .3rem;font-size:1rem}
+.dato .fila{display:flex;flex-wrap:wrap;gap:.4rem .9rem;font-size:.88rem;color:var(--tenue);margin-bottom:.4rem}
+.dato .fila b{color:var(--texto)}
+.sorpresas{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;margin:.5rem 0}
+.sorpresas div{background:var(--panel2);border-radius:8px;padding:.45rem .6rem;font-size:.85rem}
+.reac{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+.reac div{font-size:.85rem;border-left:3px solid var(--acento);padding-left:.5rem}
+.reac b{display:block;color:var(--fuerte);font-size:.78rem;text-transform:uppercase}
+.mercados{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:.5rem}
+.mercado{background:var(--panel);border:1px solid var(--borde);border-radius:10px;padding:.6rem .7rem}
+.mercado .n{font-size:.78rem;color:var(--tenue)}
+.mercado .p{font-size:1.05rem;font-weight:700;color:var(--fuerte);font-variant-numeric:tabular-nums}
+.mercado .v{font-size:.8rem;font-variant-numeric:tabular-nums}
+.sube{color:var(--sube)}.baja{color:var(--baja)}
+table{width:100%;border-collapse:collapse;font-size:.86rem}
+th,td{text-align:left;padding:.45rem .35rem;border-bottom:1px solid var(--borde);vertical-align:top}
+th{color:var(--tenue);font-weight:600;font-size:.78rem}
+.imp-High{color:var(--baja);font-weight:700}.imp-Medium{color:var(--alerta)}.imp-Low{color:var(--tenue)}
+.tabla-scroll{overflow-x:auto}
+.noticia{padding:.5rem 0;border-bottom:1px solid var(--borde);font-size:.92rem}
+.noticia .f{font-size:.75rem;color:var(--tenue)}
+ul.ruido{padding-left:1.1rem;margin:.3rem 0;font-size:.9rem;color:var(--tenue)}
+.fallos{font-size:.8rem;color:var(--alerta)}
+footer{margin-top:2rem;font-size:.8rem;color:var(--tenue);text-align:center}
+footer .arch a{margin:0 .25rem}
+@media (max-width:480px){.sorpresas,.reac{grid-template-columns:1fr}}
+
+/* --- Pestañas --- */
+.tabs{position:sticky;top:0;z-index:10;display:flex;gap:.5rem;padding:.6rem 16px;background:var(--bg);border-bottom:1px solid var(--borde);overflow-x:auto;white-space:nowrap;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:1 0 auto;padding:.6rem .9rem;border:0;border-radius:10px;background:var(--panel);color:var(--texto);font-weight:600;font-size:.95rem;cursor:pointer;white-space:nowrap}
+.tab.activo{background:var(--acento);color:#fff}
+@media (max-width:480px){.tab{font-size:.85rem;padding:.55rem .7rem}}
+
+/* --- Tendencia --- */
+.t-titulo{margin:1.2rem 0 .6rem;font-size:1.2rem;border:0;padding:0}
+.t-sub{margin:1rem 0 .5rem;font-size:1rem;color:var(--texto)}
+.t-lider{background:linear-gradient(135deg,#1f2a1f,var(--panel));border:1px solid var(--verde2);border-radius:12px;padding:1rem;margin-bottom:.9rem}
+.t-etq{font-size:.8rem;color:var(--sube);font-weight:600;text-transform:uppercase}
+.t-cab{display:flex;align-items:center;gap:.5rem;justify-content:space-between;flex-wrap:wrap}
+.t-cab img{width:28px;height:28px;border-radius:50%}
+.t-cab h3{margin:.3rem 0;flex:1}.t-cab small{color:var(--tenue);font-weight:400}
+.t-sube{color:var(--sube);font-weight:700;font-size:1.2rem;font-variant-numeric:tabular-nums}
+.t-baja{color:var(--baja);font-weight:700;font-size:1.2rem;font-variant-numeric:tabular-nums}
+.t-dato{font-size:.85rem;color:var(--tenue);margin:.3rem 0}
+.t-riesgo{font-size:.85rem;color:var(--alerta)}
+.t-nota{font-size:.8rem;color:var(--tenue);margin-top:-.3rem}
+.t-accion{background:var(--panel);border:1px solid var(--borde);border-radius:12px;padding:1rem;margin-bottom:.8rem}
+
+/* --- Lo que se habla --- */
+.x-estado{color:var(--tenue);font-size:.85rem}
+.x-titular{background:var(--panel);border:1px solid var(--borde);border-radius:12px;padding:1rem;margin-bottom:.8rem}
+.x-titular h3{margin:.5rem 0 0;line-height:1.35}
+.x-sent{font-size:.85rem;font-weight:600}
+.x-alertas{background:#3d1d1d;border:1px solid var(--baja);border-radius:12px;padding:.8rem 1rem;margin-bottom:.8rem}
+.x-alertas ul{margin:.4rem 0 0;padding-left:1.2rem}
+.x-tema{background:var(--panel);border:1px solid var(--borde);border-radius:12px;padding:1rem;margin-bottom:.8rem}
+.x-tema-cab{display:flex;justify-content:space-between;gap:.5rem;align-items:baseline}
+.x-tema h4{margin:0;font-size:1.05rem}
+.x-rel{color:var(--alerta);letter-spacing:1px;white-space:nowrap}
+.x-tipo{display:inline-block;font-size:.75rem;text-transform:uppercase;color:var(--tenue);margin:.3rem 0}
+.x-tema p{line-height:1.45;margin:.4rem 0}
+.x-cuentas{font-size:.85rem;color:var(--link)}
+
+/* --- Cripto --- */
+.c-resumen{color:var(--texto);line-height:1.45}
+.c-fg{font-size:.85rem;color:var(--tenue);margin-top:-.3rem}
+.c-activo{background:var(--panel);border:1px solid var(--borde);border-radius:12px;padding:1rem;margin-bottom:.9rem}
+.c-cab{display:flex;justify-content:space-between;align-items:baseline;gap:.5rem;flex-wrap:wrap}
+.c-cab h3{margin:0}.c-cab small{color:var(--tenue)}
+.c-precio{font-weight:600;font-variant-numeric:tabular-nums}
+.c-general{display:flex;align-items:center;gap:.5rem;margin:.6rem 0}
+.c-nota{font-size:1.8rem;font-weight:700}
+.c-fila{margin:.6rem 0}
+.c-fila-cab{display:flex;justify-content:space-between;font-size:.9rem}
+.c-barra{height:8px;background:var(--borde);border-radius:4px;overflow:hidden;margin:.3rem 0}
+.c-relleno{height:100%}
+.c-fila p{margin:.2rem 0;font-size:.88rem;color:var(--tenue)}
+.n1,.n2{color:var(--baja);background:var(--baja)}.n3,.n4{color:var(--naranja);background:var(--naranja)}
+.n5,.n6{color:var(--alerta);background:var(--alerta)}.n7,.n8{color:var(--sube);background:var(--sube)}.n9,.n10{color:var(--verde2);background:var(--verde2)}
+.c-nota.n1,.c-nota.n2,.c-nota.n3,.c-nota.n4,.c-nota.n5,.c-nota.n6,.c-nota.n7,.c-nota.n8,.c-nota.n9,.c-nota.n10{background:none}
+.c-niveles,.c-vigilar{font-size:.9rem;margin:.4rem 0}
+.c-nota-legal{font-size:.75rem;color:var(--tenue);text-align:center}
+/* --- Grids --- */
+.g-info{background:var(--panel);border:1px solid var(--borde);border-radius:12px;padding:.8rem 1rem;margin:1rem 0 .9rem}
+.g-info p{margin:.3rem 0}
+.g-info ul{margin:.3rem 0;padding-left:1.2rem;font-size:.9rem}
+.g-ver{display:inline-block;font-weight:700;padding:.25rem .7rem;border-radius:8px;border:1px solid;margin:.5rem 0}
+.g-ver.ABRIR{color:var(--sube)}.g-ver.CON_CUIDADO{color:var(--alerta)}.g-ver.NO_ABRIR{color:var(--baja)}
+.g-aviso{font-size:.85rem;color:var(--alerta);margin:.3rem 0}
+.g-par{table-layout:auto;margin:.4rem 0}
+.g-par th{width:45%;font-size:.86rem}
+.g-par td{font-weight:600;font-variant-numeric:tabular-nums}
+.g-cop{border:1px solid var(--borde);background:var(--panel2);color:var(--texto);border-radius:6px;padding:.2rem .5rem;margin-left:.4rem;cursor:pointer;font-size:.85rem}
+.g-barra{position:relative;height:88px;margin:.6rem 0 .2rem}
+.g-barra .pista{position:absolute;left:0;right:0;top:40px;height:10px;border-radius:5px;background:var(--borde)}
+.g-barra .rango{position:absolute;top:40px;height:10px;background:var(--acento)}
+.g-barra .zona{position:absolute;top:36px;width:3px;height:18px;margin-left:-1px;opacity:.9}
+.g-barra .zona.muro{background:var(--link)}.g-barra .zona.liq{background:var(--naranja)}
+.g-barra .m{position:absolute;top:32px;width:2px;height:26px;margin-left:-1px;background:var(--fuerte)}
+.g-barra .e{position:absolute;font-size:.7rem;transform:translateX(-50%);white-space:nowrap;color:var(--texto)}
+.g-barra .e.ar{top:12px}.g-barra .e.ab{top:62px}
+.g-barra .sl{color:var(--baja)}.g-barra .tp{color:var(--sube)}.g-barra .px{color:var(--fuerte);font-weight:700}
+.g-extra{font-size:.86rem;line-height:1.45;margin:.2rem 0 .6rem}.g-extra p{margin:.35rem 0}
+.g-cap-in input{width:7rem;padding:.3rem .5rem;border-radius:6px;border:1px solid var(--borde);background:var(--panel2);color:var(--texto);font-size:1rem}
+.gm-vp{fill:var(--violeta);opacity:.45}.gm-cono1{fill:var(--cono);opacity:.75}.gm-cono2{fill:var(--cono);opacity:.3}
+.gm-l.vp{stroke:var(--violeta)}.gm-l.vwap{stroke:var(--cian);stroke-dasharray:5 3}.gm-l.liqd{stroke:var(--baja);stroke-width:3}
+.gm-t.vp,.gm-n.vp{fill:var(--violeta)}.gm-t.vwap,.gm-n.vwap{fill:var(--cian)}.gm-t.liqd,.gm-n.liqd{fill:var(--baja);font-weight:700}
+.g-mapa{background:var(--panel2);border:1px solid var(--borde);border-radius:12px;padding:.6rem .5rem .2rem;margin:.7rem 0}
+.g-mapa svg{width:100%;height:auto;max-height:560px;display:block}
+.gm-pista{fill:var(--borde)}.gm-rango{fill:var(--acento);opacity:.35}
+.gm-nivel{stroke:var(--acento);stroke-width:1;opacity:.55}
+.gm-l{stroke-width:2.5}.gm-l.px{stroke:var(--fuerte);stroke-width:3}.gm-l.sup,.gm-l.inf{stroke:var(--acento);stroke-width:3}
+.gm-l.sl{stroke:var(--baja);stroke-width:3;stroke-dasharray:6 3}.gm-l.tp{stroke:var(--sube);stroke-width:3;stroke-dasharray:6 3}
+.gm-l.muro{stroke:var(--link)}.gm-l.liq{stroke:var(--naranja)}.gm-l.sem{stroke:var(--tenue);stroke-dasharray:3 3}
+.gm-guia{fill:none;stroke:var(--tenue);stroke-width:1;opacity:.6}
+.gm-t{font-size:15px;fill:var(--texto)}.gm-n{font-size:16px;font-weight:700;fill:var(--texto);font-variant-numeric:tabular-nums}
+.gm-d{font-size:14px;fill:var(--tenue);font-variant-numeric:tabular-nums}
+.gm-t.px,.gm-n.px{fill:var(--fuerte);font-weight:700}.gm-n.sl,.gm-t.sl{fill:var(--baja)}.gm-n.tp,.gm-t.tp{fill:var(--sube)}
+.gm-n.muro,.gm-t.muro{fill:var(--link)}.gm-n.liq,.gm-t.liq{fill:var(--naranja)}.gm-t.sem,.gm-n.sem{fill:var(--tenue)}
+.gm-punto{fill:var(--fuerte);stroke:var(--panel);stroke-width:3}
+.g-ley{font-size:.75rem;color:var(--tenue);margin:0 0 .5rem}
+.g-ley i{display:inline-block;width:9px;height:9px;border-radius:2px;margin:0 .25rem 0 .5rem}
+.g-bloque{border-top:1px solid var(--borde);margin-top:.7rem;padding-top:.5rem}
+.g-bloque h4{margin:.1rem 0 .3rem}.g-bloque h4 small{color:var(--tenue);font-weight:400}
+.g-sem .rango.ant{background:var(--tenue);opacity:.55;top:36px;height:18px;border-radius:3px}
+.g-sem .rango.proy{background:var(--link);opacity:.75}
+.g-sem .zona.muro{background:var(--naranja)}
+.g-sem .punto{position:absolute;top:38px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--fuerte);border:2px solid var(--panel)}
+.g-dos{display:grid;grid-template-columns:minmax(0,1fr);gap:.8rem;margin-top:.8rem}
+@media (min-width:900px){.g-dos{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.g-col{border:1px solid var(--borde);border-radius:12px;padding:.6rem .7rem;background:var(--panel)}
+.g-col-t{margin:.1rem 0 .3rem;font-size:1.02rem}.g-col-t small{color:var(--tenue);font-weight:400}
+.g-acciones{display:flex;flex-wrap:wrap;gap:.5rem;margin:.4rem 0}
+.g-acciones a,.g-acciones button{border:1px solid var(--borde);background:var(--panel2);color:var(--texto);border-radius:8px;padding:.45rem .8rem;font-size:.9rem;cursor:pointer;text-decoration:none}
+.g-tabs{display:flex;gap:.4rem;margin:.9rem 0 .3rem;border-bottom:1px solid var(--borde)}
+.g-tab{border:1px solid var(--borde);border-bottom:none;background:var(--panel2);color:var(--tenue);border-radius:8px 8px 0 0;padding:.35rem .8rem;cursor:pointer;font-size:.9rem}
+.g-tab.activo{background:var(--panel);color:var(--texto);font-weight:600}
+.g-tab small{color:var(--tenue);font-weight:400}
+</style>
+<link rel="manifest" href="../manifest.json">
+<link rel="icon" href="../icono.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../icono.svg">
+<meta name="theme-color" content="#0d1117">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<script>
+  try {
+    if ("serviceWorker" in navigator && location.protocol === "https:") {
+      navigator.serviceWorker.register("../sw.js").catch(function () {});
+    }
+    window.addEventListener("load", function () {
+      function aviso() {
+        var b = document.getElementById("sin-conexion");
+        if (b) b.hidden = navigator.onLine;
+      }
+      window.addEventListener("online", aviso);
+      window.addEventListener("offline", aviso);
+      aviso();
+    });
+  } catch (e) {}
+</script>
+</head>
+<body>
+<div id="sin-conexion" hidden style="background:#3d2e00;color:#e3b341;text-align:center;padding:.5rem;font-size:.85rem">Sin conexión: mostrando el último informe guardado (21/12/2026 10:30).</div>
+
+<nav class="tabs" role="tablist">
+  <button class="tab activo" data-tab="noticias" role="tab">📰 Noticias</button>
+  <button class="tab" data-tab="x" role="tab">🗣️ Lo que se habla</button>
+  <button class="tab" data-tab="cripto" role="tab">₿ Cripto</button>
+  <button class="tab" data-tab="tendencia" role="tab">📈 Tendencia</button>
+  <button class="tab" data-tab="grids" role="tab">🧮 Grids</button>
+</nav>
+
+<main>
+<header class="cab">
+  <h1>📡 Radar Macro</h1>
+  <div class="meta">21/12/2026 · generado 21/12/2026 10:30 (Montevideo)</div>
+</header>
+<p class="aviso-legal">Herramienta de análisis informativo, no recomendación de inversión.</p>
+
+<!-- ===================== NOTICIAS ===================== -->
+<section id="tab-noticias" class="panel">
+
+  
+  <div class="tarjeta"><p class="titular">Análisis de Claude no disponible hoy.</p><p class="tenue">Abajo están los datos crudos.</p></div>
+  
+
+  <h2>📊 Mercados</h2>
+  
+  <div class="mercados">
+    
+    <div class="mercado">
+      <div class="n">DXY</div>
+      <div class="p">106.13</div>
+      <div class="v"><span class="baja">-0.15%</span> <span class="tenue">· sem +0.4%</span></div>
+    </div>
+    
+    <div class="mercado">
+      <div class="n">Bono 10 años EE.UU.</div>
+      <div class="p">4.9790</div>
+      <div class="v"><span class="sube">+0.16%</span> <span class="tenue">· sem -0.5%</span></div>
+    </div>
+    
+    <div class="mercado">
+      <div class="n">S&amp;P 500 (fut.)</div>
+      <div class="p">7,414.25</div>
+      <div class="v"><span class="sube">+2.76%</span> <span class="tenue">· sem +5.1%</span></div>
+    </div>
+    
+    <div class="mercado">
+      <div class="n">Nasdaq 100 (fut.)</div>
+      <div class="p">28,255.75</div>
+      <div class="v"><span class="sube">+3.23%</span> <span class="tenue">· sem +8.6%</span></div>
+    </div>
+    
+    <div class="mercado">
+      <div class="n">VIX</div>
+      <div class="p">17.31</div>
+      <div class="v"><span class="baja">-0.46%</span> <span class="tenue">· sem -20.7%</span></div>
+    </div>
+    
+    <div class="mercado">
+      <div class="n">Bitcoin</div>
+      <div class="p">45,006.24</div>
+      <div class="v"><span class="baja">-3.02%</span> <span class="tenue">· sem -5.5%</span></div>
+    </div>
+    
+    <div class="mercado">
+      <div class="n">Ethereum</div>
+      <div class="p">1,483.76</div>
+      <div class="v"><span class="baja">-3.66%</span> <span class="tenue">· sem +1.8%</span></div>
+    </div>
+    
+    <div class="mercado">
+      <div class="n">Oro</div>
+      <div class="p">3,660.60</div>
+      <div class="v"><span class="baja">-0.47%</span> <span class="tenue">· sem -2.3%</span></div>
+    </div>
+    
+    <div class="mercado">
+      <div class="n">Petróleo WTI</div>
+      <div class="p">81.16</div>
+      <div class="v"><span class="baja">-0.11%</span> <span class="tenue">· sem -0.9%</span></div>
+    </div>
+    
+    <div class="mercado">
+      <div class="n">EUR/USD</div>
+      <div class="p">1.0709</div>
+      <div class="v"><span class="baja">-0.20%</span> <span class="tenue">· sem -1.5%</span></div>
+    </div>
+    
+    <div class="mercado">
+      <div class="n">USD/JPY</div>
+      <div class="p">161.62</div>
+      <div class="v"><span class="sube">+0.07%</span> <span class="tenue">· sem +0.8%</span></div>
+    </div>
+    
+  </div>
+  
+
+  <h2>🗓️ Calendario económico</h2>
+  
+  <div class="tabla-scroll"><table>
+    <tr><th>Cuándo</th><th>País</th><th>Evento</th><th>Cons.</th><th>Prev.</th></tr>
+    
+    <tr><td>Mañana 12:00</td><td>USD</td><td class="imp-Medium">CB Consumer Confidence</td><td>101.6</td><td>103.3</td></tr>
+    
+  </table></div>
+  
+
+  <h2>📰 Noticias</h2>
+  
+  <div class="noticia"><div class="f">Yahoo Finance · 21/12 13:13 UTC</div><a href="https://finance.yahoo.com/markets/stocks/articles/stock-futures-rise-traders-await-131359501.html?.tsrc=rss" target="_blank" rel="noopener">Stock Futures Rise as Traders Await Key Inflation Report</a></div>
+  
+  <div class="noticia"><div class="f">MarketWatch · 21/12 13:04 UTC</div><a href="https://www.marketwatch.com/story/spacex-is-taking-another-shot-at-an-elusive-move-that-could-unlock-rocketrys-biggest-prize-8b077c8e?mod=mw_rss_topstories" target="_blank" rel="noopener">SpaceX is taking another shot at an elusive move that could unlock rocketry’s biggest prize</a></div>
+  
+  <div class="noticia"><div class="f">Investing.com · 21/12 13:00 UTC</div><a href="https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233" target="_blank" rel="noopener">US Senate passes export-control legislation amid Nvidia concerns</a></div>
+  
+  <div class="noticia"><div class="f">Investing.com · 21/12 13:00 UTC</div><a href="https://www.investing.com/news/stock-market-news/dollar-general-upgraded-at-stifel-as-higherincome-shoppers-trade-in-5098151" target="_blank" rel="noopener">Dollar General upgraded at Stifel as higher-income shoppers trade in</a></div>
+  
+  <div class="noticia"><div class="f">CNBC · 21/12 13:00 UTC</div><a href="https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html" target="_blank" rel="noopener">How wealthy investors use stock-market volatility to save on taxes</a></div>
+  
+  <div class="noticia"><div class="f">Investing.com · 21/12 12:54 UTC</div><a href="https://www.investing.com/news/stock-market-news/wall-st-futures-edge-up-as-chips-megacaps-fuel-yearend-rally-hopes-5097760" target="_blank" rel="noopener">Nasdaq 100 futures hit five-week high as megacaps fuel year-end rally hopes</a></div>
+  
+  <div class="noticia"><div class="f">Yahoo Finance · 21/12 12:50 UTC</div><a href="https://www.euronews.com/2026/12/21/what-is-the-january-barometer-and-can-it-predict-the-stock-market-in-2027?.tsrc=rss" target="_blank" rel="noopener">What is the &#39;January Barometer&#39; and can it predict the stock market in 2027?</a></div>
+  
+  <div class="noticia"><div class="f">Investing.com · 21/12 12:50 UTC</div><a href="https://www.investing.com/news/stock-market-news/visa-vs-mastercard-dividends-which-stock-is-the-better-compounder-93CH-5098141" target="_blank" rel="noopener">Visa vs. Mastercard dividends: which stock is the better compounder</a></div>
+  
+  <div class="noticia"><div class="f">Investing.com · 21/12 12:49 UTC</div><a href="https://www.investing.com/news/stock-market-news/ai-poses-hardertopredict-risks-for-insurers-in-2027-5097814" target="_blank" rel="noopener">AI poses harder-to-predict risks for insurers in 2027</a></div>
+  
+  <div class="noticia"><div class="f">Yahoo Finance · 21/12 12:47 UTC</div><a href="https://247wallst.com/investing/2026/12/21/8-losing-months-and-still-a-winning-year-it-would-be-an-sp-500-first-since-at-least-1928/?.tsrc=rss" target="_blank" rel="noopener">8 Losing Months and Still a Winning Year? It Would Be an S&amp;P 500 First Since at Least 1928</a></div>
+  
+  <div class="noticia"><div class="f">Investing.com · 21/12 12:45 UTC</div><a href="https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-068-5098115" target="_blank" rel="noopener">Saudi Arabia stocks lower at close of trade; Tadawul All Share down 0.68%</a></div>
+  
+  <div class="noticia"><div class="f">Yahoo Finance · 21/12 12:43 UTC</div><a href="https://finance.yahoo.com/markets/stocks/articles/holiday-week-market-watchlist-pce-124306440.html?.tsrc=rss" target="_blank" rel="noopener">Holiday-week market watchlist: PCE, thin liquidity, and key S&amp;P 500 levels</a></div>
+  
+  <div class="noticia"><div class="f">Yahoo Finance · 21/12 12:42 UTC</div><a href="https://finance.yahoo.com/markets/stocks/articles/dow-jones-nasdaq-p-500-124212621.html?.tsrc=rss" target="_blank" rel="noopener">Dow Jones, Nasdaq, S&amp;P 500 weekly preview: PCE data could shape year-end rally</a></div>
+  
+  <div class="noticia"><div class="f">Investing.com · 21/12 12:41 UTC</div><a href="https://www.investing.com/news/stock-market-news/needham-names-this-medtech-stock-a-top-conviction-pick-for-2027-5098112" target="_blank" rel="noopener">Needham names this medtech stock a top conviction pick for 2027</a></div>
+  
+  <div class="noticia"><div class="f">Investing.com · 21/12 12:39 UTC</div><a href="https://www.investing.com/news/stock-market-news/utility-stocks-nee-so-and-duk-valuation-risks-and-income-appeal-93CH-5098110" target="_blank" rel="noopener">Utility stocks NEE, SO and DUK: valuation risks and income appeal</a></div>
+  
+  <div class="noticia"><div class="f">Investing.com · 21/12 12:38 UTC</div><a href="https://www.investing.com/news/stock-market-news/bmy-vs-mrk-bristolmyers-edges-out-merck-on-value-and-income-93CH-5098108" target="_blank" rel="noopener">BMY vs. MRK: Bristol-Myers edges out Merck on value and income</a></div>
+  
+  <div class="noticia"><div class="f">Investing.com · 21/12 12:37 UTC</div><a href="https://www.investing.com/news/stock-market-news/morgan-stanley-names-preferred-european-steel-plays-as-january-resets-promise-marg-5098107" target="_blank" rel="noopener">Morgan Stanley names preferred European steel plays as January resets promise marg</a></div>
+  
+  <div class="noticia"><div class="f">Yahoo Finance · 21/12 12:32 UTC</div><a href="https://www.trefis.com/stock/bb/articles/637049/what-is-behind-blackberry-stock-s-big-climb/2026-12-21?.tsrc=rss" target="_blank" rel="noopener">What Is Behind BlackBerry Stock&#39;s Big Climb?</a></div>
+  
+  <div class="noticia"><div class="f">CNBC · 21/12 12:26 UTC</div><a href="https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html" target="_blank" rel="noopener">OpenAI shuts down experimental model after agents create an AI &#39;daughter,&#39; organize a wedding</a></div>
+  
+  <div class="noticia"><div class="f">MarketWatch · 21/12 12:24 UTC</div><a href="https://www.marketwatch.com/story/look-past-the-santa-claus-rally-heres-where-two-wall-street-strategists-see-buying-opportunities-for-2027-0101b463?mod=mw_rss_topstories" target="_blank" rel="noopener">Look past the Santa Claus rally. Here’s where two Wall Street strategists see buying opportunities for 2027.</a></div>
+  
+  <div class="noticia"><div class="f">MarketWatch · 21/12 12:24 UTC</div><a href="https://www.marketwatch.com/story/is-the-ai-slump-over-citadel-securities-just-turned-bullish-for-the-first-time-since-summer-3196d095?mod=mw_rss_topstories" target="_blank" rel="noopener">Citadel Securities dodged the AI-stock slump. Now a sudden shift in how companies use the service has it turning bullish.</a></div>
+  
+  <div class="noticia"><div class="f">Yahoo Finance · 21/12 12:20 UTC</div><a href="https://www.trefis.com/stock/oxy/articles/637033/should-you-buy-occidental-petroleum-stock-at-this-price/2026-12-21?.tsrc=rss" target="_blank" rel="noopener">Should You Buy Occidental Petroleum Stock At This Price?</a></div>
+  
+  <div class="noticia"><div class="f">MarketWatch · 21/12 12:15 UTC</div><a href="https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories" target="_blank" rel="noopener">‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?</a></div>
+  
+  <div class="noticia"><div class="f">Yahoo Finance · 21/12 12:10 UTC</div><a href="https://www.trefis.com/stock/tsla/articles/637036/what-must-be-true-to-buy-tesla-stock-now/2026-12-21?.tsrc=rss" target="_blank" rel="noopener">What Must Be True To Buy Tesla Stock Now?</a></div>
+  
+  <div class="noticia"><div class="f">Yahoo Finance · 21/12 12:07 UTC</div><a href="https://247wallst.com/investing/2026/12/21/the-nasdaq-got-a-death-cross-and-stocks-took-off-is-the-sp-500-next/?.tsrc=rss" target="_blank" rel="noopener">The Nasdaq Got a Death Cross and Stocks Took Off. Is the S&amp;P 500 Next?</a></div>
+  
+  <div class="noticia"><div class="f">Yahoo Finance · 21/12 12:06 UTC</div><a href="https://finance.yahoo.com/markets/stocks/articles/btig-krinsky-warns-investors-against-120641969.html?.tsrc=rss" target="_blank" rel="noopener">BTIG’s Krinsky warns investors against chasing stock rally. Here is why.</a></div>
+  
+  <div class="noticia"><div class="f">MarketWatch · 21/12 12:00 UTC</div><a href="https://www.marketwatch.com/story/how-to-take-warren-buffetts-advice-and-provide-a-child-with-a-gift-to-lower-their-financial-stress-possibly-for-a-lifetime-f4ffcc82?mod=mw_rss_topstories" target="_blank" rel="noopener">How to take Warren Buffett’s advice — and provide a child with a gift to lower their financial stress, possibly for a lifetime</a></div>
+  
+  <div class="noticia"><div class="f">Yahoo Finance · 21/12 12:00 UTC</div><a href="https://finance.yahoo.com/markets/stocks/articles/start-santa-claus-rally-etfs-120000283.html?.tsrc=rss" target="_blank" rel="noopener">Is This the Start of a Santa Claus Rally? ETFs in Focus</a></div>
+  
+  <div class="noticia"><div class="f">Yahoo Finance · 21/12 11:50 UTC</div><a href="https://www.trefis.com/stock/tri/articles/637037/can-you-make-money-off-tri-stock-now/2026-12-21?.tsrc=rss" target="_blank" rel="noopener">Can You Make Money Off TRI Stock Now?</a></div>
+  
+  <div class="noticia"><div class="f">Yahoo Finance · 21/12 11:45 UTC</div><a href="https://investorshub.advfn.com/market-news/article/42269/us-stock-futures-advance-as-technology-shares-recover-ahead-of-christmas-and-key-inflation-data?.tsrc=rss" target="_blank" rel="noopener">US Stock Futures Advance as Technology Shares Recover Ahead of Christmas and Key Inflation Data</a></div>
+  
+  <div class="noticia"><div class="f">Yahoo Finance · 21/12 11:30 UTC</div><a href="https://www.trefis.com/stock/lulu/articles/637030/how-low-could-lululemon-stock-go-in-a-sell-off/2026-12-21?.tsrc=rss" target="_blank" rel="noopener">How Low Could Lululemon Stock Go In A Sell-Off?</a></div>
+  
+  <div class="noticia"><div class="f">MarketWatch · 21/12 11:21 UTC</div><a href="https://www.marketwatch.com/story/a-1-6-trillion-retirement-wave-is-coming-for-your-s-p-500-index-fund-bank-of-america-warns-a89f812f?mod=mw_rss_topstories" target="_blank" rel="noopener">A $1.6 trillion retirement wave is coming for your S&amp;P 500 index fund, Bank of America warns</a></div>
+  
+  <div class="noticia"><div class="f">Yahoo Finance · 21/12 11:20 UTC</div><a href="https://www.trefis.com/stock/spy/articles/637147/own-an-s-p-500-fund-you-own-nvidia-s-fall/2026-12-21?.tsrc=rss" target="_blank" rel="noopener">Own An S&amp;P 500 Fund? You Own Nvidia&#39;s Fall</a></div>
+  
+  <div class="noticia"><div class="f">MarketWatch · 21/12 11:15 UTC</div><a href="https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories" target="_blank" rel="noopener">My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?</a></div>
+  
+  <div class="noticia"><div class="f">BCE · 21/12 11:00 UTC</div><a href="https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html" target="_blank" rel="noopener">ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers</a></div>
+  
+  <div class="noticia"><div class="f">BCE · 21/12 11:00 UTC</div><a href="https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html" target="_blank" rel="noopener">Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework</a></div>
+  
+  <div class="noticia"><div class="f">CNBC · 21/12 10:55 UTC</div><a href="https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html" target="_blank" rel="noopener">Microsoft CEO warns AI could impose a &#39;permanent tax&#39; on businesses defending against cyberattacks</a></div>
+  
+  <div class="noticia"><div class="f">CNBC · 21/12 10:29 UTC</div><a href="https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html" target="_blank" rel="noopener">Higher yields are only half the story. Why bond pros see more upside in 2027</a></div>
+  
+  <div class="noticia"><div class="f">MarketWatch · 21/12 10:21 UTC</div><a href="https://www.marketwatch.com/story/the-three-hurdles-holding-back-stocks-are-gone-says-morgan-stanley-heres-where-to-put-your-money-next-c109fccc?mod=mw_rss_topstories" target="_blank" rel="noopener">The three hurdles holding back stocks are gone, says Morgan Stanley. Here’s where to put your money next.</a></div>
+  
+  <div class="noticia"><div class="f">MarketWatch · 21/12 10:15 UTC</div><a href="https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories" target="_blank" rel="noopener">‘I almost blew a gasket’: I put $5,000 in a 529 for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?</a></div>
+  
+
+  
+  <h2>⚠️ Fuentes con problemas</h2>
+  <ul class="fallos"><li>Noticias CoinDesk: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/</li><li>Análisis de Claude: claude -p falló (código 1): Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs</li><li>Lo que se habla: claude -p falló (código 1): Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs</li><li>Análisis cripto: claude -p falló (código 1): Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs</li><li>Análisis tendencia: claude -p falló (código 1): Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs</li></ul>
+  
+</section>
+
+<!-- ===================== LO QUE SE HABLA ===================== -->
+<section id="tab-x" class="panel" hidden>
+  
+  <p class="tenue">No disponible hoy.</p>
+  
+</section>
+
+<!-- ===================== CRIPTO ===================== -->
+<section id="tab-cripto" class="panel" hidden>
+  
+  <p class="tenue">No disponible hoy.</p>
+  
+</section>
+
+<!-- ===================== TENDENCIA ===================== -->
+<section id="tab-tendencia" class="panel" hidden>
+  <h2 class="t-titulo">🪙 Cripto en tendencia</h2>
+
+  
+  
+  <article class="t-lider">
+    <div class="t-etq">🏆 Líder de las últimas 24 h</div>
+    <div class="t-cab">
+      <img src="https://coin-images.coingecko.com/coins/images/1094/large/photo_2026-04-13_09-59-16.png?1776048311" alt="" loading="lazy">
+      <h3>TRON <small>TRX</small></h3>
+      <span class="t-baja">-1.10%</span>
+    </div>
+    <p class="t-dato">Precio $0.278214 · 7 d +0.1% · Cap $26,458 M · Vol $261 M</p>
+    
+  </article>
+  
+
+  <h3 class="t-sub">🥇 Top 3: fundamentos + técnico + percepción</h3>
+  <p class="tenue">Top 3: no disponible hoy.</p>
+
+  <h2 class="t-titulo">📊 Acciones: top 3 de la última sesión</h2>
+  <p class="t-nota">Bolsa de EE. UU. · empresas de más de US$2.000 M · datos de la última sesión cerrada</p>
+  
+  
+  
+  <article class="t-accion">
+    <div class="t-cab">
+      <h3>1. RGTI <small>Rigetti Computing, Inc.</small></h3>
+      <span class="t-sube">+17.42%</span>
+    </div>
+    <p class="t-dato">$13.21 · Cap $4.5 B · Technology</p>
+    
+  </article>
+  
+  
+  <article class="t-accion">
+    <div class="t-cab">
+      <h3>2. QNT <small>Quantinuum Inc.</small></h3>
+      <span class="t-sube">+16.24%</span>
+    </div>
+    <p class="t-dato">$67.70 · Cap $18.1 B · Technology</p>
+    
+  </article>
+  
+  
+  <article class="t-accion">
+    <div class="t-cab">
+      <h3>3. ANT <small>Anthropic, PBC</small></h3>
+      <span class="t-sube">+12.78%</span>
+    </div>
+    <p class="t-dato">$155.07 · Cap $2,072.8 B · Technology</p>
+    
+  </article>
+  
+  
+
+  <p class="c-nota-legal">Que algo haya subido fuerte no significa que siga subiendo. No es recomendación de inversión.</p>
+</section>
+
+<!-- ===================== GRIDS ===================== -->
+<section id="tab-grids" class="panel" hidden>
+  
+  
+  
+  <p class="aviso-legal">Herramienta informativa. Los grids pierden en tendencias fuertes. No es recomendación de inversión.</p>
+  
+  
+  <div class="g-info">
+    <p class="g-cap-in"><label for="g-capital">💵 Tu capital por grid (USD):</label> <input id="g-capital" type="number" min="10" step="10" value="1000"> <small>se guarda en este navegador</small></p>
+    <p>Miedo extremo (14) y sin eventos macro hoy. BTC, ZEC y NEAR están laterales de corto plazo, pero en diario son bajistas. Solo HYPE viene con tendencia alcista. Grids con cuidado y apalancamiento bajo.</p>
+    <p><b>🔔 Apertura NY hoy: 11:30 (Montevideo)</b></p>
+    <p>🗓️ Sin eventos de alto impacto hoy.</p>
+    <p class="t-dato">Fear &amp; Greed: 14 (Extreme Fear)</p>
+    <p class="t-dato">🕒 Generado: 04:15 (2026-12-21) · Se recalcula solo a las 7:05 (lun-vie), 11:40, 16:40 y 22:10 (todos los días)</p>
+    <div class="g-acciones">
+      <button type="button" onclick="try{caches&&caches.keys().then(function(k){k.forEach(function(c){caches.delete(c)})})}catch(e){};location.reload()">↻ Recargar página</button>
+      <a href="https://github.com/alexnayther/radar-macro/actions/workflows/informe.yml" target="_blank" rel="noopener">⚙️ Recalcular ahora (GitHub → Run workflow → grids)</a>
+    </div>
+  </div>
+  
+  
+  
+  <article class="c-activo">
+  
+    
+    
+    <div class="c-cab">
+      <h3>Bitcoin <small>BTC · sector reserva de valor · máx. 3x</small></h3>
+      <div class="c-precio">$45,832.00 <span class="baja">-1.56%</span></div>
+    </div>
+    <span class="g-ver CON_CUIDADO">⚠️ Abrir con cuidado</span>
+    
+    
+
+    <div class="g-bloque">
+      <h4>📅 Semana anterior <small>Lun 14 – Dom 20 dic</small></h4>
+      <p class="t-dato">Mín. <b>$42,507.00</b> · Máx. <b>$48,031.87</b> · Apertura $47,601.21 · Cierre $46,442.97</p>
+      <p class="t-dato">Rango <b>13.0%</b> · Subida máx. <b class="sube">+0.9%</b> · Caída máx. <b class="baja">-10.7%</b> · Cambio <b class="baja">-2.4%</b> · semana lateral</p>
+      <p class="t-dato">Hoy: <b>60%</b> dentro del rango (0 % = mínimo, 100 % = máximo)</p>
+      <p class="t-dato">Promedio 8 semanas: rango 18.4% · subida +3.3% · caída -11.8% → <b>↓ más tranquila</b> que lo normal · Velas: Binance spot</p>
+    </div>
+
+    <div class="g-bloque">
+      <h4>🔮 Próxima semana</h4>
+      <p>Rango probable: <b>$41,419.54 – $48,419.73</b> (±7.6%) · Sesgo <b class="baja">bajista</b> · ≈ 68% de probabilidad · ajustado por Claude</p>
+      <p class="t-dato">Histórica (mediana 8 sem.): $41,217.76 – $47,116.34 (±6.4%)
+        · Vol. realizada 30 d: $40,622.90 – $51,041.10 (±11.4%)
+        · Implícita (DVOL): $41,419.54 – $50,244.46 (±9.6%, DVOL 70)</p>
+      <p class="t-dato">Sesgo calculado: ADX diario 45, EMA20 &lt; EMA50, precio bajo la EMA20.</p>
+      <p class="t-dato">🧱 Borde inferior cerca de: liquidaciones ($41,363.38) → puede actuar como soporte.</p><p class="t-dato">🧱 Borde superior cerca de: muro del libro ($47,951.73), liquidaciones ($48,467.34), liquidaciones ($48,238.18), liquidaciones ($47,779.86), máximo semana anterior ($48,031.87) → puede actuar como resistencia.</p>
+      <p><b>Claude:</b> ADX diario 45, EMA20 bajo la EMA50 y precio bajo la EMA20. El techo coincide con liquidaciones y con el máximo de la semana anterior (48031). Es una estimación estadística, no una predicción.</p>
+      
+      
+      <div class="g-barra g-sem" role="img" aria-label="Semana anterior 42507.0 a 48031.87, proyección 41419.54 a 48419.73, precio 45832.0">
+        <div class="pista"></div>
+        <div class="rango ant" style="left:19.2%;width:70.5%"></div>
+        <div class="rango proy" style="left:5.4%;width:89.19999999999999%"></div>
+        <div class="zona muro" style="left:88.7%" title="47,951.73"></div><div class="zona muro" style="left:63.8%" title="46,003.87"></div><div class="zona muro" style="left:65.3%" title="46,118.45"></div><div class="zona muro" style="left:58.0%" title="45,545.55"></div><div class="zona muro" style="left:59.4%" title="45,660.13"></div><div class="zona muro" style="left:25.8%" title="43,024.79"></div>
+        <div class="punto" style="left:61.6%"></div><span class="e ar px" style="left:61.6%">Precio 45,832.00</span>
+        <span class="e ab" style="left:19.2%">Mín. 42,507.00</span><span class="e ab" style="left:86%">Máx. 48,031.87</span>
+      </div>
+      <p class="g-ley"><i style="background:var(--tenue)"></i>semana anterior<i style="background:var(--link)"></i>proyección<i style="background:var(--fuerte);border-radius:50%"></i>precio<i style="background:var(--naranja)"></i>muro del libro</p>
+      
+    </div>
+
+
+    <div class="g-dos">
+      <div class="g-col"><h4 class="g-col-t">📅 Grid diario <small>72 h</small></h4>
+  
+  
+  <table class="g-par">
+    <tr><th>Tipo</th><td>Futures Neutral</td></tr>
+    <tr><th>Rango inferior</th><td>43,059.00<button class="g-cop" type="button" data-copiar="43059" aria-label="Copiar 43059">📋</button></td></tr>
+    <tr><th>Rango superior</th><td>47,479.00<button class="g-cop" type="button" data-copiar="47479" aria-label="Copiar 47479">📋</button></td></tr>
+    <tr><th>Grids</th><td>24<button class="g-cop" type="button" data-copiar="24" aria-label="Copiar grids">📋</button></td></tr>
+    <tr><th>Modo</th><td>geométrico</td></tr>
+    <tr><th>Stop inferior</th><td>42,597.00<button class="g-cop" type="button" data-copiar="42597" aria-label="Copiar 42597">📋</button></td></tr>
+    <tr><th>Stop superior</th><td>47,942.00<button class="g-cop" type="button" data-copiar="47942" aria-label="Copiar 47942">📋</button></td></tr>
+    <tr><th>Apalancamiento máx.</th><td>2x</td></tr>
+    <tr><th>Duración</th><td>72 h</td></tr>
+  </table>
+  <p class="t-dato">Ganancia neta por grid: <b>0.31%</b> · Distancia al SL: <b>-7.1%</b> · Pérdida máx. si toca el stop: <b>−5.4%</b> del capital (estimada, sin contar deslizamiento)</p>
+  <p class="t-dato">🎲 Probabilidad en 72 h (opciones de Deribit): tocar el rango inferior <b>38%</b> · superior <b>57%</b> · stop inferior <b>31%</b> · stop superior <b>47%</b> · quedarse en el rango: al menos <b>5%</b></p>
+  <p class="t-dato">Movimiento esperado 24 h: ±3.6% · 72 h: ±6.3%</p>
+  
+  
+  <div class="g-mapa">
+    <svg viewBox="0 0 400 598" role="img" aria-label="Mapa del grid: stop 42,597.00, rango 43,059.00 a 47,479.00, precio 45,832.00">
+      
+      <rect x="3" y="20.0" width="6" height="512.4114" rx="2" class="gm-cono2"/>
+      <rect x="3" y="98.5664" width="6" height="294.345" rx="2" class="gm-cono1"/>
+      
+      <rect x="11" y="20.0" width="6" height="558.0" rx="2" class="gm-cono2"/>
+      <rect x="11" y="20.0" width="6" height="482.27940000000007" rx="2" class="gm-cono1"/>
+      
+      <rect x="20" y="20" width="52" height="558" rx="6" class="gm-pista"/>
+      <rect x="20" y="100.1288" width="52" height="397.79820000000007" class="gm-rango"/>
+      <rect x="20" y="543.2924" width="12.0" height="38.14752" class="gm-vp"/><rect x="20" y="504.5114" width="17.2" height="38.14752" class="gm-vp"/><rect x="20" y="465.7862" width="22.0" height="38.14752" class="gm-vp"/><rect x="20" y="427.06100000000004" width="29.1" height="38.14752" class="gm-vp"/><rect x="20" y="388.28000000000003" width="34.4" height="38.14752" class="gm-vp"/><rect x="20" y="349.5548" width="37.4" height="38.14752" class="gm-vp"/><rect x="20" y="310.7738" width="42.7" height="38.14752" class="gm-vp"/><rect x="20" y="272.0486" width="39.2" height="38.14752" class="gm-vp"/><rect x="20" y="233.2676" width="34.7" height="38.14752" class="gm-vp"/><rect x="20" y="194.54240000000001" width="31.1" height="38.14752" class="gm-vp"/><rect x="20" y="155.76139999999998" width="47.8" height="38.14752" class="gm-vp"/><rect x="20" y="117.03620000000001" width="47.0" height="38.14752" class="gm-vp"/><rect x="20" y="78.311" width="52.0" height="38.14752" class="gm-vp"/><rect x="20" y="39.53" width="45.4" height="38.14752" class="gm-vp"/><rect x="20" y="0.8048000000000002" width="22.5" height="38.14752" class="gm-vp"/>
+      <line x1="24" x2="68" y1="497.927" y2="497.927" class="gm-nivel"/><line x1="24" x2="68" y1="482.13559999999995" y2="482.13559999999995" class="gm-nivel"/><line x1="24" x2="68" y1="466.2326" y2="466.2326" class="gm-nivel"/><line x1="24" x2="68" y1="450.3296" y2="450.3296" class="gm-nivel"/><line x1="24" x2="68" y1="434.315" y2="434.315" class="gm-nivel"/><line x1="24" x2="68" y1="418.24460000000005" y2="418.24460000000005" class="gm-nivel"/><line x1="24" x2="68" y1="402.1184" y2="402.1184" class="gm-nivel"/><line x1="24" x2="68" y1="385.88059999999996" y2="385.88059999999996" class="gm-nivel"/><line x1="24" x2="68" y1="369.64279999999997" y2="369.64279999999997" class="gm-nivel"/><line x1="24" x2="68" y1="353.29339999999996" y2="353.29339999999996" class="gm-nivel"/><line x1="24" x2="68" y1="336.8882" y2="336.8882" class="gm-nivel"/><line x1="24" x2="68" y1="320.4272" y2="320.4272" class="gm-nivel"/><line x1="24" x2="68" y1="303.91040000000004" y2="303.91040000000004" class="gm-nivel"/><line x1="24" x2="68" y1="287.282" y2="287.282" class="gm-nivel"/><line x1="24" x2="68" y1="270.6536" y2="270.6536" class="gm-nivel"/><line x1="24" x2="68" y1="253.9136" y2="253.9136" class="gm-nivel"/><line x1="24" x2="68" y1="237.06199999999998" y2="237.06199999999998" class="gm-nivel"/><line x1="24" x2="68" y1="220.21040000000002" y2="220.21040000000002" class="gm-nivel"/><line x1="24" x2="68" y1="203.24720000000002" y2="203.24720000000002" class="gm-nivel"/><line x1="24" x2="68" y1="186.28400000000002" y2="186.28400000000002" class="gm-nivel"/><line x1="24" x2="68" y1="169.1534" y2="169.1534" class="gm-nivel"/><line x1="24" x2="68" y1="152.0228" y2="152.0228" class="gm-nivel"/><line x1="24" x2="68" y1="134.7806" y2="134.7806" class="gm-nivel"/><line x1="24" x2="68" y1="117.53840000000001" y2="117.53840000000001" class="gm-nivel"/><line x1="24" x2="68" y1="100.1288" y2="100.1288" class="gm-nivel"/>
+      
+      <line x1="18" x2="80" y1="31.8296" y2="31.8296" class="gm-l liq"/>
+      <polyline points="86,31.8296 104,31.8296 112,31.8296" class="gm-guia"/>
+      <text x="114" y="36.8296" class="gm-t liq">Liquid.</text>
+      <text x="212" y="36.8296" class="gm-n liq">48,238.18</text>
+      <text x="392" y="36.8296" class="gm-d" text-anchor="end">+5.25%</text>
+      
+      <line x1="18" x2="80" y1="50.411" y2="50.411" class="gm-l sem"/>
+      <polyline points="86,50.411 104,61.85 112,61.85" class="gm-guia"/>
+      <text x="114" y="66.85" class="gm-t sem">Máx. sem.</text>
+      <text x="212" y="66.85" class="gm-n sem">48,031.87</text>
+      <text x="392" y="66.85" class="gm-d" text-anchor="end">+4.80%</text>
+      
+      <line x1="18" x2="80" y1="57.6092" y2="57.6092" class="gm-l muro"/>
+      <polyline points="86,57.6092 104,91.8146 112,91.8146" class="gm-guia"/>
+      <text x="114" y="96.8146" class="gm-t muro">Muro</text>
+      <text x="212" y="96.8146" class="gm-n muro">47,951.73</text>
+      <text x="392" y="96.8146" class="gm-d" text-anchor="end">+4.62%</text>
+      
+      <line x1="14" x2="84" y1="58.502" y2="58.502" class="gm-l tp"/>
+      <polyline points="86,58.502 104,121.83500000000001 112,121.83500000000001" class="gm-guia"/>
+      <text x="114" y="126.83500000000001" class="gm-t tp">Stop sup.</text>
+      <text x="212" y="126.83500000000001" class="gm-n tp">47,942.00</text>
+      <text x="392" y="126.83500000000001" class="gm-d" text-anchor="end">+4.60%</text>
+      
+      <line x1="18" x2="80" y1="97.67360000000001" y2="97.67360000000001" class="gm-l vp"/>
+      <polyline points="86,97.67360000000001 104,151.8554 112,151.8554" class="gm-guia"/>
+      <text x="114" y="156.8554" class="gm-t vp">POC</text>
+      <text x="212" y="156.8554" class="gm-n vp">47,506.63</text>
+      <text x="392" y="156.8554" class="gm-d" text-anchor="end">+3.65%</text>
+      
+      <line x1="14" x2="84" y1="100.1288" y2="100.1288" class="gm-l sup"/>
+      <polyline points="86,100.1288 104,181.82 112,181.82" class="gm-guia"/>
+      <text x="114" y="186.82" class="gm-t sup">Superior</text>
+      <text x="212" y="186.82" class="gm-n sup">47,479.00</text>
+      <text x="392" y="186.82" class="gm-d" text-anchor="end">+3.59%</text>
+      
+      <line x1="18" x2="80" y1="232.4306" y2="232.4306" class="gm-l vwap"/>
+      <polyline points="86,232.4306 104,232.4306 112,232.4306" class="gm-guia"/>
+      <text x="114" y="237.4306" class="gm-t vwap">VWAP +1σ</text>
+      <text x="212" y="237.4306" class="gm-n vwap">46,009.47</text>
+      <text x="392" y="237.4306" class="gm-d" text-anchor="end">+0.39%</text>
+      
+      <line x1="18" x2="80" y1="232.9328" y2="232.9328" class="gm-l muro"/>
+      <polyline points="86,232.9328 104,262.451 112,262.451" class="gm-guia"/>
+      <text x="114" y="267.451" class="gm-t muro">Muro</text>
+      <text x="212" y="267.451" class="gm-n muro">46,003.87</text>
+      <text x="392" y="267.451" class="gm-d" text-anchor="end">+0.37%</text>
+      
+      <line x1="18" x2="80" y1="248.1662" y2="248.1662" class="gm-l vwap"/>
+      <polyline points="86,248.1662 104,292.4156 112,292.4156" class="gm-guia"/>
+      <text x="114" y="297.4156" class="gm-t vwap">VWAP sem.</text>
+      <text x="212" y="297.4156" class="gm-n vwap">45,834.64</text>
+      <text x="392" y="297.4156" class="gm-d" text-anchor="end">+0.01%</text>
+      
+      <line x1="14" x2="84" y1="248.3894" y2="248.3894" class="gm-l px"/>
+      <polyline points="86,248.3894 104,322.43600000000004 112,322.43600000000004" class="gm-guia"/>
+      <text x="114" y="327.43600000000004" class="gm-t px">Precio</text>
+      <text x="212" y="327.43600000000004" class="gm-n px">45,832.00</text>
+      <text x="392" y="327.43600000000004" class="gm-d" text-anchor="end">ahora</text>
+      
+      <line x1="18" x2="80" y1="263.846" y2="263.846" class="gm-l muro"/>
+      <polyline points="86,263.846 104,352.4564 112,352.4564" class="gm-guia"/>
+      <text x="114" y="357.4564" class="gm-t muro">Muro</text>
+      <text x="212" y="357.4564" class="gm-n muro">45,660.13</text>
+      <text x="392" y="357.4564" class="gm-d" text-anchor="end">-0.38%</text>
+      
+      <line x1="18" x2="80" y1="263.846" y2="263.846" class="gm-l vwap"/>
+      <polyline points="86,263.846 104,382.421 112,382.421" class="gm-guia"/>
+      <text x="114" y="387.421" class="gm-t vwap">VWAP −1σ</text>
+      <text x="212" y="387.421" class="gm-n vwap">45,659.81</text>
+      <text x="392" y="387.421" class="gm-d" text-anchor="end">-0.38%</text>
+      
+      <line x1="18" x2="80" y1="274.169" y2="274.169" class="gm-l muro"/>
+      <polyline points="86,274.169 104,412.4414 112,412.4414" class="gm-guia"/>
+      <text x="114" y="417.4414" class="gm-t muro">Muro</text>
+      <text x="212" y="417.4414" class="gm-n muro">45,545.55</text>
+      <text x="392" y="417.4414" class="gm-d" text-anchor="end">-0.62%</text>
+      
+      <line x1="18" x2="80" y1="320.5388" y2="320.5388" class="gm-l liq"/>
+      <polyline points="86,320.5388 104,442.406 112,442.406" class="gm-guia"/>
+      <text x="114" y="447.406" class="gm-t liq">Liquid.</text>
+      <text x="212" y="447.406" class="gm-n liq">45,029.94</text>
+      <text x="392" y="447.406" class="gm-d" text-anchor="end">-1.75%</text>
+      
+      <line x1="14" x2="84" y1="497.927" y2="497.927" class="gm-l inf"/>
+      <polyline points="86,497.927 104,479.62460000000004 112,479.62460000000004" class="gm-guia"/>
+      <text x="114" y="484.62460000000004" class="gm-t inf">Inferior</text>
+      <text x="212" y="484.62460000000004" class="gm-n inf">43,059.00</text>
+      <text x="392" y="484.62460000000004" class="gm-d" text-anchor="end">-6.05%</text>
+      
+      <line x1="14" x2="84" y1="539.4979999999999" y2="539.4979999999999" class="gm-l sl"/>
+      <polyline points="86,539.4979999999999 104,509.645 112,509.645" class="gm-guia"/>
+      <text x="114" y="514.645" class="gm-t sl">Stop inf.</text>
+      <text x="212" y="514.645" class="gm-n sl">42,597.00</text>
+      <text x="392" y="514.645" class="gm-d" text-anchor="end">-7.06%</text>
+      
+      <line x1="18" x2="80" y1="547.4216" y2="547.4216" class="gm-l liq"/>
+      <polyline points="86,547.4216 104,539.6096 112,539.6096" class="gm-guia"/>
+      <text x="114" y="544.6096" class="gm-t liq">Liquid.</text>
+      <text x="212" y="544.6096" class="gm-n liq">42,509.18</text>
+      <text x="392" y="544.6096" class="gm-d" text-anchor="end">-7.25%</text>
+      
+      <line x1="18" x2="80" y1="547.6448" y2="547.6448" class="gm-l sem"/>
+      <polyline points="86,547.6448 104,569.63 112,569.63" class="gm-guia"/>
+      <text x="114" y="574.63" class="gm-t sem">Mín. sem.</text>
+      <text x="212" y="574.63" class="gm-n sem">42,507.00</text>
+      <text x="392" y="574.63" class="gm-d" text-anchor="end">-7.25%</text>
+      
+      <circle cx="46" cy="248.3894" r="7" class="gm-punto"/>
+    </svg>
+    <p class="g-ley"><i style="background:var(--acento)"></i>rango (24 grids, 0.41% entre niveles)<i style="background:var(--violeta)"></i>perfil de volumen<i style="background:var(--link)"></i>muro<i style="background:var(--naranja)"></i>liquidaciones<i style="background:var(--cian)"></i>VWAP<i style="background:var(--tenue)"></i>semana anterior<i style="background:var(--cono)"></i>cono 24 h | 72 h (1σ fuerte, 2σ claro)</p>
+  </div>
+  
+  <div class="g-extra">
+    <p>🧪 <b>Backtest 30 días</b> (62 pruebas de 72 h, mismo grid en %): ganó en <b class="">56.5%</b> · neta promedio <b>-1.08%</b> (mediana +0.66%) · peor -5.03% · mejor +1.99% · tocó el stop 33.9% · ~15.6 ventas por día · <b>Con 16 grids habría rendido más</b> (-0.95%)</p>
+    <p>💀 <b>Liquidación aprox.</b> con 2x: <b class="baja">22,422.99</b> (-51.1%) · peor caso: todo el rango lleno en contra (muy lejos: no entra en el gráfico).</p>
+    
+    <p>📐 <b>Cono</b> (Deribit): 24 h ≈68% 44,225.75 – 47,496.58 · ≈95% 42,675.80 – 49,221.62 · 72 h ≈68% 43,010.64 – 48,838.44 · ≈95% 40,362.95 – 52,042.09</p>
+    
+    <p>〰️ <b>VWAP semanal</b> (desde el lunes 21/12): <b>45,834.64</b> · ±1σ 45,659.81 – 46,009.47 · ±2σ 45,484.98 – 46,184.30 · el precio está abajo (-0.01%)</p>
+    <p>📊 <b>Perfil de volumen</b> (20 días): POC <b>47,506.63</b> · zona de valor 42,124.57 – 51,166.43</p>
+    <p class="g-cap">💵 Con <b data-cap-txt>$1,000</b>: por orden <b data-cap-mul="0.08333333333333333">—</b> (con 2x) · si toca el stop perdés <b class="baja" data-cap-pct="5.4" data-signo="-">—</b> · ganancia esperada por día según backtest <b data-cap-pct="-0.36">—</b>. Binance pide un mínimo por orden (≈5 USDT en spot; en futuros de 5 a 100 USDT según la moneda).</p>
+  </div>
+  
+  <p class="c-vigilar">🚪 Cerrar si: Cierra una vela de 4 h fuera del rango, o el funding supera ±0,05 %</p>
+  </div>
+      <div class="g-col"><h4 class="g-col-t">🗓️ Grid semanal <small>7 días</small></h4>
+  <span class="g-ver NO_ABRIR">❌ No abrir esta semana</span>
+  
+  <table class="g-par">
+    <tr><th>Tipo</th><td>Futures Neutral</td></tr>
+    <tr><th>Rango inferior</th><td>43,059.00<button class="g-cop" type="button" data-copiar="43059" aria-label="Copiar 43059">📋</button></td></tr>
+    <tr><th>Rango superior</th><td>47,479.00<button class="g-cop" type="button" data-copiar="47479" aria-label="Copiar 47479">📋</button></td></tr>
+    <tr><th>Grids</th><td>24<button class="g-cop" type="button" data-copiar="24" aria-label="Copiar grids">📋</button></td></tr>
+    <tr><th>Modo</th><td>geométrico</td></tr>
+    <tr><th>Stop inferior</th><td>41,607.00<button class="g-cop" type="button" data-copiar="41607" aria-label="Copiar 41607">📋</button></td></tr>
+    <tr><th>Stop superior</th><td>48,932.00<button class="g-cop" type="button" data-copiar="48932" aria-label="Copiar 48932">📋</button></td></tr>
+    <tr><th>Apalancamiento máx.</th><td>2x</td></tr>
+    <tr><th>Duración</th><td>7 días</td></tr>
+  </table>
+  <p class="t-dato">Ganancia neta por grid: <b>0.31%</b> · Distancia al SL: <b>-9.2%</b> · Pérdida máx. si toca el stop: <b>−8.3%</b> del capital (estimada, sin contar deslizamiento)</p>
+  <p class="t-dato">🎲 Probabilidad en 168 h (opciones de Deribit): tocar el rango inferior <b>54%</b> · superior <b>70%</b> · stop inferior <b>37%</b> · stop superior <b>48%</b> · quedarse en el rango: al menos <b>&lt;1%</b></p>
+  
+  
+  
+  <div class="g-mapa">
+    <svg viewBox="0 0 400 660" role="img" aria-label="Mapa del grid: stop 41,607.00, rango 43,059.00 a 47,479.00, precio 45,832.00">
+      
+      <rect x="3" y="41.638000000000005" width="6" height="477.586" rx="2" class="gm-cono2"/>
+      <rect x="3" y="167.498" width="6" height="238.638" rx="2" class="gm-cono1"/>
+      
+      <rect x="11" y="20.0" width="6" height="620.0" rx="2" class="gm-cono2"/>
+      <rect x="11" y="69.6" width="6" height="425.196" rx="2" class="gm-cono1"/>
+      
+      <rect x="20" y="20" width="52" height="620" rx="6" class="gm-pista"/>
+      <rect x="20" y="168.8" width="52" height="322.524" class="gm-rango"/>
+      <rect x="20" y="622.33" width="3.3" height="30.8154" class="gm-vp"/><rect x="20" y="590.896" width="3.3" height="30.8154" class="gm-vp"/><rect x="20" y="559.4620000000001" width="8.3" height="30.8154" class="gm-vp"/><rect x="20" y="528.09" width="12.0" height="30.8154" class="gm-vp"/><rect x="20" y="496.656" width="17.2" height="30.8154" class="gm-vp"/><rect x="20" y="465.22200000000004" width="22.0" height="30.8154" class="gm-vp"/><rect x="20" y="433.78799999999995" width="29.1" height="30.8154" class="gm-vp"/><rect x="20" y="402.416" width="34.4" height="30.8154" class="gm-vp"/><rect x="20" y="370.982" width="37.4" height="30.8154" class="gm-vp"/><rect x="20" y="339.548" width="42.7" height="30.8154" class="gm-vp"/><rect x="20" y="308.114" width="39.2" height="30.8154" class="gm-vp"/><rect x="20" y="276.74199999999996" width="34.7" height="30.8154" class="gm-vp"/><rect x="20" y="245.30800000000002" width="31.1" height="30.8154" class="gm-vp"/><rect x="20" y="213.874" width="47.8" height="30.8154" class="gm-vp"/><rect x="20" y="182.502" width="47.0" height="30.8154" class="gm-vp"/><rect x="20" y="151.068" width="52.0" height="30.8154" class="gm-vp"/><rect x="20" y="119.634" width="45.4" height="30.8154" class="gm-vp"/><rect x="20" y="88.2" width="22.5" height="30.8154" class="gm-vp"/><rect x="20" y="56.828" width="19.6" height="30.8154" class="gm-vp"/><rect x="20" y="25.394" width="9.9" height="30.8154" class="gm-vp"/>
+      <line x1="24" x2="68" y1="491.324" y2="491.324" class="gm-nivel"/><line x1="24" x2="68" y1="478.49" y2="478.49" class="gm-nivel"/><line x1="24" x2="68" y1="465.59400000000005" y2="465.59400000000005" class="gm-nivel"/><line x1="24" x2="68" y1="452.69800000000004" y2="452.69800000000004" class="gm-nivel"/><line x1="24" x2="68" y1="439.678" y2="439.678" class="gm-nivel"/><line x1="24" x2="68" y1="426.658" y2="426.658" class="gm-nivel"/><line x1="24" x2="68" y1="413.57599999999996" y2="413.57599999999996" class="gm-nivel"/><line x1="24" x2="68" y1="400.432" y2="400.432" class="gm-nivel"/><line x1="24" x2="68" y1="387.288" y2="387.288" class="gm-nivel"/><line x1="24" x2="68" y1="374.02000000000004" y2="374.02000000000004" class="gm-nivel"/><line x1="24" x2="68" y1="360.752" y2="360.752" class="gm-nivel"/><line x1="24" x2="68" y1="347.36" y2="347.36" class="gm-nivel"/><line x1="24" x2="68" y1="333.968" y2="333.968" class="gm-nivel"/><line x1="24" x2="68" y1="320.514" y2="320.514" class="gm-nivel"/><line x1="24" x2="68" y1="306.998" y2="306.998" class="gm-nivel"/><line x1="24" x2="68" y1="293.42" y2="293.42" class="gm-nivel"/><line x1="24" x2="68" y1="279.78" y2="279.78" class="gm-nivel"/><line x1="24" x2="68" y1="266.14" y2="266.14" class="gm-nivel"/><line x1="24" x2="68" y1="252.37599999999998" y2="252.37599999999998" class="gm-nivel"/><line x1="24" x2="68" y1="238.612" y2="238.612" class="gm-nivel"/><line x1="24" x2="68" y1="224.72400000000002" y2="224.72400000000002" class="gm-nivel"/><line x1="24" x2="68" y1="210.836" y2="210.836" class="gm-nivel"/><line x1="24" x2="68" y1="196.88600000000002" y2="196.88600000000002" class="gm-nivel"/><line x1="24" x2="68" y1="182.874" y2="182.874" class="gm-nivel"/><line x1="24" x2="68" y1="168.8" y2="168.8" class="gm-nivel"/>
+      
+      <line x1="14" x2="84" y1="62.78" y2="62.78" class="gm-l tp"/>
+      <polyline points="86,62.78 104,60.672 112,60.672" class="gm-guia"/>
+      <text x="114" y="65.672" class="gm-t tp">Stop sup.</text>
+      <text x="212" y="65.672" class="gm-n tp">48,932.00</text>
+      <text x="392" y="65.672" class="gm-d" text-anchor="end">+6.76%</text>
+      
+      <line x1="18" x2="80" y1="96.694" y2="96.694" class="gm-l liq"/>
+      <polyline points="86,96.694 104,90.68 112,90.68" class="gm-guia"/>
+      <text x="114" y="95.68" class="gm-t liq">Liquid.</text>
+      <text x="212" y="95.68" class="gm-n liq">48,467.34</text>
+      <text x="392" y="95.68" class="gm-d" text-anchor="end">+5.75%</text>
+      
+      <line x1="18" x2="80" y1="113.372" y2="113.372" class="gm-l liq"/>
+      <polyline points="86,113.372 104,120.68799999999999 112,120.68799999999999" class="gm-guia"/>
+      <text x="114" y="125.68799999999999" class="gm-t liq">Liquid.</text>
+      <text x="212" y="125.68799999999999" class="gm-n liq">48,238.18</text>
+      <text x="392" y="125.68799999999999" class="gm-d" text-anchor="end">+5.25%</text>
+      
+      <line x1="18" x2="80" y1="128.438" y2="128.438" class="gm-l sem"/>
+      <polyline points="86,128.438 104,150.696 112,150.696" class="gm-guia"/>
+      <text x="114" y="155.696" class="gm-t sem">Máx. sem.</text>
+      <text x="212" y="155.696" class="gm-n sem">48,031.87</text>
+      <text x="392" y="155.696" class="gm-d" text-anchor="end">+4.80%</text>
+      
+      <line x1="18" x2="80" y1="134.26600000000002" y2="134.26600000000002" class="gm-l muro"/>
+      <polyline points="86,134.26600000000002 104,180.704 112,180.704" class="gm-guia"/>
+      <text x="114" y="185.704" class="gm-t muro">Muro</text>
+      <text x="212" y="185.704" class="gm-n muro">47,951.73</text>
+      <text x="392" y="185.704" class="gm-d" text-anchor="end">+4.62%</text>
+      
+      <line x1="18" x2="80" y1="166.75400000000002" y2="166.75400000000002" class="gm-l vp"/>
+      <polyline points="86,166.75400000000002 104,210.71200000000002 112,210.71200000000002" class="gm-guia"/>
+      <text x="114" y="215.71200000000002" class="gm-t vp">POC</text>
+      <text x="212" y="215.71200000000002" class="gm-n vp">47,506.63</text>
+      <text x="392" y="215.71200000000002" class="gm-d" text-anchor="end">+3.65%</text>
+      
+      <line x1="14" x2="84" y1="168.8" y2="168.8" class="gm-l sup"/>
+      <polyline points="86,168.8 104,240.72000000000003 112,240.72000000000003" class="gm-guia"/>
+      <text x="114" y="245.72000000000003" class="gm-t sup">Superior</text>
+      <text x="212" y="245.72000000000003" class="gm-n sup">47,479.00</text>
+      <text x="392" y="245.72000000000003" class="gm-d" text-anchor="end">+3.59%</text>
+      
+      <line x1="18" x2="80" y1="275.998" y2="275.998" class="gm-l vwap"/>
+      <polyline points="86,275.998 104,270.72799999999995 112,270.72799999999995" class="gm-guia"/>
+      <text x="114" y="275.72799999999995" class="gm-t vwap">VWAP +1σ</text>
+      <text x="212" y="275.72799999999995" class="gm-n vwap">46,009.47</text>
+      <text x="392" y="275.72799999999995" class="gm-d" text-anchor="end">+0.39%</text>
+      
+      <line x1="18" x2="80" y1="276.432" y2="276.432" class="gm-l muro"/>
+      <polyline points="86,276.432 104,300.67400000000004 112,300.67400000000004" class="gm-guia"/>
+      <text x="114" y="305.67400000000004" class="gm-t muro">Muro</text>
+      <text x="212" y="305.67400000000004" class="gm-n muro">46,003.87</text>
+      <text x="392" y="305.67400000000004" class="gm-d" text-anchor="end">+0.37%</text>
+      
+      <line x1="18" x2="80" y1="288.77000000000004" y2="288.77000000000004" class="gm-l vwap"/>
+      <polyline points="86,288.77000000000004 104,330.682 112,330.682" class="gm-guia"/>
+      <text x="114" y="335.682" class="gm-t vwap">VWAP sem.</text>
+      <text x="212" y="335.682" class="gm-n vwap">45,834.64</text>
+      <text x="392" y="335.682" class="gm-d" text-anchor="end">+0.01%</text>
+      
+      <line x1="14" x2="84" y1="288.956" y2="288.956" class="gm-l px"/>
+      <polyline points="86,288.956 104,360.69000000000005 112,360.69000000000005" class="gm-guia"/>
+      <text x="114" y="365.69000000000005" class="gm-t px">Precio</text>
+      <text x="212" y="365.69000000000005" class="gm-n px">45,832.00</text>
+      <text x="392" y="365.69000000000005" class="gm-d" text-anchor="end">ahora</text>
+      
+      <line x1="18" x2="80" y1="301.48" y2="301.48" class="gm-l muro"/>
+      <polyline points="86,301.48 104,390.698 112,390.698" class="gm-guia"/>
+      <text x="114" y="395.698" class="gm-t muro">Muro</text>
+      <text x="212" y="395.698" class="gm-n muro">45,660.13</text>
+      <text x="392" y="395.698" class="gm-d" text-anchor="end">-0.38%</text>
+      
+      <line x1="18" x2="80" y1="301.542" y2="301.542" class="gm-l vwap"/>
+      <polyline points="86,301.542 104,420.70599999999996 112,420.70599999999996" class="gm-guia"/>
+      <text x="114" y="425.70599999999996" class="gm-t vwap">VWAP −1σ</text>
+      <text x="212" y="425.70599999999996" class="gm-n vwap">45,659.81</text>
+      <text x="392" y="425.70599999999996" class="gm-d" text-anchor="end">-0.38%</text>
+      
+      <line x1="18" x2="80" y1="309.85" y2="309.85" class="gm-l muro"/>
+      <polyline points="86,309.85 104,450.714 112,450.714" class="gm-guia"/>
+      <text x="114" y="455.714" class="gm-t muro">Muro</text>
+      <text x="212" y="455.714" class="gm-n muro">45,545.55</text>
+      <text x="392" y="455.714" class="gm-d" text-anchor="end">-0.62%</text>
+      
+      <line x1="18" x2="80" y1="347.48400000000004" y2="347.48400000000004" class="gm-l liq"/>
+      <polyline points="86,347.48400000000004 104,480.72200000000004 112,480.72200000000004" class="gm-guia"/>
+      <text x="114" y="485.72200000000004" class="gm-t liq">Liquid.</text>
+      <text x="212" y="485.72200000000004" class="gm-n liq">45,029.94</text>
+      <text x="392" y="485.72200000000004" class="gm-d" text-anchor="end">-1.75%</text>
+      
+      <line x1="14" x2="84" y1="491.324" y2="491.324" class="gm-l inf"/>
+      <polyline points="86,491.324 104,510.7300000000001 112,510.7300000000001" class="gm-guia"/>
+      <text x="114" y="515.73" class="gm-t inf">Inferior</text>
+      <text x="212" y="515.73" class="gm-n inf">43,059.00</text>
+      <text x="392" y="515.73" class="gm-d" text-anchor="end">-6.05%</text>
+      
+      <line x1="18" x2="80" y1="531.438" y2="531.438" class="gm-l liq"/>
+      <polyline points="86,531.438 104,540.676 112,540.676" class="gm-guia"/>
+      <text x="114" y="545.676" class="gm-t liq">Liquid.</text>
+      <text x="212" y="545.676" class="gm-n liq">42,509.18</text>
+      <text x="392" y="545.676" class="gm-d" text-anchor="end">-7.25%</text>
+      
+      <line x1="18" x2="80" y1="531.5620000000001" y2="531.5620000000001" class="gm-l sem"/>
+      <polyline points="86,531.5620000000001 104,570.684 112,570.684" class="gm-guia"/>
+      <text x="114" y="575.684" class="gm-t sem">Mín. sem.</text>
+      <text x="212" y="575.684" class="gm-n sem">42,507.00</text>
+      <text x="392" y="575.684" class="gm-d" text-anchor="end">-7.25%</text>
+      
+      <line x1="18" x2="80" y1="559.4620000000001" y2="559.4620000000001" class="gm-l vp"/>
+      <polyline points="86,559.4620000000001 104,600.692 112,600.692" class="gm-guia"/>
+      <text x="114" y="605.692" class="gm-t vp">VAL</text>
+      <text x="212" y="605.692" class="gm-n vp">42,124.57</text>
+      <text x="392" y="605.692" class="gm-d" text-anchor="end">-8.09%</text>
+      
+      <line x1="14" x2="84" y1="597.22" y2="597.22" class="gm-l sl"/>
+      <polyline points="86,597.22 104,630.7 112,630.7" class="gm-guia"/>
+      <text x="114" y="635.7" class="gm-t sl">Stop inf.</text>
+      <text x="212" y="635.7" class="gm-n sl">41,607.00</text>
+      <text x="392" y="635.7" class="gm-d" text-anchor="end">-9.22%</text>
+      
+      <circle cx="46" cy="288.956" r="7" class="gm-punto"/>
+    </svg>
+    <p class="g-ley"><i style="background:var(--acento)"></i>rango (24 grids, 0.41% entre niveles)<i style="background:var(--violeta)"></i>perfil de volumen<i style="background:var(--link)"></i>muro<i style="background:var(--naranja)"></i>liquidaciones<i style="background:var(--cian)"></i>VWAP<i style="background:var(--tenue)"></i>semana anterior<i style="background:var(--cono)"></i>cono 24 h | 72 h (1σ fuerte, 2σ claro)</p>
+  </div>
+  
+  <div class="g-extra">
+    <p>🧪 <b>Backtest 30 días</b> (54 pruebas de 168 h, mismo grid en %): ganó en <b class="baja">33.3%</b> · neta promedio <b>-3.53%</b> (mediana -5.90%) · peor -7.14% · mejor +2.33% · tocó el stop 61.1% · ~11.8 ventas por día · <b>Con 16 grids habría rendido más</b> (-3.31%)</p>
+    <p>💀 <b>Liquidación aprox.</b> con 2x: <b class="baja">22,422.99</b> (-51.1%) · peor caso: todo el rango lleno en contra (muy lejos: no entra en el gráfico).</p>
+    
+    <p>📐 <b>Cono</b> (Deribit): 24 h ≈68% 44,225.75 – 47,496.58 · ≈95% 42,675.80 – 49,221.62 · 72 h ≈68% 43,010.64 – 48,838.44 · ≈95% 40,362.95 – 52,042.09</p>
+    
+    <p>〰️ <b>VWAP semanal</b> (desde el lunes 21/12): <b>45,834.64</b> · ±1σ 45,659.81 – 46,009.47 · ±2σ 45,484.98 – 46,184.30 · el precio está abajo (-0.01%)</p>
+    <p>📊 <b>Perfil de volumen</b> (20 días): POC <b>47,506.63</b> · zona de valor 42,124.57 – 51,166.43</p>
+    <p class="g-cap">💵 Con <b data-cap-txt>$1,000</b>: por orden <b data-cap-mul="0.08333333333333333">—</b> (con 2x) · si toca el stop perdés <b class="baja" data-cap-pct="8.3" data-signo="-">—</b> · ganancia esperada por día según backtest <b data-cap-pct="-0.5">—</b>. Binance pide un mínimo por orden (≈5 USDT en spot; en futuros de 5 a 100 USDT según la moneda).</p>
+  </div>
+  
+  <p class="c-vigilar">🚪 Cerrar si: Cierra una vela diaria fuera del rango, o el funding supera ±0,05 %</p>
+  </div>
+    </div>
+
+    
+    <p class="t-dato">Liquidez arriba (estimado): muros $47,951.73 / $46,003.87 / $46,118.45 · liquidaciones $48,467.34 / $48,238.18 / $47,779.86</p>
+    <p class="t-dato">Liquidez abajo (estimado): muros $45,545.55 / $45,660.13 / $43,024.79 · liquidaciones $45,029.94 / $42,509.18 / $41,363.38</p>
+    <p class="t-dato">El libro de Binance cubre −6.2% / +6.9%. <a href="https://www.coinglass.com/pro/futures/LiquidationHeatMap" target="_blank" rel="noopener">Verificar en CoinGlass ↗</a></p>
+    <p class="t-dato">Régimen: lateral · ADX 4h 14.1 · ATR 1d $2,905.83 (6.3%) · Funding -0.0010% · Long/short sin dato</p>
+    <p class="t-dato">Fuentes: velas Binance spot · semana Binance spot · derivados Hyperliquid · libro Binance spot + Hyperliquid · Deribit DVOL</p>
+    <p class="g-aviso">ℹ️ Algunos datos de BTC salen de Hyperliquid (marcado arriba): Binance futuros no responde desde la nube; el grid se abre igual en Binance (precios casi iguales). Sin historia de OI ni ratios long/short.</p>
+    
+    <div class="g-panel" data-g="diario">
+      <p><b>Por qué (grid diario):</b> El 4h es lateral (ADX 14) y no hay eventos macro hoy. En diario hay tendencia bajista (ADX 45, precio bajo la EMA20). A 72 h, Deribit da 30,9 % de tocar el SL y 37,5 % de tocar el borde inferior. Bajo el apalancamiento a 2x porque el SL está pegado al rango. El techo coincide con el muro de 47951.</p>
+      <p><b>Riesgos (grid diario):</b></p><ul class="ruido"><li>Tendencia bajista diaria: una caída por debajo de 43059 corta el grid</li><li>Miedo extremo, posible movimiento brusco</li><li>Con el SL tan cerca del borde, una mecha lo toca</li></ul>
+    </div><div class="g-panel" data-g="semanal">
+      <p><b>Por qué (grid semanal):</b> A 7 días la chance de tocar el SL es 36,8 %, por encima del 35 % permitido. Además, la chance de tocar el borde inferior es 54,2 %. Con sesgo bajista diario, mejor esperar a una propuesta diaria.</p>
+      <p><b>Riesgos (grid semanal):</b></p><ul class="ruido"><li>Probabilidad alta de ruptura del rango</li><li>Tendencia bajista diaria</li></ul>
+    </div>
+  
+  </article>
+  
+  
+  <article class="c-activo">
+  
+    
+    
+    <div class="c-cab">
+      <h3>Hyperliquid <small>HYPE · sector DeFi / exchange on-chain · máx. 2x</small></h3>
+      <div class="c-precio">$66.51 <span class="sube">+0.68%</span></div>
+    </div>
+    <span class="g-ver CON_CUIDADO">⚠️ Abrir con cuidado</span>
+    
+    
+
+    <div class="g-bloque">
+      <h4>📅 Semana anterior <small>Lun 14 – Dom 20 dic</small></h4>
+      <p class="t-dato">Mín. <b>$59.16</b> · Máx. <b>$67.99</b> · Apertura $61.47 · Cierre $67.26</p>
+      <p class="t-dato">Rango <b>14.9%</b> · Subida máx. <b class="sube">+10.6%</b> · Caída máx. <b class="baja">-3.8%</b> · Cambio <b class="sube">+9.4%</b></p>
+      <p class="t-dato">Hoy: <b>83%</b> dentro del rango (0 % = mínimo, 100 % = máximo)</p>
+      <p class="t-dato">Promedio 8 semanas: rango 23.9% · subida +8.9% · caída -12.0% → <b>↓ más tranquila</b> que lo normal · Velas: Binance spot</p>
+    </div>
+
+    <div class="g-bloque">
+      <h4>🔮 Próxima semana</h4>
+      <p>Rango probable: <b>$58.11 – $73.65</b> (±11.7%) · Sesgo <b class="">lateral</b> · ≈ 68% de probabilidad</p>
+      <p class="t-dato">Histórica (mediana 8 sem.): $56.65 – $73.85 (±12.9%)
+        · Vol. realizada 30 d: $59.56 – $73.46 (±10.4%)
+        · Implícita (DVOL): <b>sin volatilidad implícita</b> (Deribit no tiene DVOL de HYPE)</p>
+      <p class="t-dato">Sesgo calculado: ADX diario 16, EMA20 &lt; EMA50, precio sobre la EMA20.</p>
+      <p class="t-dato">🧱 Borde inferior cerca de: liquidaciones ($59.36), mínimo semana anterior ($59.16) → puede actuar como soporte.</p><p class="t-dato">🧱 Borde superior cerca de: liquidaciones ($72.33) → puede actuar como resistencia.</p>
+      <p><b>Claude:</b> ADX diario 16 y precio sobre la EMA20. El piso coincide con el mínimo de la semana anterior y el techo con liquidaciones en 72,33. Es una estimación estadística, no una predicción.</p>
+      
+      
+      <div class="g-barra g-sem" role="img" aria-label="Semana anterior 59.16 a 67.99, proyección 58.109869428808025 a 73.65151633434988, precio 66.51">
+        <div class="pista"></div>
+        <div class="rango ant" style="left:11.4%;width:50.7%"></div>
+        <div class="rango proy" style="left:5.4%;width:89.19999999999999%"></div>
+        <div class="zona muro" style="left:73.2%" title="69.92"></div><div class="zona muro" style="left:79.9%" title="71.08"></div><div class="zona muro" style="left:67.5%" title="68.92"></div><div class="zona muro" style="left:33.1%" title="62.94"></div><div class="zona muro" style="left:38.8%" title="63.93"></div><div class="zona muro" style="left:27.3%" title="61.94"></div>
+        <div class="punto" style="left:53.6%"></div><span class="e ar px" style="left:53.6%">Precio 66.51</span>
+        <span class="e ab" style="left:14%">Mín. 59.16</span><span class="e ab" style="left:62.1%">Máx. 67.99</span>
+      </div>
+      <p class="g-ley"><i style="background:var(--tenue)"></i>semana anterior<i style="background:var(--link)"></i>proyección<i style="background:var(--fuerte);border-radius:50%"></i>precio<i style="background:var(--naranja)"></i>muro del libro</p>
+      
+    </div>
+
+
+    <div class="g-dos">
+      <div class="g-col"><h4 class="g-col-t">📅 Grid diario <small>24 h</small></h4>
+  
+  
+  <table class="g-par">
+    <tr><th>Tipo</th><td>Futures Long</td></tr>
+    <tr><th>Rango inferior</th><td>59.25<button class="g-cop" type="button" data-copiar="59.25" aria-label="Copiar 59.25">📋</button></td></tr>
+    <tr><th>Rango superior</th><td>75.18<button class="g-cop" type="button" data-copiar="75.18" aria-label="Copiar 75.18">📋</button></td></tr>
+    <tr><th>Grids</th><td>52<button class="g-cop" type="button" data-copiar="52" aria-label="Copiar grids">📋</button></td></tr>
+    <tr><th>Modo</th><td>geométrico</td></tr>
+    <tr><th>Stop loss</th><td>58.45<button class="g-cop" type="button" data-copiar="58.45" aria-label="Copiar 58.45">📋</button></td></tr>
+    <tr><th>Take profit</th><td>75.98<button class="g-cop" type="button" data-copiar="75.98" aria-label="Copiar 75.98">📋</button></td></tr>
+    <tr><th>Apalancamiento máx.</th><td>1x</td></tr>
+    <tr><th>Duración</th><td>24 h</td></tr>
+  </table>
+  <p class="t-dato">Ganancia neta por grid: <b>0.36%</b> · Distancia al SL: <b>-12.1%</b> · Pérdida máx. si toca el stop: <b>−9.5%</b> del capital (estimada, sin contar deslizamiento)</p>
+  <p class="t-dato">🎲 Probabilidad en 24 h (opciones de Deribit): tocar el rango inferior <b>3%</b> · superior <b>2%</b> · stop loss <b>2%</b> · take profit <b>2%</b> · quedarse en el rango: al menos <b>95%</b></p>
+  <p class="t-dato">Movimiento esperado 24 h: ±4.4% · 72 h: ±6.9%</p>
+  
+  
+  <div class="g-mapa">
+    <svg viewBox="0 0 400 691" role="img" aria-label="Mapa del grid: stop 58.45, rango 59.25 a 75.18, precio 66.51">
+      
+      <rect x="3" y="171.6179" width="6" height="376.278" rx="2" class="gm-cono2"/>
+      <rect x="3" y="272.0021" width="6" height="188.0088" rx="2" class="gm-cono1"/>
+      
+      <rect x="11" y="51.1178" width="6" height="592.8006" rx="2" class="gm-cono2"/>
+      <rect x="11" y="215.10469999999998" width="6" height="295.6842" rx="2" class="gm-cono1"/>
+      
+      <rect x="20" y="20" width="52" height="651" rx="6" class="gm-pista"/>
+      <rect x="20" y="90.5033" width="52" height="509.9934" class="gm-rango"/>
+      <rect x="20" y="654.3344" width="11.6" height="11.118" class="gm-vp"/><rect x="20" y="642.6164" width="18.4" height="11.118" class="gm-vp"/><rect x="20" y="630.8984" width="21.3" height="11.118" class="gm-vp"/><rect x="20" y="619.1804000000001" width="24.4" height="11.118" class="gm-vp"/><rect x="20" y="607.4624" width="30.7" height="11.118" class="gm-vp"/><rect x="20" y="595.7443999999999" width="43.4" height="11.118" class="gm-vp"/><rect x="20" y="584.0264" width="41.1" height="11.118" class="gm-vp"/><rect x="20" y="572.3084" width="39.8" height="11.118" class="gm-vp"/><rect x="20" y="560.5904" width="34.2" height="11.118" class="gm-vp"/><rect x="20" y="548.8724" width="34.5" height="11.118" class="gm-vp"/><rect x="20" y="537.1544" width="34.8" height="11.118" class="gm-vp"/><rect x="20" y="525.4364" width="44.6" height="11.118" class="gm-vp"/><rect x="20" y="513.7184" width="52.0" height="11.118" class="gm-vp"/><rect x="20" y="502.0004" width="44.8" height="11.118" class="gm-vp"/><rect x="20" y="490.28239999999994" width="45.8" height="11.118" class="gm-vp"/><rect x="20" y="478.5644" width="40.8" height="11.118" class="gm-vp"/><rect x="20" y="466.8464" width="36.5" height="11.118" class="gm-vp"/><rect x="20" y="455.1284" width="34.3" height="11.118" class="gm-vp"/><rect x="20" y="443.41040000000004" width="26.5" height="11.118" class="gm-vp"/><rect x="20" y="431.6924" width="20.2" height="11.118" class="gm-vp"/><rect x="20" y="419.97439999999995" width="19.7" height="11.118" class="gm-vp"/><rect x="20" y="408.2564" width="17.7" height="11.118" class="gm-vp"/><rect x="20" y="396.5384" width="19.2" height="11.118" class="gm-vp"/><rect x="20" y="384.8204" width="25.4" height="11.118" class="gm-vp"/><rect x="20" y="373.1024" width="32.1" height="11.118" class="gm-vp"/><rect x="20" y="361.38439999999997" width="29.8" height="11.118" class="gm-vp"/><rect x="20" y="349.6664" width="19.9" height="11.118" class="gm-vp"/><rect x="20" y="337.9484" width="9.9" height="11.118" class="gm-vp"/><rect x="20" y="326.2304" width="6.5" height="11.118" class="gm-vp"/><rect x="20" y="314.5124" width="3.7" height="11.118" class="gm-vp"/><rect x="20" y="302.7944" width="1.6" height="11.118" class="gm-vp"/><rect x="20" y="291.0764" width="2.9" height="11.118" class="gm-vp"/><rect x="20" y="279.3584" width="2.9" height="11.118" class="gm-vp"/><rect x="20" y="267.6404" width="4.4" height="11.118" class="gm-vp"/><rect x="20" y="255.9224" width="3.9" height="11.118" class="gm-vp"/><rect x="20" y="244.20439999999996" width="3.5" height="11.118" class="gm-vp"/><rect x="20" y="232.4864" width="1.9" height="11.118" class="gm-vp"/><rect x="20" y="220.76839999999999" width="1.5" height="11.118" class="gm-vp"/><rect x="20" y="209.0504" width="0.8" height="11.118" class="gm-vp"/><rect x="20" y="197.33239999999998" width="0.8" height="11.118" class="gm-vp"/><rect x="20" y="185.6144" width="0.8" height="11.118" class="gm-vp"/>
+      <line x1="24" x2="68" y1="600.4967" y2="600.4967" class="gm-nivel"/><line x1="24" x2="68" y1="591.7733" y2="591.7733" class="gm-nivel"/><line x1="24" x2="68" y1="583.0499" y2="583.0499" class="gm-nivel"/><line x1="24" x2="68" y1="574.2614" y2="574.2614" class="gm-nivel"/><line x1="24" x2="68" y1="565.4078" y2="565.4078" class="gm-nivel"/><line x1="24" x2="68" y1="556.5542" y2="556.5542" class="gm-nivel"/><line x1="24" x2="68" y1="547.6355" y2="547.6355" class="gm-nivel"/><line x1="24" x2="68" y1="538.7168" y2="538.7168" class="gm-nivel"/><line x1="24" x2="68" y1="529.733" y2="529.733" class="gm-nivel"/><line x1="24" x2="68" y1="520.6841" y2="520.6841" class="gm-nivel"/><line x1="24" x2="68" y1="511.63519999999994" y2="511.63519999999994" class="gm-nivel"/><line x1="24" x2="68" y1="502.5212" y2="502.5212" class="gm-nivel"/><line x1="24" x2="68" y1="493.34209999999996" y2="493.34209999999996" class="gm-nivel"/><line x1="24" x2="68" y1="484.16299999999995" y2="484.16299999999995" class="gm-nivel"/><line x1="24" x2="68" y1="474.9188" y2="474.9188" class="gm-nivel"/><line x1="24" x2="68" y1="465.6095" y2="465.6095" class="gm-nivel"/><line x1="24" x2="68" y1="456.30019999999996" y2="456.30019999999996" class="gm-nivel"/><line x1="24" x2="68" y1="446.9258" y2="446.9258" class="gm-nivel"/><line x1="24" x2="68" y1="437.5514" y2="437.5514" class="gm-nivel"/><line x1="24" x2="68" y1="428.04679999999996" y2="428.04679999999996" class="gm-nivel"/><line x1="24" x2="68" y1="418.5422" y2="418.5422" class="gm-nivel"/><line x1="24" x2="68" y1="409.0376" y2="409.0376" class="gm-nivel"/><line x1="24" x2="68" y1="399.4679" y2="399.4679" class="gm-nivel"/><line x1="24" x2="68" y1="389.8331" y2="389.8331" class="gm-nivel"/><line x1="24" x2="68" y1="380.1332" y2="380.1332" class="gm-nivel"/><line x1="24" x2="68" y1="370.4333" y2="370.4333" class="gm-nivel"/><line x1="24" x2="68" y1="360.6683" y2="360.6683" class="gm-nivel"/><line x1="24" x2="68" y1="350.8382" y2="350.8382" class="gm-nivel"/><line x1="24" x2="68" y1="341.0081" y2="341.0081" class="gm-nivel"/><line x1="24" x2="68" y1="331.11289999999997" y2="331.11289999999997" class="gm-nivel"/><line x1="24" x2="68" y1="321.15259999999995" y2="321.15259999999995" class="gm-nivel"/><line x1="24" x2="68" y1="311.1923" y2="311.1923" class="gm-nivel"/><line x1="24" x2="68" y1="301.1669" y2="301.1669" class="gm-nivel"/><line x1="24" x2="68" y1="291.0764" y2="291.0764" class="gm-nivel"/><line x1="24" x2="68" y1="280.9208" y2="280.9208" class="gm-nivel"/><line x1="24" x2="68" y1="270.76520000000005" y2="270.76520000000005" class="gm-nivel"/><line x1="24" x2="68" y1="260.54449999999997" y2="260.54449999999997" class="gm-nivel"/><line x1="24" x2="68" y1="250.25869999999998" y2="250.25869999999998" class="gm-nivel"/><line x1="24" x2="68" y1="239.97289999999998" y2="239.97289999999998" class="gm-nivel"/><line x1="24" x2="68" y1="229.622" y2="229.622" class="gm-nivel"/><line x1="24" x2="68" y1="219.206" y2="219.206" class="gm-nivel"/><line x1="24" x2="68" y1="208.7249" y2="208.7249" class="gm-nivel"/><line x1="24" x2="68" y1="198.2438" y2="198.2438" class="gm-nivel"/><line x1="24" x2="68" y1="187.6976" y2="187.6976" class="gm-nivel"/><line x1="24" x2="68" y1="177.0863" y2="177.0863" class="gm-nivel"/><line x1="24" x2="68" y1="166.4099" y2="166.4099" class="gm-nivel"/><line x1="24" x2="68" y1="155.7335" y2="155.7335" class="gm-nivel"/><line x1="24" x2="68" y1="144.992" y2="144.992" class="gm-nivel"/><line x1="24" x2="68" y1="134.1854" y2="134.1854" class="gm-nivel"/><line x1="24" x2="68" y1="123.3137" y2="123.3137" class="gm-nivel"/><line x1="24" x2="68" y1="112.442" y2="112.442" class="gm-nivel"/><line x1="24" x2="68" y1="101.50519999999999" y2="101.50519999999999" class="gm-nivel"/><line x1="24" x2="68" y1="90.5033" y2="90.5033" class="gm-nivel"/>
+      
+      <line x1="14" x2="84" y1="64.91900000000001" y2="64.91900000000001" class="gm-l tp"/>
+      <polyline points="86,64.91900000000001 104,61.2083 112,61.2083" class="gm-guia"/>
+      <text x="114" y="66.20830000000001" class="gm-t tp">Take prof.</text>
+      <text x="212" y="66.20830000000001" class="gm-n tp">75.98</text>
+      <text x="392" y="66.20830000000001" class="gm-d" text-anchor="end">+14.24%</text>
+      
+      <line x1="14" x2="84" y1="90.5033" y2="90.5033" class="gm-l sup"/>
+      <polyline points="86,90.5033 104,91.2194 112,91.2194" class="gm-guia"/>
+      <text x="114" y="96.2194" class="gm-t sup">Superior</text>
+      <text x="212" y="96.2194" class="gm-n sup">75.18</text>
+      <text x="392" y="96.2194" class="gm-d" text-anchor="end">+13.04%</text>
+      
+      <line x1="18" x2="80" y1="181.7735" y2="181.7735" class="gm-l liq"/>
+      <polyline points="86,181.7735 104,121.2305 112,121.2305" class="gm-guia"/>
+      <text x="114" y="126.2305" class="gm-t liq">Liquid.</text>
+      <text x="212" y="126.2305" class="gm-n liq">72.33</text>
+      <text x="392" y="126.2305" class="gm-d" text-anchor="end">+8.75%</text>
+      
+      <line x1="18" x2="80" y1="221.6798" y2="221.6798" class="gm-l muro"/>
+      <polyline points="86,221.6798 104,151.2416 112,151.2416" class="gm-guia"/>
+      <text x="114" y="156.2416" class="gm-t muro">Muro</text>
+      <text x="212" y="156.2416" class="gm-n muro">71.08</text>
+      <text x="392" y="156.2416" class="gm-d" text-anchor="end">+6.88%</text>
+      
+      <line x1="18" x2="80" y1="258.91700000000003" y2="258.91700000000003" class="gm-l muro"/>
+      <polyline points="86,258.91700000000003 104,181.2527 112,181.2527" class="gm-guia"/>
+      <text x="114" y="186.2527" class="gm-t muro">Muro</text>
+      <text x="212" y="186.2527" class="gm-n muro">69.92</text>
+      <text x="392" y="186.2527" class="gm-d" text-anchor="end">+5.13%</text>
+      
+      <line x1="18" x2="80" y1="277.6007" y2="277.6007" class="gm-l liq"/>
+      <polyline points="86,277.6007 104,211.26379999999997 112,211.26379999999997" class="gm-guia"/>
+      <text x="114" y="216.26379999999997" class="gm-t liq">Liquid.</text>
+      <text x="212" y="216.26379999999997" class="gm-n liq">69.34</text>
+      <text x="392" y="216.26379999999997" class="gm-d" text-anchor="end">+4.25%</text>
+      
+      <line x1="18" x2="80" y1="320.69689999999997" y2="320.69689999999997" class="gm-l sem"/>
+      <polyline points="86,320.69689999999997 104,241.20979999999997 112,241.20979999999997" class="gm-guia"/>
+      <text x="114" y="246.20979999999997" class="gm-t sem">Máx. sem.</text>
+      <text x="212" y="246.20979999999997" class="gm-n sem">67.99</text>
+      <text x="392" y="246.20979999999997" class="gm-d" text-anchor="end">+2.23%</text>
+      
+      <line x1="18" x2="80" y1="335.9303" y2="335.9303" class="gm-l vwap"/>
+      <polyline points="86,335.9303 104,271.22090000000003 112,271.22090000000003" class="gm-guia"/>
+      <text x="114" y="276.22090000000003" class="gm-t vwap">VWAP +1σ</text>
+      <text x="212" y="276.22090000000003" class="gm-n vwap">67.51</text>
+      <text x="392" y="276.22090000000003" class="gm-d" text-anchor="end">+1.51%</text>
+      
+      <line x1="18" x2="80" y1="345.8906" y2="345.8906" class="gm-l vwap"/>
+      <polyline points="86,345.8906 104,301.232 112,301.232" class="gm-guia"/>
+      <text x="114" y="306.232" class="gm-t vwap">VWAP sem.</text>
+      <text x="212" y="306.232" class="gm-n vwap">67.20</text>
+      <text x="392" y="306.232" class="gm-d" text-anchor="end">+1.04%</text>
+      
+      <line x1="18" x2="80" y1="355.916" y2="355.916" class="gm-l vwap"/>
+      <polyline points="86,355.916 104,331.2431 112,331.2431" class="gm-guia"/>
+      <text x="114" y="336.2431" class="gm-t vwap">VWAP −1σ</text>
+      <text x="212" y="336.2431" class="gm-n vwap">66.89</text>
+      <text x="392" y="336.2431" class="gm-d" text-anchor="end">+0.57%</text>
+      
+      <line x1="14" x2="84" y1="368.0897" y2="368.0897" class="gm-l px"/>
+      <polyline points="86,368.0897 104,361.2542 112,361.2542" class="gm-guia"/>
+      <text x="114" y="366.2542" class="gm-t px">Precio</text>
+      <text x="212" y="366.2542" class="gm-n px">66.51</text>
+      <text x="392" y="366.2542" class="gm-d" text-anchor="end">ahora</text>
+      
+      <line x1="18" x2="80" y1="426.6146" y2="426.6146" class="gm-l liq"/>
+      <polyline points="86,426.6146 104,391.26529999999997 112,391.26529999999997" class="gm-guia"/>
+      <text x="114" y="396.26529999999997" class="gm-t liq">Liquid.</text>
+      <text x="212" y="396.26529999999997" class="gm-n liq">64.68</text>
+      <text x="392" y="396.26529999999997" class="gm-d" text-anchor="end">-2.75%</text>
+      
+      <line x1="18" x2="80" y1="431.6924" y2="431.6924" class="gm-l vp"/>
+      <polyline points="86,431.6924 104,421.2113 112,421.2113" class="gm-guia"/>
+      <text x="114" y="426.2113" class="gm-t vp">VAH</text>
+      <text x="212" y="426.2113" class="gm-n vp">64.52</text>
+      <text x="392" y="426.2113" class="gm-d" text-anchor="end">-2.99%</text>
+      
+      <line x1="18" x2="80" y1="450.5714" y2="450.5714" class="gm-l muro"/>
+      <polyline points="86,450.5714 104,451.22239999999994 112,451.22239999999994" class="gm-guia"/>
+      <text x="114" y="456.22239999999994" class="gm-t muro">Muro</text>
+      <text x="212" y="456.22239999999994" class="gm-n muro">63.93</text>
+      <text x="392" y="456.22239999999994" class="gm-d" text-anchor="end">-3.87%</text>
+      
+      <line x1="18" x2="80" y1="482.53549999999996" y2="482.53549999999996" class="gm-l muro"/>
+      <polyline points="86,482.53549999999996 104,481.23349999999994 112,481.23349999999994" class="gm-guia"/>
+      <text x="114" y="486.23349999999994" class="gm-t muro">Muro</text>
+      <text x="212" y="486.23349999999994" class="gm-n muro">62.94</text>
+      <text x="392" y="486.23349999999994" class="gm-d" text-anchor="end">-5.37%</text>
+      
+      <line x1="18" x2="80" y1="519.5773999999999" y2="519.5773999999999" class="gm-l vp"/>
+      <polyline points="86,519.5773999999999 104,511.24459999999993 112,511.24459999999993" class="gm-guia"/>
+      <text x="114" y="516.2446" class="gm-t vp">POC</text>
+      <text x="212" y="516.2446" class="gm-n vp">61.78</text>
+      <text x="392" y="516.2446" class="gm-d" text-anchor="end">-7.12%</text>
+      
+      <line x1="18" x2="80" y1="596.9812999999999" y2="596.9812999999999" class="gm-l liq"/>
+      <polyline points="86,596.9812999999999 104,541.2556999999999 112,541.2556999999999" class="gm-guia"/>
+      <text x="114" y="546.2556999999999" class="gm-t liq">Liquid.</text>
+      <text x="212" y="546.2556999999999" class="gm-n liq">59.36</text>
+      <text x="392" y="546.2556999999999" class="gm-d" text-anchor="end">-10.75%</text>
+      
+      <line x1="14" x2="84" y1="600.4967" y2="600.4967" class="gm-l inf"/>
+      <polyline points="86,600.4967 104,571.2668 112,571.2668" class="gm-guia"/>
+      <text x="114" y="576.2668" class="gm-t inf">Inferior</text>
+      <text x="212" y="576.2668" class="gm-n inf">59.25</text>
+      <text x="392" y="576.2668" class="gm-d" text-anchor="end">-10.92%</text>
+      
+      <line x1="18" x2="80" y1="603.3611" y2="603.3611" class="gm-l sem"/>
+      <polyline points="86,603.3611 104,601.2128 112,601.2128" class="gm-guia"/>
+      <text x="114" y="606.2128" class="gm-t sem">Mín. sem.</text>
+      <text x="212" y="606.2128" class="gm-n sem">59.16</text>
+      <text x="392" y="606.2128" class="gm-d" text-anchor="end">-11.05%</text>
+      
+      <line x1="14" x2="84" y1="626.0809999999999" y2="626.0809999999999" class="gm-l sl"/>
+      <polyline points="86,626.0809999999999 104,631.2239 112,631.2239" class="gm-guia"/>
+      <text x="114" y="636.2239" class="gm-t sl">Stop loss</text>
+      <text x="212" y="636.2239" class="gm-n sl">58.45</text>
+      <text x="392" y="636.2239" class="gm-d" text-anchor="end">-12.12%</text>
+      
+      <line x1="18" x2="80" y1="642.6164" y2="642.6164" class="gm-l vp"/>
+      <polyline points="86,642.6164 104,661.235 112,661.235" class="gm-guia"/>
+      <text x="114" y="666.235" class="gm-t vp">VAL</text>
+      <text x="212" y="666.235" class="gm-n vp">57.93</text>
+      <text x="392" y="666.235" class="gm-d" text-anchor="end">-12.89%</text>
+      
+      <circle cx="46" cy="368.0897" r="7" class="gm-punto"/>
+    </svg>
+    <p class="g-ley"><i style="background:var(--acento)"></i>rango (52 grids, 0.46% entre niveles)<i style="background:var(--violeta)"></i>perfil de volumen<i style="background:var(--link)"></i>muro<i style="background:var(--naranja)"></i>liquidaciones<i style="background:var(--cian)"></i>VWAP<i style="background:var(--tenue)"></i>semana anterior<i style="background:var(--cono)"></i>cono 24 h | 72 h (1σ fuerte, 2σ claro)</p>
+  </div>
+  
+  <div class="g-extra">
+    <p>🧪 <b>Backtest 30 días</b> (66 pruebas de 24 h, mismo grid en %): ganó en <b class="">57.6%</b> · neta promedio <b>-0.28%</b> (mediana +0.81%) · peor -9.17% · mejor +3.12% · tocó el stop 4.5% · ~51.8 ventas por día · <b>Con 35 grids habría rendido más</b> (-0.20%)</p>
+    <p>💀 <b>Liquidación aprox.</b> con 1x: <b class="baja">0.313887</b> (-99.5%) · peor caso: todo el rango lleno en contra (muy lejos: no entra en el gráfico).</p>
+    
+    <p>📐 <b>Cono</b> (Deribit): 24 h ≈68% 63.64 – 69.51 · ≈95% 60.89 – 72.65 · 72 h ≈68% 62.05 – 71.29 · ≈95% 57.89 – 76.41</p>
+    
+    <p>〰️ <b>VWAP semanal</b> (desde el lunes 21/12): <b>67.20</b> · ±1σ 66.89 – 67.51 · ±2σ 66.58 – 67.83 · el precio está abajo (-1.03%)</p>
+    <p>📊 <b>Perfil de volumen</b> (20 días): POC <b>61.78</b> · zona de valor 57.93 – 64.52</p>
+    <p class="g-cap">💵 Con <b data-cap-txt>$1,000</b>: por orden <b data-cap-mul="0.019230769230769232">—</b> (con 1x) · si toca el stop perdés <b class="baja" data-cap-pct="9.5" data-signo="-">—</b> · ganancia esperada por día según backtest <b data-cap-pct="-0.28">—</b>. Binance pide un mínimo por orden (≈5 USDT en spot; en futuros de 5 a 100 USDT según la moneda).</p>
+  </div>
+  
+  <p class="c-vigilar">🚪 Cerrar si: Cierra una vela de 4 h fuera del rango, o el funding supera ±0,05 %</p>
+  </div>
+      <div class="g-col"><h4 class="g-col-t">🗓️ Grid semanal <small>7 días</small></h4>
+  <span class="g-ver CON_CUIDADO">⚠️ Abrir con cuidado</span>
+  
+  <table class="g-par">
+    <tr><th>Tipo</th><td>Futures Long</td></tr>
+    <tr><th>Rango inferior</th><td>59.25<button class="g-cop" type="button" data-copiar="59.25" aria-label="Copiar 59.25">📋</button></td></tr>
+    <tr><th>Rango superior</th><td>73.65<button class="g-cop" type="button" data-copiar="73.65" aria-label="Copiar 73.65">📋</button></td></tr>
+    <tr><th>Grids</th><td>48<button class="g-cop" type="button" data-copiar="48" aria-label="Copiar grids">📋</button></td></tr>
+    <tr><th>Modo</th><td>geométrico</td></tr>
+    <tr><th>Stop loss</th><td>57.01<button class="g-cop" type="button" data-copiar="57.01" aria-label="Copiar 57.01">📋</button></td></tr>
+    <tr><th>Take profit</th><td>75.89<button class="g-cop" type="button" data-copiar="75.89" aria-label="Copiar 75.89">📋</button></td></tr>
+    <tr><th>Apalancamiento máx.</th><td>1x</td></tr>
+    <tr><th>Duración</th><td>7 días</td></tr>
+  </table>
+  <p class="t-dato">Ganancia neta por grid: <b>0.35%</b> · Distancia al SL: <b>-14.3%</b> · Pérdida máx. si toca el stop: <b>−11.4%</b> del capital (estimada, sin contar deslizamiento)</p>
+  <p class="t-dato">🎲 Probabilidad en 168 h (opciones de Deribit): tocar el rango inferior <b>33%</b> · superior <b>34%</b> · stop loss <b>21%</b> · take profit <b>22%</b> · quedarse en el rango: al menos <b>34%</b></p>
+  
+  
+  
+  <div class="g-mapa">
+    <svg viewBox="0 0 400 691" role="img" aria-label="Mapa del grid: stop 57.01, rango 59.25 a 73.65, precio 66.51">
+      
+      <rect x="3" y="161.3321" width="6" height="349.39169999999996" rx="2" class="gm-cono2"/>
+      <rect x="3" y="254.5553" width="6" height="174.53310000000002" rx="2" class="gm-cono1"/>
+      
+      <rect x="11" y="49.4252" width="6" height="550.4205" rx="2" class="gm-cono2"/>
+      <rect x="11" y="201.6941" width="6" height="274.5267" rx="2" class="gm-cono1"/>
+      
+      <rect x="20" y="20" width="52" height="651" rx="6" class="gm-pista"/>
+      <rect x="20" y="131.4512" width="52" height="428.09759999999994" class="gm-rango"/>
+      <rect x="20" y="663.9041" width="3.1" height="10.27821" class="gm-vp"/><rect x="20" y="653.0323999999999" width="3.1" height="10.27821" class="gm-vp"/><rect x="20" y="642.1606999999999" width="4.4" height="10.27821" class="gm-vp"/><rect x="20" y="631.289" width="6.4" height="10.27821" class="gm-vp"/><rect x="20" y="620.4173" width="9.0" height="10.27821" class="gm-vp"/><rect x="20" y="609.4805" width="11.6" height="10.27821" class="gm-vp"/><rect x="20" y="598.6088" width="18.4" height="10.27821" class="gm-vp"/><rect x="20" y="587.7370999999999" width="21.3" height="10.27821" class="gm-vp"/><rect x="20" y="576.8654" width="24.4" height="10.27821" class="gm-vp"/><rect x="20" y="565.9937" width="30.7" height="10.27821" class="gm-vp"/><rect x="20" y="555.122" width="43.4" height="10.27821" class="gm-vp"/><rect x="20" y="544.2503" width="41.1" height="10.27821" class="gm-vp"/><rect x="20" y="533.3135" width="39.8" height="10.27821" class="gm-vp"/><rect x="20" y="522.4418000000001" width="34.2" height="10.27821" class="gm-vp"/><rect x="20" y="511.5701" width="34.5" height="10.27821" class="gm-vp"/><rect x="20" y="500.6984" width="34.8" height="10.27821" class="gm-vp"/><rect x="20" y="489.8267" width="44.6" height="10.27821" class="gm-vp"/><rect x="20" y="478.955" width="52.0" height="10.27821" class="gm-vp"/><rect x="20" y="468.08329999999995" width="44.8" height="10.27821" class="gm-vp"/><rect x="20" y="457.2116" width="45.8" height="10.27821" class="gm-vp"/><rect x="20" y="446.2748" width="40.8" height="10.27821" class="gm-vp"/><rect x="20" y="435.4031" width="36.5" height="10.27821" class="gm-vp"/><rect x="20" y="424.53139999999996" width="34.3" height="10.27821" class="gm-vp"/><rect x="20" y="413.6597" width="26.5" height="10.27821" class="gm-vp"/><rect x="20" y="402.78799999999995" width="20.2" height="10.27821" class="gm-vp"/><rect x="20" y="391.9163" width="19.7" height="10.27821" class="gm-vp"/><rect x="20" y="381.0446" width="17.7" height="10.27821" class="gm-vp"/><rect x="20" y="370.1078" width="19.2" height="10.27821" class="gm-vp"/><rect x="20" y="359.23609999999996" width="25.4" height="10.27821" class="gm-vp"/><rect x="20" y="348.3644" width="32.1" height="10.27821" class="gm-vp"/><rect x="20" y="337.4927" width="29.8" height="10.27821" class="gm-vp"/><rect x="20" y="326.621" width="19.9" height="10.27821" class="gm-vp"/><rect x="20" y="315.7493" width="9.9" height="10.27821" class="gm-vp"/><rect x="20" y="304.8776" width="6.5" height="10.27821" class="gm-vp"/><rect x="20" y="293.94079999999997" width="3.7" height="10.27821" class="gm-vp"/><rect x="20" y="283.0691" width="1.6" height="10.27821" class="gm-vp"/><rect x="20" y="272.1974" width="2.9" height="10.27821" class="gm-vp"/><rect x="20" y="261.3257" width="2.9" height="10.27821" class="gm-vp"/><rect x="20" y="250.45399999999998" width="4.4" height="10.27821" class="gm-vp"/><rect x="20" y="239.58229999999998" width="3.9" height="10.27821" class="gm-vp"/><rect x="20" y="228.7106" width="3.5" height="10.27821" class="gm-vp"/><rect x="20" y="217.8389" width="1.9" height="10.27821" class="gm-vp"/><rect x="20" y="206.9021" width="1.5" height="10.27821" class="gm-vp"/><rect x="20" y="196.0304" width="0.8" height="10.27821" class="gm-vp"/><rect x="20" y="185.1587" width="0.8" height="10.27821" class="gm-vp"/><rect x="20" y="174.28699999999998" width="0.8" height="10.27821" class="gm-vp"/>
+      <line x1="24" x2="68" y1="559.5487999999999" y2="559.5487999999999" class="gm-nivel"/><line x1="24" x2="68" y1="551.5415" y2="551.5415" class="gm-nivel"/><line x1="24" x2="68" y1="543.4690999999999" y2="543.4690999999999" class="gm-nivel"/><line x1="24" x2="68" y1="535.3967" y2="535.3967" class="gm-nivel"/><line x1="24" x2="68" y1="527.3243" y2="527.3243" class="gm-nivel"/><line x1="24" x2="68" y1="519.1216999999999" y2="519.1216999999999" class="gm-nivel"/><line x1="24" x2="68" y1="510.9842" y2="510.9842" class="gm-nivel"/><line x1="24" x2="68" y1="502.7165" y2="502.7165" class="gm-nivel"/><line x1="24" x2="68" y1="494.5139" y2="494.5139" class="gm-nivel"/><line x1="24" x2="68" y1="486.18109999999996" y2="486.18109999999996" class="gm-nivel"/><line x1="24" x2="68" y1="477.8483" y2="477.8483" class="gm-nivel"/><line x1="24" x2="68" y1="469.5155" y2="469.5155" class="gm-nivel"/><line x1="24" x2="68" y1="461.0525" y2="461.0525" class="gm-nivel"/><line x1="24" x2="68" y1="452.65459999999996" y2="452.65459999999996" class="gm-nivel"/><line x1="24" x2="68" y1="444.1265" y2="444.1265" class="gm-nivel"/><line x1="24" x2="68" y1="435.5984" y2="435.5984" class="gm-nivel"/><line x1="24" x2="68" y1="427.0703" y2="427.0703" class="gm-nivel"/><line x1="24" x2="68" y1="418.4771" y2="418.4771" class="gm-nivel"/><line x1="24" x2="68" y1="409.8188" y2="409.8188" class="gm-nivel"/><line x1="24" x2="68" y1="401.16049999999996" y2="401.16049999999996" class="gm-nivel"/><line x1="24" x2="68" y1="392.4371" y2="392.4371" class="gm-nivel"/><line x1="24" x2="68" y1="383.6486" y2="383.6486" class="gm-nivel"/><line x1="24" x2="68" y1="374.8601" y2="374.8601" class="gm-nivel"/><line x1="24" x2="68" y1="366.00649999999996" y2="366.00649999999996" class="gm-nivel"/><line x1="24" x2="68" y1="357.1529" y2="357.1529" class="gm-nivel"/><line x1="24" x2="68" y1="348.2342" y2="348.2342" class="gm-nivel"/><line x1="24" x2="68" y1="339.25039999999996" y2="339.25039999999996" class="gm-nivel"/><line x1="24" x2="68" y1="330.2666" y2="330.2666" class="gm-nivel"/><line x1="24" x2="68" y1="321.21770000000004" y2="321.21770000000004" class="gm-nivel"/><line x1="24" x2="68" y1="312.10369999999995" y2="312.10369999999995" class="gm-nivel"/><line x1="24" x2="68" y1="302.98969999999997" y2="302.98969999999997" class="gm-nivel"/><line x1="24" x2="68" y1="293.8106" y2="293.8106" class="gm-nivel"/><line x1="24" x2="68" y1="284.63149999999996" y2="284.63149999999996" class="gm-nivel"/><line x1="24" x2="68" y1="275.3873" y2="275.3873" class="gm-nivel"/><line x1="24" x2="68" y1="266.078" y2="266.078" class="gm-nivel"/><line x1="24" x2="68" y1="256.76869999999997" y2="256.76869999999997" class="gm-nivel"/><line x1="24" x2="68" y1="247.3943" y2="247.3943" class="gm-nivel"/><line x1="24" x2="68" y1="237.95479999999998" y2="237.95479999999998" class="gm-nivel"/><line x1="24" x2="68" y1="228.5153" y2="228.5153" class="gm-nivel"/><line x1="24" x2="68" y1="219.01069999999999" y2="219.01069999999999" class="gm-nivel"/><line x1="24" x2="68" y1="209.441" y2="209.441" class="gm-nivel"/><line x1="24" x2="68" y1="199.8713" y2="199.8713" class="gm-nivel"/><line x1="24" x2="68" y1="190.23649999999998" y2="190.23649999999998" class="gm-nivel"/><line x1="24" x2="68" y1="180.5366" y2="180.5366" class="gm-nivel"/><line x1="24" x2="68" y1="170.8367" y2="170.8367" class="gm-nivel"/><line x1="24" x2="68" y1="161.0717" y2="161.0717" class="gm-nivel"/><line x1="24" x2="68" y1="151.2416" y2="151.2416" class="gm-nivel"/><line x1="24" x2="68" y1="141.4115" y2="141.4115" class="gm-nivel"/><line x1="24" x2="68" y1="131.4512" y2="131.4512" class="gm-nivel"/>
+      
+      <line x1="14" x2="84" y1="64.91900000000001" y2="64.91900000000001" class="gm-l tp"/>
+      <polyline points="86,64.91900000000001 104,61.2083 112,61.2083" class="gm-guia"/>
+      <text x="114" y="66.20830000000001" class="gm-t tp">Take prof.</text>
+      <text x="212" y="66.20830000000001" class="gm-n tp">75.89</text>
+      <text x="392" y="66.20830000000001" class="gm-d" text-anchor="end">+14.10%</text>
+      
+      <line x1="14" x2="84" y1="131.4512" y2="131.4512" class="gm-l sup"/>
+      <polyline points="86,131.4512 104,91.2194 112,91.2194" class="gm-guia"/>
+      <text x="114" y="96.2194" class="gm-t sup">Superior</text>
+      <text x="212" y="96.2194" class="gm-n sup">73.65</text>
+      <text x="392" y="96.2194" class="gm-d" text-anchor="end">+10.74%</text>
+      
+      <line x1="18" x2="80" y1="170.70649999999998" y2="170.70649999999998" class="gm-l liq"/>
+      <polyline points="86,170.70649999999998 104,121.2305 112,121.2305" class="gm-guia"/>
+      <text x="114" y="126.2305" class="gm-t liq">Liquid.</text>
+      <text x="212" y="126.2305" class="gm-n liq">72.33</text>
+      <text x="392" y="126.2305" class="gm-d" text-anchor="end">+8.75%</text>
+      
+      <line x1="18" x2="80" y1="207.8135" y2="207.8135" class="gm-l muro"/>
+      <polyline points="86,207.8135 104,151.2416 112,151.2416" class="gm-guia"/>
+      <text x="114" y="156.2416" class="gm-t muro">Muro</text>
+      <text x="212" y="156.2416" class="gm-n muro">71.08</text>
+      <text x="392" y="156.2416" class="gm-d" text-anchor="end">+6.88%</text>
+      
+      <line x1="18" x2="80" y1="242.38159999999996" y2="242.38159999999996" class="gm-l muro"/>
+      <polyline points="86,242.38159999999996 104,181.2527 112,181.2527" class="gm-guia"/>
+      <text x="114" y="186.2527" class="gm-t muro">Muro</text>
+      <text x="212" y="186.2527" class="gm-n muro">69.92</text>
+      <text x="392" y="186.2527" class="gm-d" text-anchor="end">+5.13%</text>
+      
+      <line x1="18" x2="80" y1="259.6982" y2="259.6982" class="gm-l liq"/>
+      <polyline points="86,259.6982 104,211.26379999999997 112,211.26379999999997" class="gm-guia"/>
+      <text x="114" y="216.26379999999997" class="gm-t liq">Liquid.</text>
+      <text x="212" y="216.26379999999997" class="gm-n liq">69.34</text>
+      <text x="392" y="216.26379999999997" class="gm-d" text-anchor="end">+4.25%</text>
+      
+      <line x1="18" x2="80" y1="299.7347" y2="299.7347" class="gm-l sem"/>
+      <polyline points="86,299.7347 104,241.20979999999997 112,241.20979999999997" class="gm-guia"/>
+      <text x="114" y="246.20979999999997" class="gm-t sem">Máx. sem.</text>
+      <text x="212" y="246.20979999999997" class="gm-n sem">67.99</text>
+      <text x="392" y="246.20979999999997" class="gm-d" text-anchor="end">+2.23%</text>
+      
+      <line x1="18" x2="80" y1="313.8614" y2="313.8614" class="gm-l vwap"/>
+      <polyline points="86,313.8614 104,271.22090000000003 112,271.22090000000003" class="gm-guia"/>
+      <text x="114" y="276.22090000000003" class="gm-t vwap">VWAP +1σ</text>
+      <text x="212" y="276.22090000000003" class="gm-n vwap">67.51</text>
+      <text x="392" y="276.22090000000003" class="gm-d" text-anchor="end">+1.51%</text>
+      
+      <line x1="18" x2="80" y1="323.1056" y2="323.1056" class="gm-l vwap"/>
+      <polyline points="86,323.1056 104,301.232 112,301.232" class="gm-guia"/>
+      <text x="114" y="306.232" class="gm-t vwap">VWAP sem.</text>
+      <text x="212" y="306.232" class="gm-n vwap">67.20</text>
+      <text x="392" y="306.232" class="gm-d" text-anchor="end">+1.04%</text>
+      
+      <line x1="18" x2="80" y1="332.4149" y2="332.4149" class="gm-l vwap"/>
+      <polyline points="86,332.4149 104,331.2431 112,331.2431" class="gm-guia"/>
+      <text x="114" y="336.2431" class="gm-t vwap">VWAP −1σ</text>
+      <text x="212" y="336.2431" class="gm-n vwap">66.89</text>
+      <text x="392" y="336.2431" class="gm-d" text-anchor="end">+0.57%</text>
+      
+      <line x1="14" x2="84" y1="343.74229999999994" y2="343.74229999999994" class="gm-l px"/>
+      <polyline points="86,343.74229999999994 104,361.2542 112,361.2542" class="gm-guia"/>
+      <text x="114" y="366.2542" class="gm-t px">Precio</text>
+      <text x="212" y="366.2542" class="gm-n px">66.51</text>
+      <text x="392" y="366.2542" class="gm-d" text-anchor="end">ahora</text>
+      
+      <line x1="18" x2="80" y1="398.1008" y2="398.1008" class="gm-l liq"/>
+      <polyline points="86,398.1008 104,391.26529999999997 112,391.26529999999997" class="gm-guia"/>
+      <text x="114" y="396.26529999999997" class="gm-t liq">Liquid.</text>
+      <text x="212" y="396.26529999999997" class="gm-n liq">64.68</text>
+      <text x="392" y="396.26529999999997" class="gm-d" text-anchor="end">-2.75%</text>
+      
+      <line x1="18" x2="80" y1="402.78799999999995" y2="402.78799999999995" class="gm-l vp"/>
+      <polyline points="86,402.78799999999995 104,421.2113 112,421.2113" class="gm-guia"/>
+      <text x="114" y="426.2113" class="gm-t vp">VAH</text>
+      <text x="212" y="426.2113" class="gm-n vp">64.52</text>
+      <text x="392" y="426.2113" class="gm-d" text-anchor="end">-2.99%</text>
+      
+      <line x1="18" x2="80" y1="420.2999" y2="420.2999" class="gm-l muro"/>
+      <polyline points="86,420.2999 104,451.22239999999994 112,451.22239999999994" class="gm-guia"/>
+      <text x="114" y="456.22239999999994" class="gm-t muro">Muro</text>
+      <text x="212" y="456.22239999999994" class="gm-n muro">63.93</text>
+      <text x="392" y="456.22239999999994" class="gm-d" text-anchor="end">-3.87%</text>
+      
+      <line x1="18" x2="80" y1="449.98549999999994" y2="449.98549999999994" class="gm-l muro"/>
+      <polyline points="86,449.98549999999994 104,481.23349999999994 112,481.23349999999994" class="gm-guia"/>
+      <text x="114" y="486.23349999999994" class="gm-t muro">Muro</text>
+      <text x="212" y="486.23349999999994" class="gm-n muro">62.94</text>
+      <text x="392" y="486.23349999999994" class="gm-d" text-anchor="end">-5.37%</text>
+      
+      <line x1="18" x2="80" y1="484.3583" y2="484.3583" class="gm-l vp"/>
+      <polyline points="86,484.3583 104,511.24459999999993 112,511.24459999999993" class="gm-guia"/>
+      <text x="114" y="516.2446" class="gm-t vp">POC</text>
+      <text x="212" y="516.2446" class="gm-n vp">61.78</text>
+      <text x="392" y="516.2446" class="gm-d" text-anchor="end">-7.12%</text>
+      
+      <line x1="18" x2="80" y1="556.2287" y2="556.2287" class="gm-l liq"/>
+      <polyline points="86,556.2287 104,541.2556999999999 112,541.2556999999999" class="gm-guia"/>
+      <text x="114" y="546.2556999999999" class="gm-t liq">Liquid.</text>
+      <text x="212" y="546.2556999999999" class="gm-n liq">59.36</text>
+      <text x="392" y="546.2556999999999" class="gm-d" text-anchor="end">-10.75%</text>
+      
+      <line x1="14" x2="84" y1="559.5487999999999" y2="559.5487999999999" class="gm-l inf"/>
+      <polyline points="86,559.5487999999999 104,571.2668 112,571.2668" class="gm-guia"/>
+      <text x="114" y="576.2668" class="gm-t inf">Inferior</text>
+      <text x="212" y="576.2668" class="gm-n inf">59.25</text>
+      <text x="392" y="576.2668" class="gm-d" text-anchor="end">-10.92%</text>
+      
+      <line x1="18" x2="80" y1="562.2179" y2="562.2179" class="gm-l sem"/>
+      <polyline points="86,562.2179 104,601.2128 112,601.2128" class="gm-guia"/>
+      <text x="114" y="606.2128" class="gm-t sem">Mín. sem.</text>
+      <text x="212" y="606.2128" class="gm-n sem">59.16</text>
+      <text x="392" y="606.2128" class="gm-d" text-anchor="end">-11.05%</text>
+      
+      <line x1="18" x2="80" y1="598.6088" y2="598.6088" class="gm-l vp"/>
+      <polyline points="86,598.6088 104,631.2239 112,631.2239" class="gm-guia"/>
+      <text x="114" y="636.2239" class="gm-t vp">VAL</text>
+      <text x="212" y="636.2239" class="gm-n vp">57.93</text>
+      <text x="392" y="636.2239" class="gm-d" text-anchor="end">-12.89%</text>
+      
+      <line x1="14" x2="84" y1="626.0809999999999" y2="626.0809999999999" class="gm-l sl"/>
+      <polyline points="86,626.0809999999999 104,661.235 112,661.235" class="gm-guia"/>
+      <text x="114" y="666.235" class="gm-t sl">Stop loss</text>
+      <text x="212" y="666.235" class="gm-n sl">57.01</text>
+      <text x="392" y="666.235" class="gm-d" text-anchor="end">-14.28%</text>
+      
+      <circle cx="46" cy="343.74229999999994" r="7" class="gm-punto"/>
+    </svg>
+    <p class="g-ley"><i style="background:var(--acento)"></i>rango (48 grids, 0.45% entre niveles)<i style="background:var(--violeta)"></i>perfil de volumen<i style="background:var(--link)"></i>muro<i style="background:var(--naranja)"></i>liquidaciones<i style="background:var(--cian)"></i>VWAP<i style="background:var(--tenue)"></i>semana anterior<i style="background:var(--cono)"></i>cono 24 h | 72 h (1σ fuerte, 2σ claro)</p>
+  </div>
+  
+  <div class="g-extra">
+    <p>🧪 <b>Backtest 30 días</b> (54 pruebas de 168 h, mismo grid en %): ganó en <b class="sube">68.5%</b> · neta promedio <b>-0.50%</b> (mediana +3.11%) · peor -11.13% · mejor +6.26% · tocó el stop 27.8% · ~37.0 ventas por día · <b>Con 32 grids habría rendido más</b> (-0.07%)</p>
+    <p>💀 <b>Liquidación aprox.</b> con 1x: <b class="baja">0.3137</b> (-99.5%) · peor caso: todo el rango lleno en contra (muy lejos: no entra en el gráfico).</p>
+    
+    <p>📐 <b>Cono</b> (Deribit): 24 h ≈68% 63.64 – 69.51 · ≈95% 60.89 – 72.65 · 72 h ≈68% 62.05 – 71.29 · ≈95% 57.89 – 76.41</p>
+    
+    <p>〰️ <b>VWAP semanal</b> (desde el lunes 21/12): <b>67.20</b> · ±1σ 66.89 – 67.51 · ±2σ 66.58 – 67.83 · el precio está abajo (-1.03%)</p>
+    <p>📊 <b>Perfil de volumen</b> (20 días): POC <b>61.78</b> · zona de valor 57.93 – 64.52</p>
+    <p class="g-cap">💵 Con <b data-cap-txt>$1,000</b>: por orden <b data-cap-mul="0.020833333333333332">—</b> (con 1x) · si toca el stop perdés <b class="baja" data-cap-pct="11.4" data-signo="-">—</b> · ganancia esperada por día según backtest <b data-cap-pct="-0.07">—</b>. Binance pide un mínimo por orden (≈5 USDT en spot; en futuros de 5 a 100 USDT según la moneda).</p>
+  </div>
+  
+  <p class="c-vigilar">🚪 Cerrar si: Cierra una vela diaria fuera del rango, o el funding supera ±0,05 %</p>
+  </div>
+    </div>
+
+    
+    <p class="t-dato">Liquidez arriba (estimado): muros $69.92 / $71.08 / $68.92 · liquidaciones $69.34 / $72.33 / $68.34</p>
+    <p class="t-dato">Liquidez abajo (estimado): muros $62.94 / $63.93 / $61.94 · liquidaciones $64.68 / $59.36 / $60.36</p>
+    <p class="t-dato">El libro de Binance cubre −8.0% / +8.0%. <a href="https://www.coinglass.com/pro/futures/LiquidationHeatMap" target="_blank" rel="noopener">Verificar en CoinGlass ↗</a></p>
+    <p class="t-dato">Régimen: tendencia alcista · ADX 4h 29.0 · ATR 1d $4.483 (6.7%) · Funding +0.0100% · Long/short sin dato</p>
+    <p class="t-dato">Fuentes: velas Binance spot · semana Binance spot · derivados Hyperliquid · libro Binance spot + Hyperliquid · sin volatilidad implícita</p>
+    <p class="g-aviso">ℹ️ Algunos datos de HYPE salen de Hyperliquid (marcado arriba): Binance futuros no responde desde la nube; el grid se abre igual en Binance (precios casi iguales). Sin historia de OI ni ratios long/short.</p>
+    
+    <div class="g-panel" data-g="diario">
+      <p><b>Por qué (grid diario):</b> Régimen alcista (ADX 4h 29, RSI 4h 62), por eso va LONG, a favor de la tendencia y con duración corta. El rango es muy ancho: a 24 h Deribit da 2,4 % de tocar el SL y 2,9 % de tocar el borde inferior. Se paga con grids poco rentables, pero seguro. Sin eventos macro hoy.</p>
+      <p><b>Riesgos (grid diario):</b></p><ul class="ruido"><li>Rango muy ancho, poca ganancia por grid</li><li>Si la tendencia se agota, puede devolver todo el tramo</li><li>Funding positivo, posible apalancamiento excesivo</li></ul>
+    </div><div class="g-panel" data-g="semanal">
+      <p><b>Por qué (grid semanal):</b> A 7 días la chance de tocar el SL es 20,7 % y la de tocar cada borde ronda 33 %. El diario es lateral (ADX 16), el precio está sobre la EMA20 y el piso del rango coincide con el mínimo semanal (59,16). Es aceptable, pero la volatilidad es alta.</p>
+      <p><b>Riesgos (grid semanal):</b></p><ul class="ruido"><li>Precio en la parte alta del rango semanal</li><li>Alta volatilidad: ATR diario de 4,48</li></ul>
+    </div>
+  
+  </article>
+  
+  
+  <article class="c-activo">
+  
+    
+    
+    <div class="c-cab">
+      <h3>Zcash <small>ZEC · sector privacidad · máx. 2x</small></h3>
+      <div class="c-precio">$651.50 <span class="baja">-2.50%</span></div>
+    </div>
+    <span class="g-ver CON_CUIDADO">⚠️ Abrir con cuidado</span>
+    
+    
+
+    <div class="g-bloque">
+      <h4>📅 Semana anterior <small>Lun 14 – Dom 20 dic</small></h4>
+      <p class="t-dato">Mín. <b>$593.60</b> · Máx. <b>$730.35</b> · Apertura $722.07 · Cierre $667.90</p>
+      <p class="t-dato">Rango <b>23.0%</b> · Subida máx. <b class="sube">+1.1%</b> · Caída máx. <b class="baja">-17.8%</b> · Cambio <b class="baja">-7.5%</b> · semana lateral</p>
+      <p class="t-dato">Hoy: <b>42%</b> dentro del rango (0 % = mínimo, 100 % = máximo)</p>
+      <p class="t-dato">Promedio 8 semanas: rango 33.3% · subida +10.5% · caída -16.5% → <b>↓ más tranquila</b> que lo normal · Velas: Binance spot</p>
+    </div>
+
+    <div class="g-bloque">
+      <h4>🔮 Próxima semana</h4>
+      <p>Rango probable: <b>$530.46 – $750.94</b> (±16.9%) · Sesgo <b class="">lateral</b> · ≈ 68% de probabilidad</p>
+      <p class="t-dato">Histórica (mediana 8 sem.): $531.72 – $728.08 (±15.1%)
+        · Vol. realizada 30 d: $529.20 – $773.80 (±18.8%)
+        · Implícita (DVOL): <b>sin volatilidad implícita</b> (Deribit no tiene DVOL de ZEC)</p>
+      <p class="t-dato">Sesgo calculado: ADX diario 24, EMA20 &lt; EMA50, precio bajo la EMA20, tendencia débil sin suba de OI.</p>
+      <p class="t-dato">🧱 Borde superior cerca de: liquidaciones ($737.82), máximo semana anterior ($730.35) → puede actuar como resistencia.</p>
+      <p><b>Claude:</b> ADX diario 24 y tendencia débil, aunque el precio está bajo la EMA20 y la inclinación es algo bajista. El techo coincide con el máximo semanal (730) y liquidaciones. El rango es muy amplio y es una estimación, no una predicción.</p>
+      
+      
+      <div class="g-barra g-sem" role="img" aria-label="Semana anterior 593.6 a 730.35, proyección 530.4589805004579 a 750.9411884995421, precio 651.5">
+        <div class="pista"></div>
+        <div class="rango ant" style="left:30.9%;width:55.4%"></div>
+        <div class="rango proy" style="left:5.4%;width:89.19999999999999%"></div>
+        <div class="zona muro" style="left:56.7%" title="657.20"></div><div class="zona muro" style="left:59.3%" title="663.72"></div><div class="zona muro" style="left:56.0%" title="655.57"></div><div class="zona muro" style="left:45.5%" title="629.51"></div><div class="zona muro" style="left:49.4%" title="639.28"></div><div class="zona muro" style="left:52.7%" title="647.43"></div>
+        <div class="punto" style="left:54.4%"></div><span class="e ar px" style="left:54.4%">Precio 651.50</span>
+        <span class="e ab" style="left:30.9%">Mín. 593.60</span><span class="e ab" style="left:86%">Máx. 730.35</span>
+      </div>
+      <p class="g-ley"><i style="background:var(--tenue)"></i>semana anterior<i style="background:var(--link)"></i>proyección<i style="background:var(--fuerte);border-radius:50%"></i>precio<i style="background:var(--naranja)"></i>muro del libro</p>
+      
+    </div>
+
+
+    <div class="g-dos">
+      <div class="g-col"><h4 class="g-col-t">📅 Grid diario <small>72 h</small></h4>
+  
+  
+  <table class="g-par">
+    <tr><th>Tipo</th><td>Futures Neutral</td></tr>
+    <tr><th>Rango inferior</th><td>607.30<button class="g-cop" type="button" data-copiar="607.3" aria-label="Copiar 607.3">📋</button></td></tr>
+    <tr><th>Rango superior</th><td>716.70<button class="g-cop" type="button" data-copiar="716.7" aria-label="Copiar 716.7">📋</button></td></tr>
+    <tr><th>Grids</th><td>30<button class="g-cop" type="button" data-copiar="30" aria-label="Copiar grids">📋</button></td></tr>
+    <tr><th>Modo</th><td>geométrico</td></tr>
+    <tr><th>Stop inferior</th><td>591.40<button class="g-cop" type="button" data-copiar="591.4" aria-label="Copiar 591.4">📋</button></td></tr>
+    <tr><th>Stop superior</th><td>727.70<button class="g-cop" type="button" data-copiar="727.7" aria-label="Copiar 727.7">📋</button></td></tr>
+    <tr><th>Apalancamiento máx.</th><td>1x</td></tr>
+    <tr><th>Duración</th><td>72 h</td></tr>
+  </table>
+  <p class="t-dato">Ganancia neta por grid: <b>0.45%</b> · Distancia al SL: <b>-9.2%</b> · Pérdida máx. si toca el stop: <b>−3.9%</b> del capital (estimada, sin contar deslizamiento)</p>
+  <p class="t-dato">🎲 Probabilidad en 72 h (estimada con volatilidad histórica, no es de mercado: Deribit no tiene opciones de esta moneda): tocar el rango inferior <b>46%</b> · superior <b>31%</b> · stop inferior <b>31%</b> · stop superior <b>24%</b> · quedarse en el rango: al menos <b>23%</b></p>
+  <p class="t-dato">Movimiento esperado 24 h: ±5.5% · 72 h: ±9.5%</p>
+  
+  
+  <div class="g-mapa">
+    <svg viewBox="0 0 400 660" role="img" aria-label="Mapa del grid: stop 591.40, rango 607.30 a 716.70, precio 651.50">
+      
+      <rect x="3" y="66.19" width="6" height="560.1080000000001" rx="2" class="gm-cono2"/>
+      <rect x="3" y="217.90400000000002" width="6" height="279.682" rx="2" class="gm-cono1"/>
+      
+      <rect x="11" y="20.0" width="6" height="620.0" rx="2" class="gm-cono2"/>
+      <rect x="11" y="107.668" width="6" height="484.84000000000003" rx="2" class="gm-cono1"/>
+      
+      <rect x="20" y="20" width="52" height="620" rx="6" class="gm-pista"/>
+      <rect x="20" y="105.87" width="52" height="429.04" class="gm-rango"/>
+      <rect x="20" y="556.7339999999999" width="5.5" height="31.311400000000003" class="gm-vp"/><rect x="20" y="524.8040000000001" width="10.0" height="31.311400000000003" class="gm-vp"/><rect x="20" y="492.87399999999997" width="17.1" height="31.311400000000003" class="gm-vp"/><rect x="20" y="461.006" width="27.4" height="31.311400000000003" class="gm-vp"/><rect x="20" y="429.076" width="28.8" height="31.311400000000003" class="gm-vp"/><rect x="20" y="397.146" width="17.1" height="31.311400000000003" class="gm-vp"/><rect x="20" y="365.278" width="10.6" height="31.311400000000003" class="gm-vp"/><rect x="20" y="333.348" width="20.2" height="31.311400000000003" class="gm-vp"/><rect x="20" y="301.418" width="29.6" height="31.311400000000003" class="gm-vp"/><rect x="20" y="269.55" width="29.1" height="31.311400000000003" class="gm-vp"/><rect x="20" y="237.62" width="23.0" height="31.311400000000003" class="gm-vp"/><rect x="20" y="205.69" width="17.7" height="31.311400000000003" class="gm-vp"/><rect x="20" y="173.822" width="23.2" height="31.311400000000003" class="gm-vp"/><rect x="20" y="141.892" width="31.7" height="31.311400000000003" class="gm-vp"/><rect x="20" y="109.962" width="43.4" height="31.311400000000003" class="gm-vp"/><rect x="20" y="78.094" width="52.0" height="31.311400000000003" class="gm-vp"/><rect x="20" y="46.164" width="42.3" height="31.311400000000003" class="gm-vp"/><rect x="20" y="14.233999999999998" width="33.3" height="31.311400000000003" class="gm-vp"/>
+      <line x1="24" x2="68" y1="534.91" y2="534.91" class="gm-nivel"/><line x1="24" x2="68" y1="521.704" y2="521.704" class="gm-nivel"/><line x1="24" x2="68" y1="508.43600000000004" y2="508.43600000000004" class="gm-nivel"/><line x1="24" x2="68" y1="495.106" y2="495.106" class="gm-nivel"/><line x1="24" x2="68" y1="481.714" y2="481.714" class="gm-nivel"/><line x1="24" x2="68" y1="468.26" y2="468.26" class="gm-nivel"/><line x1="24" x2="68" y1="454.682" y2="454.682" class="gm-nivel"/><line x1="24" x2="68" y1="441.042" y2="441.042" class="gm-nivel"/><line x1="24" x2="68" y1="427.34000000000003" y2="427.34000000000003" class="gm-nivel"/><line x1="24" x2="68" y1="413.57599999999996" y2="413.57599999999996" class="gm-nivel"/><line x1="24" x2="68" y1="399.68800000000005" y2="399.68800000000005" class="gm-nivel"/><line x1="24" x2="68" y1="385.8" y2="385.8" class="gm-nivel"/><line x1="24" x2="68" y1="371.788" y2="371.788" class="gm-nivel"/><line x1="24" x2="68" y1="357.652" y2="357.652" class="gm-nivel"/><line x1="24" x2="68" y1="343.516" y2="343.516" class="gm-nivel"/><line x1="24" x2="68" y1="329.25600000000003" y2="329.25600000000003" class="gm-nivel"/><line x1="24" x2="68" y1="314.934" y2="314.934" class="gm-nivel"/><line x1="24" x2="68" y1="300.55" y2="300.55" class="gm-nivel"/><line x1="24" x2="68" y1="286.042" y2="286.042" class="gm-nivel"/><line x1="24" x2="68" y1="271.472" y2="271.472" class="gm-nivel"/><line x1="24" x2="68" y1="256.84000000000003" y2="256.84000000000003" class="gm-nivel"/><line x1="24" x2="68" y1="242.146" y2="242.146" class="gm-nivel"/><line x1="24" x2="68" y1="227.328" y2="227.328" class="gm-nivel"/><line x1="24" x2="68" y1="212.448" y2="212.448" class="gm-nivel"/><line x1="24" x2="68" y1="197.44400000000002" y2="197.44400000000002" class="gm-nivel"/><line x1="24" x2="68" y1="182.44" y2="182.44" class="gm-nivel"/><line x1="24" x2="68" y1="167.25" y2="167.25" class="gm-nivel"/><line x1="24" x2="68" y1="152.06" y2="152.06" class="gm-nivel"/><line x1="24" x2="68" y1="136.74599999999998" y2="136.74599999999998" class="gm-nivel"/><line x1="24" x2="68" y1="121.37000000000002" y2="121.37000000000002" class="gm-nivel"/><line x1="24" x2="68" y1="105.87" y2="105.87" class="gm-nivel"/>
+      
+      <line x1="18" x2="80" y1="23.038" y2="23.038" class="gm-l liq"/>
+      <polyline points="86,23.038 104,29.3 112,29.3" class="gm-guia"/>
+      <text x="114" y="34.3" class="gm-t liq">Liquid.</text>
+      <text x="212" y="34.3" class="gm-n liq">737.82</text>
+      <text x="392" y="34.3" class="gm-d" text-anchor="end">+13.25%</text>
+      
+      <line x1="18" x2="80" y1="52.364" y2="52.364" class="gm-l sem"/>
+      <polyline points="86,52.364 104,59.308 112,59.308" class="gm-guia"/>
+      <text x="114" y="64.30799999999999" class="gm-t sem">Máx. sem.</text>
+      <text x="212" y="64.30799999999999" class="gm-n sem">730.35</text>
+      <text x="392" y="64.30799999999999" class="gm-d" text-anchor="end">+12.10%</text>
+      
+      <line x1="14" x2="84" y1="62.78" y2="62.78" class="gm-l tp"/>
+      <polyline points="86,62.78 104,89.316 112,89.316" class="gm-guia"/>
+      <text x="114" y="94.316" class="gm-t tp">Stop sup.</text>
+      <text x="212" y="94.316" class="gm-n tp">727.70</text>
+      <text x="392" y="94.316" class="gm-d" text-anchor="end">+11.70%</text>
+      
+      <line x1="18" x2="80" y1="74.126" y2="74.126" class="gm-l liq"/>
+      <polyline points="86,74.126 104,119.324 112,119.324" class="gm-guia"/>
+      <text x="114" y="124.324" class="gm-t liq">Liquid.</text>
+      <text x="212" y="124.324" class="gm-n liq">724.79</text>
+      <text x="392" y="124.324" class="gm-d" text-anchor="end">+11.25%</text>
+      
+      <line x1="18" x2="80" y1="94.028" y2="94.028" class="gm-l vp"/>
+      <polyline points="86,94.028 104,149.27 112,149.27" class="gm-guia"/>
+      <text x="114" y="154.27" class="gm-t vp">POC</text>
+      <text x="212" y="154.27" class="gm-n vp">719.72</text>
+      <text x="392" y="154.27" class="gm-d" text-anchor="end">+10.47%</text>
+      
+      <line x1="14" x2="84" y1="105.87" y2="105.87" class="gm-l sup"/>
+      <polyline points="86,105.87 104,179.27800000000002 112,179.27800000000002" class="gm-guia"/>
+      <text x="114" y="184.27800000000002" class="gm-t sup">Superior</text>
+      <text x="212" y="184.27800000000002" class="gm-n sup">716.70</text>
+      <text x="392" y="184.27800000000002" class="gm-d" text-anchor="end">+10.01%</text>
+      
+      <line x1="18" x2="80" y1="313.694" y2="313.694" class="gm-l muro"/>
+      <polyline points="86,313.694 104,240.72000000000003 112,240.72000000000003" class="gm-guia"/>
+      <text x="114" y="245.72000000000003" class="gm-t muro">Muro</text>
+      <text x="212" y="245.72000000000003" class="gm-n muro">663.72</text>
+      <text x="392" y="245.72000000000003" class="gm-d" text-anchor="end">+1.88%</text>
+      
+      <line x1="18" x2="80" y1="318.716" y2="318.716" class="gm-l vwap"/>
+      <polyline points="86,318.716 104,270.72799999999995 112,270.72799999999995" class="gm-guia"/>
+      <text x="114" y="275.72799999999995" class="gm-t vwap">VWAP +1σ</text>
+      <text x="212" y="275.72799999999995" class="gm-n vwap">662.43</text>
+      <text x="392" y="275.72799999999995" class="gm-d" text-anchor="end">+1.68%</text>
+      
+      <line x1="18" x2="80" y1="331.488" y2="331.488" class="gm-l vwap"/>
+      <polyline points="86,331.488 104,300.67400000000004 112,300.67400000000004" class="gm-guia"/>
+      <text x="114" y="305.67400000000004" class="gm-t vwap">VWAP sem.</text>
+      <text x="212" y="305.67400000000004" class="gm-n vwap">659.17</text>
+      <text x="392" y="305.67400000000004" class="gm-d" text-anchor="end">+1.18%</text>
+      
+      <line x1="18" x2="80" y1="339.238" y2="339.238" class="gm-l muro"/>
+      <polyline points="86,339.238 104,330.682 112,330.682" class="gm-guia"/>
+      <text x="114" y="335.682" class="gm-t muro">Muro</text>
+      <text x="212" y="335.682" class="gm-n muro">657.20</text>
+      <text x="392" y="335.682" class="gm-d" text-anchor="end">+0.88%</text>
+      
+      <line x1="18" x2="80" y1="344.26" y2="344.26" class="gm-l vwap"/>
+      <polyline points="86,344.26 104,360.69000000000005 112,360.69000000000005" class="gm-guia"/>
+      <text x="114" y="365.69000000000005" class="gm-t vwap">VWAP −1σ</text>
+      <text x="212" y="365.69000000000005" class="gm-n vwap">655.92</text>
+      <text x="392" y="365.69000000000005" class="gm-d" text-anchor="end">+0.68%</text>
+      
+      <line x1="14" x2="84" y1="361.55800000000005" y2="361.55800000000005" class="gm-l px"/>
+      <polyline points="86,361.55800000000005 104,390.698 112,390.698" class="gm-guia"/>
+      <text x="114" y="395.698" class="gm-t px">Precio</text>
+      <text x="212" y="395.698" class="gm-n px">651.50</text>
+      <text x="392" y="395.698" class="gm-d" text-anchor="end">ahora</text>
+      
+      <line x1="18" x2="80" y1="365.278" y2="365.278" class="gm-l vp"/>
+      <polyline points="86,365.278 104,420.70599999999996 112,420.70599999999996" class="gm-guia"/>
+      <text x="114" y="425.70599999999996" class="gm-t vp">VAL</text>
+      <text x="212" y="425.70599999999996" class="gm-n vp">650.56</text>
+      <text x="392" y="425.70599999999996" class="gm-d" text-anchor="end">-0.14%</text>
+      
+      <line x1="18" x2="80" y1="409.48400000000004" y2="409.48400000000004" class="gm-l muro"/>
+      <polyline points="86,409.48400000000004 104,450.714 112,450.714" class="gm-guia"/>
+      <text x="114" y="455.714" class="gm-t muro">Muro</text>
+      <text x="212" y="455.714" class="gm-n muro">639.28</text>
+      <text x="392" y="455.714" class="gm-d" text-anchor="end">-1.88%</text>
+      
+      <line x1="18" x2="80" y1="447.8" y2="447.8" class="gm-l muro"/>
+      <polyline points="86,447.8 104,480.72200000000004 112,480.72200000000004" class="gm-guia"/>
+      <text x="114" y="485.72200000000004" class="gm-t muro">Muro</text>
+      <text x="212" y="485.72200000000004" class="gm-n muro">629.51</text>
+      <text x="392" y="485.72200000000004" class="gm-d" text-anchor="end">-3.37%</text>
+      
+      <line x1="18" x2="80" y1="457.34800000000007" y2="457.34800000000007" class="gm-l liq"/>
+      <polyline points="86,457.34800000000007 104,510.7300000000001 112,510.7300000000001" class="gm-guia"/>
+      <text x="114" y="515.73" class="gm-t liq">Liquid.</text>
+      <text x="212" y="515.73" class="gm-n liq">627.07</text>
+      <text x="392" y="515.73" class="gm-d" text-anchor="end">-3.75%</text>
+      
+      <line x1="18" x2="80" y1="534.042" y2="534.042" class="gm-l liq"/>
+      <polyline points="86,534.042 104,540.676 112,540.676" class="gm-guia"/>
+      <text x="114" y="545.676" class="gm-t liq">Liquid.</text>
+      <text x="212" y="545.676" class="gm-n liq">607.52</text>
+      <text x="392" y="545.676" class="gm-d" text-anchor="end">-6.75%</text>
+      
+      <line x1="14" x2="84" y1="534.91" y2="534.91" class="gm-l inf"/>
+      <polyline points="86,534.91 104,570.684 112,570.684" class="gm-guia"/>
+      <text x="114" y="575.684" class="gm-t inf">Inferior</text>
+      <text x="212" y="575.684" class="gm-n inf">607.30</text>
+      <text x="392" y="575.684" class="gm-d" text-anchor="end">-6.78%</text>
+      
+      <line x1="18" x2="80" y1="588.602" y2="588.602" class="gm-l sem"/>
+      <polyline points="86,588.602 104,600.692 112,600.692" class="gm-guia"/>
+      <text x="114" y="605.692" class="gm-t sem">Mín. sem.</text>
+      <text x="212" y="605.692" class="gm-n sem">593.60</text>
+      <text x="392" y="605.692" class="gm-d" text-anchor="end">-8.89%</text>
+      
+      <line x1="14" x2="84" y1="597.22" y2="597.22" class="gm-l sl"/>
+      <polyline points="86,597.22 104,630.7 112,630.7" class="gm-guia"/>
+      <text x="114" y="635.7" class="gm-t sl">Stop inf.</text>
+      <text x="212" y="635.7" class="gm-n sl">591.40</text>
+      <text x="392" y="635.7" class="gm-d" text-anchor="end">-9.22%</text>
+      
+      <circle cx="46" cy="361.55800000000005" r="7" class="gm-punto"/>
+    </svg>
+    <p class="g-ley"><i style="background:var(--acento)"></i>rango (30 grids, 0.55% entre niveles)<i style="background:var(--violeta)"></i>perfil de volumen<i style="background:var(--link)"></i>muro<i style="background:var(--naranja)"></i>liquidaciones<i style="background:var(--cian)"></i>VWAP<i style="background:var(--tenue)"></i>semana anterior<i style="background:var(--cono)"></i>cono 24 h | 72 h (1σ fuerte, 2σ claro)</p>
+  </div>
+  
+  <div class="g-extra">
+    <p>🧪 <b>Backtest 30 días</b> (62 pruebas de 72 h, mismo grid en %): ganó en <b class="baja">41.9%</b> · neta promedio <b>-2.13%</b> (mediana -4.76%) · peor -7.70% · mejor +5.09% · tocó el stop 53.2% · ~30.5 ventas por día · <b>Con 20 grids habría rendido más</b> (-1.84%)</p>
+    <p>💀 <b>Liquidación aprox.</b> con 1x: <b class="baja">3.1394</b> (-99.5%) · peor caso: todo el rango lleno en contra (muy lejos: no entra en el gráfico).</p>
+    
+    <p>📐 <b>Cono</b> (volatilidad histórica): 24 h ≈68% 616.82 – 688.13 · ≈95% 583.99 – 726.82 · 72 h ≈68% 592.61 – 716.24 · ≈95% 539.04 – 787.42</p>
+    
+    <p>〰️ <b>VWAP semanal</b> (desde el lunes 21/12): <b>659.17</b> · ±1σ 655.92 – 662.43 · ±2σ 652.67 – 665.68 · el precio está abajo (-1.16%)</p>
+    <p>📊 <b>Perfil de volumen</b> (20 días): POC <b>719.72</b> · zona de valor 650.56 – 878.40</p>
+    <p class="g-cap">💵 Con <b data-cap-txt>$1,000</b>: por orden <b data-cap-mul="0.03333333333333333">—</b> (con 1x) · si toca el stop perdés <b class="baja" data-cap-pct="3.9" data-signo="-">—</b> · ganancia esperada por día según backtest <b data-cap-pct="-0.71">—</b>. Binance pide un mínimo por orden (≈5 USDT en spot; en futuros de 5 a 100 USDT según la moneda).</p>
+  </div>
+  
+  <p class="c-vigilar">🚪 Cerrar si: Cierra una vela de 4 h fuera del rango, o el funding supera ±0,05 %</p>
+  </div>
+      <div class="g-col"><h4 class="g-col-t">🗓️ Grid semanal <small>7 días</small></h4>
+  <span class="g-ver NO_ABRIR">❌ No abrir esta semana</span>
+  <p class="g-aviso">🔧 Ajustado automáticamente: veredicto bajado: en el backtest ganó solo el 29.6 % de las veces.</p>
+  <table class="g-par">
+    <tr><th>Tipo</th><td>Futures Neutral</td></tr>
+    <tr><th>Rango inferior</th><td>607.30<button class="g-cop" type="button" data-copiar="607.3" aria-label="Copiar 607.3">📋</button></td></tr>
+    <tr><th>Rango superior</th><td>716.70<button class="g-cop" type="button" data-copiar="716.7" aria-label="Copiar 716.7">📋</button></td></tr>
+    <tr><th>Grids</th><td>30<button class="g-cop" type="button" data-copiar="30" aria-label="Copiar grids">📋</button></td></tr>
+    <tr><th>Modo</th><td>geométrico</td></tr>
+    <tr><th>Stop inferior</th><td>568.00<button class="g-cop" type="button" data-copiar="568.0" aria-label="Copiar 568.0">📋</button></td></tr>
+    <tr><th>Stop superior</th><td>756.00<button class="g-cop" type="button" data-copiar="756.0" aria-label="Copiar 756.0">📋</button></td></tr>
+    <tr><th>Apalancamiento máx.</th><td>1x</td></tr>
+    <tr><th>Duración</th><td>7 días</td></tr>
+  </table>
+  <p class="t-dato">Ganancia neta por grid: <b>0.45%</b> · Distancia al SL: <b>-12.8%</b> · Pérdida máx. si toca el stop: <b>−6.4%</b> del capital (estimada, sin contar deslizamiento)</p>
+  <p class="t-dato">🎲 Probabilidad en 168 h (estimada con volatilidad histórica, no es de mercado: Deribit no tiene opciones de esta moneda): tocar el rango inferior <b>63%</b> · superior <b>51%</b> · stop inferior <b>34%</b> · stop superior <b>30%</b> · quedarse en el rango: al menos <b>&lt;1%</b></p>
+  
+  
+  
+  <div class="g-mapa">
+    <svg viewBox="0 0 400 660" role="img" aria-label="Mapa del grid: stop 568.00, rango 607.30 a 716.70, precio 651.50">
+      
+      <rect x="3" y="145.736" width="6" height="406.03799999999995" rx="2" class="gm-cono2"/>
+      <rect x="3" y="255.72400000000002" width="6" height="202.73999999999998" rx="2" class="gm-cono1"/>
+      
+      <rect x="11" y="20.0" width="6" height="620.0" rx="2" class="gm-cono2"/>
+      <rect x="11" y="175.806" width="6" height="351.478" rx="2" class="gm-cono1"/>
+      
+      <rect x="20" y="20" width="52" height="620" rx="6" class="gm-pista"/>
+      <rect x="20" y="174.50400000000002" width="52" height="310.99199999999996" class="gm-rango"/>
+      <rect x="20" y="501.306" width="5.5" height="22.5322" class="gm-vp"/><rect x="20" y="478.18000000000006" width="10.0" height="22.5322" class="gm-vp"/><rect x="20" y="455.05400000000003" width="17.1" height="22.5322" class="gm-vp"/><rect x="20" y="431.928" width="27.4" height="22.5322" class="gm-vp"/><rect x="20" y="408.802" width="28.8" height="22.5322" class="gm-vp"/><rect x="20" y="385.676" width="17.1" height="22.5322" class="gm-vp"/><rect x="20" y="362.55" width="10.6" height="22.5322" class="gm-vp"/><rect x="20" y="339.362" width="20.2" height="22.5322" class="gm-vp"/><rect x="20" y="316.236" width="29.6" height="22.5322" class="gm-vp"/><rect x="20" y="293.11" width="29.1" height="22.5322" class="gm-vp"/><rect x="20" y="269.98400000000004" width="23.0" height="22.5322" class="gm-vp"/><rect x="20" y="246.85800000000003" width="17.7" height="22.5322" class="gm-vp"/><rect x="20" y="223.732" width="23.2" height="22.5322" class="gm-vp"/><rect x="20" y="200.606" width="31.7" height="22.5322" class="gm-vp"/><rect x="20" y="177.48" width="43.4" height="22.5322" class="gm-vp"/><rect x="20" y="154.292" width="52.0" height="22.5322" class="gm-vp"/><rect x="20" y="131.166" width="42.3" height="22.5322" class="gm-vp"/><rect x="20" y="108.03999999999999" width="33.3" height="22.5322" class="gm-vp"/><rect x="20" y="84.914" width="34.4" height="22.5322" class="gm-vp"/><rect x="20" y="61.788000000000004" width="35.8" height="22.5322" class="gm-vp"/><rect x="20" y="38.662" width="38.4" height="22.5322" class="gm-vp"/><rect x="20" y="15.536000000000001" width="39.3" height="22.5322" class="gm-vp"/>
+      <line x1="24" x2="68" y1="485.496" y2="485.496" class="gm-nivel"/><line x1="24" x2="68" y1="475.94800000000004" y2="475.94800000000004" class="gm-nivel"/><line x1="24" x2="68" y1="466.33799999999997" y2="466.33799999999997" class="gm-nivel"/><line x1="24" x2="68" y1="456.66600000000005" y2="456.66600000000005" class="gm-nivel"/><line x1="24" x2="68" y1="446.932" y2="446.932" class="gm-nivel"/><line x1="24" x2="68" y1="437.19800000000004" y2="437.19800000000004" class="gm-nivel"/><line x1="24" x2="68" y1="427.34000000000003" y2="427.34000000000003" class="gm-nivel"/><line x1="24" x2="68" y1="417.482" y2="417.482" class="gm-nivel"/><line x1="24" x2="68" y1="407.562" y2="407.562" class="gm-nivel"/><line x1="24" x2="68" y1="397.58" y2="397.58" class="gm-nivel"/><line x1="24" x2="68" y1="387.536" y2="387.536" class="gm-nivel"/><line x1="24" x2="68" y1="377.43" y2="377.43" class="gm-nivel"/><line x1="24" x2="68" y1="367.262" y2="367.262" class="gm-nivel"/><line x1="24" x2="68" y1="357.032" y2="357.032" class="gm-nivel"/><line x1="24" x2="68" y1="346.74" y2="346.74" class="gm-nivel"/><line x1="24" x2="68" y1="336.448" y2="336.448" class="gm-nivel"/><line x1="24" x2="68" y1="326.032" y2="326.032" class="gm-nivel"/><line x1="24" x2="68" y1="315.616" y2="315.616" class="gm-nivel"/><line x1="24" x2="68" y1="305.13800000000003" y2="305.13800000000003" class="gm-nivel"/><line x1="24" x2="68" y1="294.536" y2="294.536" class="gm-nivel"/><line x1="24" x2="68" y1="283.934" y2="283.934" class="gm-nivel"/><line x1="24" x2="68" y1="273.27" y2="273.27" class="gm-nivel"/><line x1="24" x2="68" y1="262.544" y2="262.544" class="gm-nivel"/><line x1="24" x2="68" y1="251.75600000000003" y2="251.75600000000003" class="gm-nivel"/><line x1="24" x2="68" y1="240.90600000000003" y2="240.90600000000003" class="gm-nivel"/><line x1="24" x2="68" y1="229.994" y2="229.994" class="gm-nivel"/><line x1="24" x2="68" y1="219.02" y2="219.02" class="gm-nivel"/><line x1="24" x2="68" y1="207.984" y2="207.984" class="gm-nivel"/><line x1="24" x2="68" y1="196.88600000000002" y2="196.88600000000002" class="gm-nivel"/><line x1="24" x2="68" y1="185.726" y2="185.726" class="gm-nivel"/><line x1="24" x2="68" y1="174.50400000000002" y2="174.50400000000002" class="gm-nivel"/>
+      
+      <line x1="14" x2="84" y1="62.78" y2="62.78" class="gm-l tp"/>
+      <polyline points="86,62.78 104,60.672 112,60.672" class="gm-guia"/>
+      <text x="114" y="65.672" class="gm-t tp">Stop sup.</text>
+      <text x="212" y="65.672" class="gm-n tp">756.00</text>
+      <text x="392" y="65.672" class="gm-d" text-anchor="end">+16.04%</text>
+      
+      <line x1="18" x2="80" y1="114.426" y2="114.426" class="gm-l liq"/>
+      <polyline points="86,114.426 104,90.68 112,90.68" class="gm-guia"/>
+      <text x="114" y="95.68" class="gm-t liq">Liquid.</text>
+      <text x="212" y="95.68" class="gm-n liq">737.82</text>
+      <text x="392" y="95.68" class="gm-d" text-anchor="end">+13.25%</text>
+      
+      <line x1="18" x2="80" y1="135.692" y2="135.692" class="gm-l sem"/>
+      <polyline points="86,135.692 104,120.68799999999999 112,120.68799999999999" class="gm-guia"/>
+      <text x="114" y="125.68799999999999" class="gm-t sem">Máx. sem.</text>
+      <text x="212" y="125.68799999999999" class="gm-n sem">730.35</text>
+      <text x="392" y="125.68799999999999" class="gm-d" text-anchor="end">+12.10%</text>
+      
+      <line x1="18" x2="80" y1="151.502" y2="151.502" class="gm-l liq"/>
+      <polyline points="86,151.502 104,150.696 112,150.696" class="gm-guia"/>
+      <text x="114" y="155.696" class="gm-t liq">Liquid.</text>
+      <text x="212" y="155.696" class="gm-n liq">724.79</text>
+      <text x="392" y="155.696" class="gm-d" text-anchor="end">+11.25%</text>
+      
+      <line x1="18" x2="80" y1="165.88600000000002" y2="165.88600000000002" class="gm-l vp"/>
+      <polyline points="86,165.88600000000002 104,180.704 112,180.704" class="gm-guia"/>
+      <text x="114" y="185.704" class="gm-t vp">POC</text>
+      <text x="212" y="185.704" class="gm-n vp">719.72</text>
+      <text x="392" y="185.704" class="gm-d" text-anchor="end">+10.47%</text>
+      
+      <line x1="14" x2="84" y1="174.50400000000002" y2="174.50400000000002" class="gm-l sup"/>
+      <polyline points="86,174.50400000000002 104,210.71200000000002 112,210.71200000000002" class="gm-guia"/>
+      <text x="114" y="215.71200000000002" class="gm-t sup">Superior</text>
+      <text x="212" y="215.71200000000002" class="gm-n sup">716.70</text>
+      <text x="392" y="215.71200000000002" class="gm-d" text-anchor="end">+10.01%</text>
+      
+      <line x1="18" x2="80" y1="325.10200000000003" y2="325.10200000000003" class="gm-l muro"/>
+      <polyline points="86,325.10200000000003 104,240.72000000000003 112,240.72000000000003" class="gm-guia"/>
+      <text x="114" y="245.72000000000003" class="gm-t muro">Muro</text>
+      <text x="212" y="245.72000000000003" class="gm-n muro">663.72</text>
+      <text x="392" y="245.72000000000003" class="gm-d" text-anchor="end">+1.88%</text>
+      
+      <line x1="18" x2="80" y1="328.76" y2="328.76" class="gm-l vwap"/>
+      <polyline points="86,328.76 104,270.72799999999995 112,270.72799999999995" class="gm-guia"/>
+      <text x="114" y="275.72799999999995" class="gm-t vwap">VWAP +1σ</text>
+      <text x="212" y="275.72799999999995" class="gm-n vwap">662.43</text>
+      <text x="392" y="275.72799999999995" class="gm-d" text-anchor="end">+1.68%</text>
+      
+      <line x1="18" x2="80" y1="338.06" y2="338.06" class="gm-l vwap"/>
+      <polyline points="86,338.06 104,300.67400000000004 112,300.67400000000004" class="gm-guia"/>
+      <text x="114" y="305.67400000000004" class="gm-t vwap">VWAP sem.</text>
+      <text x="212" y="305.67400000000004" class="gm-n vwap">659.17</text>
+      <text x="392" y="305.67400000000004" class="gm-d" text-anchor="end">+1.18%</text>
+      
+      <line x1="18" x2="80" y1="343.64000000000004" y2="343.64000000000004" class="gm-l muro"/>
+      <polyline points="86,343.64000000000004 104,330.682 112,330.682" class="gm-guia"/>
+      <text x="114" y="335.682" class="gm-t muro">Muro</text>
+      <text x="212" y="335.682" class="gm-n muro">657.20</text>
+      <text x="392" y="335.682" class="gm-d" text-anchor="end">+0.88%</text>
+      
+      <line x1="18" x2="80" y1="347.298" y2="347.298" class="gm-l vwap"/>
+      <polyline points="86,347.298 104,360.69000000000005 112,360.69000000000005" class="gm-guia"/>
+      <text x="114" y="365.69000000000005" class="gm-t vwap">VWAP −1σ</text>
+      <text x="212" y="365.69000000000005" class="gm-n vwap">655.92</text>
+      <text x="392" y="365.69000000000005" class="gm-d" text-anchor="end">+0.68%</text>
+      
+      <line x1="14" x2="84" y1="359.822" y2="359.822" class="gm-l px"/>
+      <polyline points="86,359.822 104,390.698 112,390.698" class="gm-guia"/>
+      <text x="114" y="395.698" class="gm-t px">Precio</text>
+      <text x="212" y="395.698" class="gm-n px">651.50</text>
+      <text x="392" y="395.698" class="gm-d" text-anchor="end">ahora</text>
+      
+      <line x1="18" x2="80" y1="362.55" y2="362.55" class="gm-l vp"/>
+      <polyline points="86,362.55 104,420.70599999999996 112,420.70599999999996" class="gm-guia"/>
+      <text x="114" y="425.70599999999996" class="gm-t vp">VAL</text>
+      <text x="212" y="425.70599999999996" class="gm-n vp">650.56</text>
+      <text x="392" y="425.70599999999996" class="gm-d" text-anchor="end">-0.14%</text>
+      
+      <line x1="18" x2="80" y1="394.60400000000004" y2="394.60400000000004" class="gm-l muro"/>
+      <polyline points="86,394.60400000000004 104,450.714 112,450.714" class="gm-guia"/>
+      <text x="114" y="455.714" class="gm-t muro">Muro</text>
+      <text x="212" y="455.714" class="gm-n muro">639.28</text>
+      <text x="392" y="455.714" class="gm-d" text-anchor="end">-1.88%</text>
+      
+      <line x1="18" x2="80" y1="422.38000000000005" y2="422.38000000000005" class="gm-l muro"/>
+      <polyline points="86,422.38000000000005 104,480.72200000000004 112,480.72200000000004" class="gm-guia"/>
+      <text x="114" y="485.72200000000004" class="gm-t muro">Muro</text>
+      <text x="212" y="485.72200000000004" class="gm-n muro">629.51</text>
+      <text x="392" y="485.72200000000004" class="gm-d" text-anchor="end">-3.37%</text>
+      
+      <line x1="18" x2="80" y1="429.324" y2="429.324" class="gm-l liq"/>
+      <polyline points="86,429.324 104,510.7300000000001 112,510.7300000000001" class="gm-guia"/>
+      <text x="114" y="515.73" class="gm-t liq">Liquid.</text>
+      <text x="212" y="515.73" class="gm-n liq">627.07</text>
+      <text x="392" y="515.73" class="gm-d" text-anchor="end">-3.75%</text>
+      
+      <line x1="18" x2="80" y1="484.87600000000003" y2="484.87600000000003" class="gm-l liq"/>
+      <polyline points="86,484.87600000000003 104,540.676 112,540.676" class="gm-guia"/>
+      <text x="114" y="545.676" class="gm-t liq">Liquid.</text>
+      <text x="212" y="545.676" class="gm-n liq">607.52</text>
+      <text x="392" y="545.676" class="gm-d" text-anchor="end">-6.75%</text>
+      
+      <line x1="14" x2="84" y1="485.496" y2="485.496" class="gm-l inf"/>
+      <polyline points="86,485.496 104,570.684 112,570.684" class="gm-guia"/>
+      <text x="114" y="575.684" class="gm-t inf">Inferior</text>
+      <text x="212" y="575.684" class="gm-n inf">607.30</text>
+      <text x="392" y="575.684" class="gm-d" text-anchor="end">-6.78%</text>
+      
+      <line x1="18" x2="80" y1="524.432" y2="524.432" class="gm-l sem"/>
+      <polyline points="86,524.432 104,600.692 112,600.692" class="gm-guia"/>
+      <text x="114" y="605.692" class="gm-t sem">Mín. sem.</text>
+      <text x="212" y="605.692" class="gm-n sem">593.60</text>
+      <text x="392" y="605.692" class="gm-d" text-anchor="end">-8.89%</text>
+      
+      <line x1="14" x2="84" y1="597.22" y2="597.22" class="gm-l sl"/>
+      <polyline points="86,597.22 104,630.7 112,630.7" class="gm-guia"/>
+      <text x="114" y="635.7" class="gm-t sl">Stop inf.</text>
+      <text x="212" y="635.7" class="gm-n sl">568.00</text>
+      <text x="392" y="635.7" class="gm-d" text-anchor="end">-12.82%</text>
+      
+      <circle cx="46" cy="359.822" r="7" class="gm-punto"/>
+    </svg>
+    <p class="g-ley"><i style="background:var(--acento)"></i>rango (30 grids, 0.55% entre niveles)<i style="background:var(--violeta)"></i>perfil de volumen<i style="background:var(--link)"></i>muro<i style="background:var(--naranja)"></i>liquidaciones<i style="background:var(--cian)"></i>VWAP<i style="background:var(--tenue)"></i>semana anterior<i style="background:var(--cono)"></i>cono 24 h | 72 h (1σ fuerte, 2σ claro)</p>
+  </div>
+  
+  <div class="g-extra">
+    <p>🧪 <b>Backtest 30 días</b> (54 pruebas de 168 h, mismo grid en %): ganó en <b class="baja">29.6%</b> · neta promedio <b>-5.26%</b> (mediana -9.05%) · peor -11.35% · mejor +8.63% · tocó el stop 70.4% · ~19.1 ventas por día · <b>Con 20 grids habría rendido más</b> (-4.86%)</p>
+    <p>💀 <b>Liquidación aprox.</b> con 1x: <b class="baja">3.1394</b> (-99.5%) · peor caso: todo el rango lleno en contra (muy lejos: no entra en el gráfico).</p>
+    
+    <p>📐 <b>Cono</b> (volatilidad histórica): 24 h ≈68% 616.82 – 688.13 · ≈95% 583.99 – 726.82 · 72 h ≈68% 592.61 – 716.24 · ≈95% 539.04 – 787.42</p>
+    
+    <p>〰️ <b>VWAP semanal</b> (desde el lunes 21/12): <b>659.17</b> · ±1σ 655.92 – 662.43 · ±2σ 652.67 – 665.68 · el precio está abajo (-1.16%)</p>
+    <p>📊 <b>Perfil de volumen</b> (20 días): POC <b>719.72</b> · zona de valor 650.56 – 878.40</p>
+    <p class="g-cap">💵 Con <b data-cap-txt>$1,000</b>: por orden <b data-cap-mul="0.03333333333333333">—</b> (con 1x) · si toca el stop perdés <b class="baja" data-cap-pct="6.4" data-signo="-">—</b> · ganancia esperada por día según backtest <b data-cap-pct="-0.75">—</b>. Binance pide un mínimo por orden (≈5 USDT en spot; en futuros de 5 a 100 USDT según la moneda).</p>
+  </div>
+  
+  <p class="c-vigilar">🚪 Cerrar si: Cierra una vela diaria fuera del rango, o el funding supera ±0,05 %</p>
+  </div>
+    </div>
+
+    
+    <p class="t-dato">Liquidez arriba (estimado): muros $657.20 / $663.72 / $655.57 · liquidaciones $724.79 / $737.82 / $780.17</p>
+    <p class="t-dato">Liquidez abajo (estimado): muros $629.51 / $639.28 / $647.43 · liquidaciones $607.52 / $627.07 / $636.84</p>
+    <p class="t-dato">El libro de Binance cubre −8.0% / +8.0%. <a href="https://www.coinglass.com/pro/futures/LiquidationHeatMap" target="_blank" rel="noopener">Verificar en CoinGlass ↗</a></p>
+    <p class="t-dato">Régimen: lateral · ADX 4h 17.1 · ATR 1d $78.55 (12.1%) · Funding +0.0100% · Long/short sin dato</p>
+    <p class="t-dato">Fuentes: velas Binance spot · semana Binance spot · derivados Hyperliquid · libro Binance spot + Hyperliquid · sin volatilidad implícita</p>
+    <p class="g-aviso">ℹ️ Algunos datos de ZEC salen de Hyperliquid (marcado arriba): Binance futuros no responde desde la nube; el grid se abre igual en Binance (precios casi iguales). Sin historia de OI ni ratios long/short.</p>
+    
+    <div class="g-panel" data-g="diario">
+      <p><b>Por qué (grid diario):</b> Régimen lateral (ADX 4h 17), pero las bandas están muy comprimidas frente a su mediana (7 % contra 17 %) y eso suele anteceder a un movimiento fuerte. La probabilidad de tocar el SL es 30,7 %, con volatilidad histórica, así que le doy menos peso. Bajo a 1x por la volatilidad de la moneda.</p>
+      <p><b>Riesgos (grid diario):</b></p><ul class="ruido"><li>Compresión de volatilidad: posible expansión brusca</li><li>Diario bajista (precio bajo EMA20 y EMA50)</li><li>Probabilidad alta (45,8 %) de tocar el borde inferior</li></ul>
+    </div><div class="g-panel" data-g="semanal">
+      <p><b>Por qué (grid semanal):</b> La semana pasada fue lateral y el precio sigue dentro del rango. A 7 días el SL tiene 34,3 % de chance (volatilidad histórica), justo bajo el límite. Las probabilidades de tocar cada borde son altas: 62,7 % abajo y 51 % arriba.</p>
+      <p><b>Riesgos (grid semanal):</b></p><ul class="ruido"><li>SL cerca del límite de probabilidad</li><li>Rango muy probable de tocar en ambos bordes</li></ul>
+    </div>
+  
+  </article>
+  
+  
+  <article class="c-activo">
+  
+    
+    
+    <div class="c-cab">
+      <h3>NEAR Protocol <small>NEAR · sector IA · máx. 2x</small></h3>
+      <div class="c-precio">$2.297 <span class="baja">-3.73%</span></div>
+    </div>
+    <span class="g-ver CON_CUIDADO">⚠️ Abrir con cuidado</span>
+    
+    
+
+    <div class="g-bloque">
+      <h4>📅 Semana anterior <small>Lun 14 – Dom 20 dic</small></h4>
+      <p class="t-dato">Mín. <b>$2.119</b> · Máx. <b>$2.566</b> · Apertura $2.508 · Cierre $2.321</p>
+      <p class="t-dato">Rango <b>21.1%</b> · Subida máx. <b class="sube">+2.3%</b> · Caída máx. <b class="baja">-15.5%</b> · Cambio <b class="baja">-7.5%</b> · semana lateral</p>
+      <p class="t-dato">Hoy: <b>40%</b> dentro del rango (0 % = mínimo, 100 % = máximo)</p>
+      <p class="t-dato">Promedio 8 semanas: rango 28.3% · subida +7.3% · caída -16.2% → <b>↓ más tranquila</b> que lo normal · Velas: Binance spot</p>
+    </div>
+
+    <div class="g-bloque">
+      <h4>🔮 Próxima semana</h4>
+      <p>Rango probable: <b>$1.8778 – $2.4618</b> (±12.7%) · Sesgo <b class="baja">bajista</b> · ≈ 68% de probabilidad</p>
+      <p class="t-dato">Histórica (mediana 8 sem.): $1.903 – $2.4742 (±12.4%)
+        · Vol. realizada 30 d: $1.9986 – $2.5954 (±13.0%)
+        · Implícita (DVOL): <b>sin volatilidad implícita</b> (Deribit no tiene DVOL de NEAR)</p>
+      <p class="t-dato">Sesgo calculado: ADX diario 30, EMA20 &lt; EMA50, precio bajo la EMA20.</p>
+      <p class="t-dato">🧱 Borde superior cerca de: muro del libro ($2.409), liquidaciones ($2.4865) → puede actuar como resistencia.</p>
+      <p><b>Claude:</b> ADX diario 30, EMA20 bajo la EMA50 y precio bajo la EMA20. El techo coincide con el muro de 2,409 y liquidaciones en 2,487. Es una estimación estadística, no una predicción.</p>
+      
+      
+      <div class="g-barra g-sem" role="img" aria-label="Semana anterior 2.119 a 2.566, proyección 1.8778074294456781 a 2.4618075751679074, precio 2.297">
+        <div class="pista"></div>
+        <div class="rango ant" style="left:36.6%;width:57.99999999999999%"></div>
+        <div class="rango proy" style="left:5.4%;width:75.69999999999999%"></div>
+        <div class="zona muro" style="left:61.6%" title="2.3114"></div><div class="zona muro" style="left:65.3%" title="2.3401"></div><div class="zona muro" style="left:74.3%" title="2.409"></div><div class="zona muro" style="left:57.9%" title="2.2826"></div><div class="zona muro" style="left:49.7%" title="2.2195"></div><div class="zona muro" style="left:56.4%" title="2.2712"></div>
+        <div class="punto" style="left:59.7%"></div><span class="e ar px" style="left:59.7%">Precio 2.297</span>
+        <span class="e ab" style="left:36.6%">Mín. 2.119</span><span class="e ab" style="left:86%">Máx. 2.566</span>
+      </div>
+      <p class="g-ley"><i style="background:var(--tenue)"></i>semana anterior<i style="background:var(--link)"></i>proyección<i style="background:var(--fuerte);border-radius:50%"></i>precio<i style="background:var(--naranja)"></i>muro del libro</p>
+      
+    </div>
+
+
+    <div class="g-dos">
+      <div class="g-col"><h4 class="g-col-t">📅 Grid diario <small>72 h</small></h4>
+  
+  
+  <table class="g-par">
+    <tr><th>Tipo</th><td>Futures Neutral</td></tr>
+    <tr><th>Rango inferior</th><td>2.164<button class="g-cop" type="button" data-copiar="2.164" aria-label="Copiar 2.164">📋</button></td></tr>
+    <tr><th>Rango superior</th><td>2.521<button class="g-cop" type="button" data-copiar="2.521" aria-label="Copiar 2.521">📋</button></td></tr>
+    <tr><th>Grids</th><td>31<button class="g-cop" type="button" data-copiar="31" aria-label="Copiar grids">📋</button></td></tr>
+    <tr><th>Modo</th><td>geométrico</td></tr>
+    <tr><th>Stop inferior</th><td>2.112<button class="g-cop" type="button" data-copiar="2.112" aria-label="Copiar 2.112">📋</button></td></tr>
+    <tr><th>Stop superior</th><td>2.556<button class="g-cop" type="button" data-copiar="2.556" aria-label="Copiar 2.556">📋</button></td></tr>
+    <tr><th>Apalancamiento máx.</th><td>1x</td></tr>
+    <tr><th>Duración</th><td>72 h</td></tr>
+  </table>
+  <p class="t-dato">Ganancia neta por grid: <b>0.39%</b> · Distancia al SL: <b>-8.1%</b> · Pérdida máx. si toca el stop: <b>−3.7%</b> del capital (estimada, sin contar deslizamiento)</p>
+  <p class="t-dato">🎲 Probabilidad en 72 h (estimada con volatilidad histórica, no es de mercado: Deribit no tiene opciones de esta moneda): tocar el rango inferior <b>45%</b> · superior <b>24%</b> · stop inferior <b>29%</b> · stop superior <b>17%</b> · quedarse en el rango: al menos <b>32%</b></p>
+  <p class="t-dato">Movimiento esperado 24 h: ±4.5% · 72 h: ±7.9%</p>
+  
+  
+  <div class="g-mapa">
+    <svg viewBox="0 0 400 598" role="img" aria-label="Mapa del grid: stop 2.112, rango 2.164 a 2.521, precio 2.297">
+      
+      <rect x="3" y="102.5282" width="6" height="452.5938000000001" rx="2" class="gm-cono2"/>
+      <rect x="3" y="223.5026" width="6" height="226.04580000000004" rx="2" class="gm-cono1"/>
+      
+      <rect x="11" y="20.0" width="6" height="558.0" rx="2" class="gm-cono2"/>
+      <rect x="11" y="135.506" width="6" height="391.7718" rx="2" class="gm-cono1"/>
+      
+      <rect x="20" y="20" width="52" height="558" rx="6" class="gm-pista"/>
+      <rect x="20" y="96.3902" width="52" height="386.8056" class="gm-rango"/>
+      <rect x="20" y="499.4336" width="2.3" height="31.9035" class="gm-vp"/><rect x="20" y="466.90220000000005" width="5.8" height="31.9035" class="gm-vp"/><rect x="20" y="434.4266" width="8.5" height="31.9035" class="gm-vp"/><rect x="20" y="401.951" width="13.5" height="31.9035" class="gm-vp"/><rect x="20" y="369.4196" width="20.7" height="31.9035" class="gm-vp"/><rect x="20" y="336.94399999999996" width="39.2" height="31.9035" class="gm-vp"/><rect x="20" y="304.4126" width="37.3" height="31.9035" class="gm-vp"/><rect x="20" y="271.937" width="31.2" height="31.9035" class="gm-vp"/><rect x="20" y="239.4056" width="21.0" height="31.9035" class="gm-vp"/><rect x="20" y="206.93" width="12.3" height="31.9035" class="gm-vp"/><rect x="20" y="174.39860000000002" width="12.5" height="31.9035" class="gm-vp"/><rect x="20" y="141.923" width="7.3" height="31.9035" class="gm-vp"/><rect x="20" y="109.3916" width="18.5" height="31.9035" class="gm-vp"/><rect x="20" y="76.916" width="22.7" height="31.9035" class="gm-vp"/><rect x="20" y="44.384600000000006" width="19.8" height="31.9035" class="gm-vp"/><rect x="20" y="11.909" width="14.4" height="31.9035" class="gm-vp"/>
+      <line x1="24" x2="68" y1="483.1958" y2="483.1958" class="gm-nivel"/><line x1="24" x2="68" y1="471.58940000000007" y2="471.58940000000007" class="gm-nivel"/><line x1="24" x2="68" y1="459.98299999999995" y2="459.98299999999995" class="gm-nivel"/><line x1="24" x2="68" y1="448.265" y2="448.265" class="gm-nivel"/><line x1="24" x2="68" y1="436.547" y2="436.547" class="gm-nivel"/><line x1="24" x2="68" y1="424.7174" y2="424.7174" class="gm-nivel"/><line x1="24" x2="68" y1="412.83200000000005" y2="412.83200000000005" class="gm-nivel"/><line x1="24" x2="68" y1="400.9466" y2="400.9466" class="gm-nivel"/><line x1="24" x2="68" y1="388.94960000000003" y2="388.94960000000003" class="gm-nivel"/><line x1="24" x2="68" y1="376.8968" y2="376.8968" class="gm-nivel"/><line x1="24" x2="68" y1="364.7882" y2="364.7882" class="gm-nivel"/><line x1="24" x2="68" y1="352.6238" y2="352.6238" class="gm-nivel"/><line x1="24" x2="68" y1="340.40360000000004" y2="340.40360000000004" class="gm-nivel"/><line x1="24" x2="68" y1="328.1276" y2="328.1276" class="gm-nivel"/><line x1="24" x2="68" y1="315.7958" y2="315.7958" class="gm-nivel"/><line x1="24" x2="68" y1="303.4082" y2="303.4082" class="gm-nivel"/><line x1="24" x2="68" y1="290.909" y2="290.909" class="gm-nivel"/><line x1="24" x2="68" y1="278.4098" y2="278.4098" class="gm-nivel"/><line x1="24" x2="68" y1="265.799" y2="265.799" class="gm-nivel"/><line x1="24" x2="68" y1="253.1882" y2="253.1882" class="gm-nivel"/><line x1="24" x2="68" y1="240.4658" y2="240.4658" class="gm-nivel"/><line x1="24" x2="68" y1="227.6876" y2="227.6876" class="gm-nivel"/><line x1="24" x2="68" y1="214.8536" y2="214.8536" class="gm-nivel"/><line x1="24" x2="68" y1="201.9638" y2="201.9638" class="gm-nivel"/><line x1="24" x2="68" y1="188.9624" y2="188.9624" class="gm-nivel"/><line x1="24" x2="68" y1="175.96099999999998" y2="175.96099999999998" class="gm-nivel"/><line x1="24" x2="68" y1="162.848" y2="162.848" class="gm-nivel"/><line x1="24" x2="68" y1="149.67919999999998" y2="149.67919999999998" class="gm-nivel"/><line x1="24" x2="68" y1="136.45460000000003" y2="136.45460000000003" class="gm-nivel"/><line x1="24" x2="68" y1="123.1742" y2="123.1742" class="gm-nivel"/><line x1="24" x2="68" y1="109.83800000000001" y2="109.83800000000001" class="gm-nivel"/><line x1="24" x2="68" y1="96.3902" y2="96.3902" class="gm-nivel"/>
+      
+      <line x1="18" x2="80" y1="47.621" y2="47.621" class="gm-l sem"/>
+      <polyline points="86,47.621 104,47.621 112,47.621" class="gm-guia"/>
+      <text x="114" y="52.621" class="gm-t sem">Máx. sem.</text>
+      <text x="212" y="52.621" class="gm-n sem">2.566</text>
+      <text x="392" y="52.621" class="gm-d" text-anchor="end">+11.71%</text>
+      
+      <line x1="14" x2="84" y1="58.502" y2="58.502" class="gm-l tp"/>
+      <polyline points="86,58.502 104,77.6414 112,77.6414" class="gm-guia"/>
+      <text x="114" y="82.6414" class="gm-t tp">Stop sup.</text>
+      <text x="212" y="82.6414" class="gm-n tp">2.556</text>
+      <text x="392" y="82.6414" class="gm-d" text-anchor="end">+11.28%</text>
+      
+      <line x1="14" x2="84" y1="96.3902" y2="96.3902" class="gm-l sup"/>
+      <polyline points="86,96.3902 104,107.606 112,107.606" class="gm-guia"/>
+      <text x="114" y="112.606" class="gm-t sup">Superior</text>
+      <text x="212" y="112.606" class="gm-n sup">2.521</text>
+      <text x="392" y="112.606" class="gm-d" text-anchor="end">+9.75%</text>
+      
+      <line x1="18" x2="80" y1="133.77620000000002" y2="133.77620000000002" class="gm-l liq"/>
+      <polyline points="86,133.77620000000002 104,137.6264 112,137.6264" class="gm-guia"/>
+      <text x="114" y="142.6264" class="gm-t liq">Liquid.</text>
+      <text x="212" y="142.6264" class="gm-n liq">2.4865</text>
+      <text x="392" y="142.6264" class="gm-d" text-anchor="end">+8.25%</text>
+      
+      <line x1="18" x2="80" y1="283.097" y2="283.097" class="gm-l liq"/>
+      <polyline points="86,283.097 104,179.6438 112,179.6438" class="gm-guia"/>
+      <text x="114" y="184.6438" class="gm-t liq">Liquid.</text>
+      <text x="212" y="184.6438" class="gm-n liq">2.3487</text>
+      <text x="392" y="184.6438" class="gm-d" text-anchor="end">+2.25%</text>
+      
+      <line x1="18" x2="80" y1="292.4156" y2="292.4156" class="gm-l muro"/>
+      <polyline points="86,292.4156 104,209.6084 112,209.6084" class="gm-guia"/>
+      <text x="114" y="214.6084" class="gm-t muro">Muro</text>
+      <text x="212" y="214.6084" class="gm-n muro">2.3401</text>
+      <text x="392" y="214.6084" class="gm-d" text-anchor="end">+1.88%</text>
+      
+      <line x1="18" x2="80" y1="320.6504" y2="320.6504" class="gm-l vwap"/>
+      <polyline points="86,320.6504 104,239.6288 112,239.6288" class="gm-guia"/>
+      <text x="114" y="244.6288" class="gm-t vwap">VWAP +1σ</text>
+      <text x="212" y="244.6288" class="gm-n vwap">2.314</text>
+      <text x="392" y="244.6288" class="gm-d" text-anchor="end">+0.74%</text>
+      
+      <line x1="18" x2="80" y1="323.552" y2="323.552" class="gm-l muro"/>
+      <polyline points="86,323.552 104,269.6492 112,269.6492" class="gm-guia"/>
+      <text x="114" y="274.6492" class="gm-t muro">Muro</text>
+      <text x="212" y="274.6492" class="gm-n muro">2.3114</text>
+      <text x="392" y="274.6492" class="gm-d" text-anchor="end">+0.63%</text>
+      
+      <line x1="18" x2="80" y1="335.82800000000003" y2="335.82800000000003" class="gm-l vwap"/>
+      <polyline points="86,335.82800000000003 104,299.6138 112,299.6138" class="gm-guia"/>
+      <text x="114" y="304.6138" class="gm-t vwap">VWAP sem.</text>
+      <text x="212" y="304.6138" class="gm-n vwap">2.3</text>
+      <text x="392" y="304.6138" class="gm-d" text-anchor="end">+0.13%</text>
+      
+      <line x1="14" x2="84" y1="339.0644" y2="339.0644" class="gm-l px"/>
+      <polyline points="86,339.0644 104,329.6342 112,329.6342" class="gm-guia"/>
+      <text x="114" y="334.6342" class="gm-t px">Precio</text>
+      <text x="212" y="334.6342" class="gm-n px">2.297</text>
+      <text x="392" y="334.6342" class="gm-d" text-anchor="end">ahora</text>
+      
+      <line x1="18" x2="80" y1="350.94980000000004" y2="350.94980000000004" class="gm-l vwap"/>
+      <polyline points="86,350.94980000000004 104,359.6546 112,359.6546" class="gm-guia"/>
+      <text x="114" y="364.6546" class="gm-t vwap">VWAP −1σ</text>
+      <text x="212" y="364.6546" class="gm-n vwap">2.286</text>
+      <text x="392" y="364.6546" class="gm-d" text-anchor="end">-0.48%</text>
+      
+      <line x1="18" x2="80" y1="354.6326" y2="354.6326" class="gm-l muro"/>
+      <polyline points="86,354.6326 104,389.6192 112,389.6192" class="gm-guia"/>
+      <text x="114" y="394.6192" class="gm-t muro">Muro</text>
+      <text x="212" y="394.6192" class="gm-n muro">2.2826</text>
+      <text x="392" y="394.6192" class="gm-d" text-anchor="end">-0.62%</text>
+      
+      <line x1="18" x2="80" y1="419.97440000000006" y2="419.97440000000006" class="gm-l liq"/>
+      <polyline points="86,419.97440000000006 104,419.63960000000003 112,419.63960000000003" class="gm-guia"/>
+      <text x="114" y="424.63960000000003" class="gm-t liq">Liquid.</text>
+      <text x="212" y="424.63960000000003" class="gm-n liq">2.2223</text>
+      <text x="392" y="424.63960000000003" class="gm-d" text-anchor="end">-3.25%</text>
+      
+      <line x1="18" x2="80" y1="423.0992" y2="423.0992" class="gm-l muro"/>
+      <polyline points="86,423.0992 104,449.6042 112,449.6042" class="gm-guia"/>
+      <text x="114" y="454.6042" class="gm-t muro">Muro</text>
+      <text x="212" y="454.6042" class="gm-n muro">2.2195</text>
+      <text x="392" y="454.6042" class="gm-d" text-anchor="end">-3.37%</text>
+      
+      <line x1="18" x2="80" y1="469.748" y2="469.748" class="gm-l liq"/>
+      <polyline points="86,469.748 104,479.62460000000004 112,479.62460000000004" class="gm-guia"/>
+      <text x="114" y="484.62460000000004" class="gm-t liq">Liquid.</text>
+      <text x="212" y="484.62460000000004" class="gm-n liq">2.1764</text>
+      <text x="392" y="484.62460000000004" class="gm-d" text-anchor="end">-5.25%</text>
+      
+      <line x1="14" x2="84" y1="483.1958" y2="483.1958" class="gm-l inf"/>
+      <polyline points="86,483.1958 104,509.645 112,509.645" class="gm-guia"/>
+      <text x="114" y="514.645" class="gm-t inf">Inferior</text>
+      <text x="212" y="514.645" class="gm-n inf">2.164</text>
+      <text x="392" y="514.645" class="gm-d" text-anchor="end">-5.79%</text>
+      
+      <line x1="18" x2="80" y1="531.9092" y2="531.9092" class="gm-l sem"/>
+      <polyline points="86,531.9092 104,539.6096 112,539.6096" class="gm-guia"/>
+      <text x="114" y="544.6096" class="gm-t sem">Mín. sem.</text>
+      <text x="212" y="544.6096" class="gm-n sem">2.119</text>
+      <text x="392" y="544.6096" class="gm-d" text-anchor="end">-7.75%</text>
+      
+      <line x1="14" x2="84" y1="539.4979999999999" y2="539.4979999999999" class="gm-l sl"/>
+      <polyline points="86,539.4979999999999 104,569.63 112,569.63" class="gm-guia"/>
+      <text x="114" y="574.63" class="gm-t sl">Stop inf.</text>
+      <text x="212" y="574.63" class="gm-n sl">2.112</text>
+      <text x="392" y="574.63" class="gm-d" text-anchor="end">-8.05%</text>
+      
+      <circle cx="46" cy="339.0644" r="7" class="gm-punto"/>
+    </svg>
+    <p class="g-ley"><i style="background:var(--acento)"></i>rango (31 grids, 0.49% entre niveles)<i style="background:var(--violeta)"></i>perfil de volumen<i style="background:var(--link)"></i>muro<i style="background:var(--naranja)"></i>liquidaciones<i style="background:var(--cian)"></i>VWAP<i style="background:var(--tenue)"></i>semana anterior<i style="background:var(--cono)"></i>cono 24 h | 72 h (1σ fuerte, 2σ claro)</p>
+  </div>
+  
+  <div class="g-extra">
+    <p>🧪 <b>Backtest 30 días</b> (62 pruebas de 72 h, mismo grid en %): ganó en <b class="baja">37.1%</b> · neta promedio <b>-1.97%</b> (mediana -4.80%) · peor -6.79% · mejor +4.89% · tocó el stop 50.0% · ~28.9 ventas por día · <b>Con 21 grids habría rendido más</b> (-1.76%)</p>
+    <p>💀 <b>Liquidación aprox.</b> con 1x: <b class="baja">0.011146</b> (-99.5%) · peor caso: todo el rango lleno en contra (muy lejos: no entra en el gráfico).</p>
+    
+    <p>📐 <b>Cono</b> (volatilidad histórica): 24 h ≈68% 2.195 – 2.4037 · ≈95% 2.0976 – 2.5153 · 72 h ≈68% 2.1233 – 2.4849 · ≈95% 1.9627 – 2.6882</p>
+    
+    <p>〰️ <b>VWAP semanal</b> (desde el lunes 21/12): <b>2.3</b> · ±1σ 2.286 – 2.314 · ±2σ 2.272 – 2.328 · el precio está abajo (-0.13%)</p>
+    <p>📊 <b>Perfil de volumen</b> (20 días): POC <b>2.794</b> · zona de valor 2.659 – 3.499</p>
+    <p class="g-cap">💵 Con <b data-cap-txt>$1,000</b>: por orden <b data-cap-mul="0.03225806451612903">—</b> (con 1x) · si toca el stop perdés <b class="baja" data-cap-pct="3.7" data-signo="-">—</b> · ganancia esperada por día según backtest <b data-cap-pct="-0.66">—</b>. Binance pide un mínimo por orden (≈5 USDT en spot; en futuros de 5 a 100 USDT según la moneda).</p>
+  </div>
+  
+  <p class="c-vigilar">🚪 Cerrar si: Cierra una vela de 4 h fuera del rango, o el funding supera ±0,05 %</p>
+  </div>
+      <div class="g-col"><h4 class="g-col-t">🗓️ Grid semanal <small>7 días</small></h4>
+  <span class="g-ver CON_CUIDADO">⚠️ Abrir con cuidado</span>
+  
+  <table class="g-par">
+    <tr><th>Tipo</th><td>Futures Neutral</td></tr>
+    <tr><th>Rango inferior</th><td>2.164<button class="g-cop" type="button" data-copiar="2.164" aria-label="Copiar 2.164">📋</button></td></tr>
+    <tr><th>Rango superior</th><td>2.461<button class="g-cop" type="button" data-copiar="2.461" aria-label="Copiar 2.461">📋</button></td></tr>
+    <tr><th>Grids</th><td>26<button class="g-cop" type="button" data-copiar="26" aria-label="Copiar grids">📋</button></td></tr>
+    <tr><th>Modo</th><td>geométrico</td></tr>
+    <tr><th>Stop inferior</th><td>2.04<button class="g-cop" type="button" data-copiar="2.04" aria-label="Copiar 2.04">📋</button></td></tr>
+    <tr><th>Stop superior</th><td>2.584<button class="g-cop" type="button" data-copiar="2.584" aria-label="Copiar 2.584">📋</button></td></tr>
+    <tr><th>Apalancamiento máx.</th><td>1x</td></tr>
+    <tr><th>Duración</th><td>7 días</td></tr>
+  </table>
+  <p class="t-dato">Ganancia neta por grid: <b>0.40%</b> · Distancia al SL: <b>-11.2%</b> · Pérdida máx. si toca el stop: <b>−4.6%</b> del capital (estimada, sin contar deslizamiento)</p>
+  <p class="t-dato">🎲 Probabilidad en 168 h (estimada con volatilidad histórica, no es de mercado: Deribit no tiene opciones de esta moneda): tocar el rango inferior <b>62%</b> · superior <b>57%</b> · stop inferior <b>32%</b> · stop superior <b>33%</b> · quedarse en el rango: al menos <b>&lt;1%</b></p>
+  
+  
+  
+  <div class="g-mapa">
+    <svg viewBox="0 0 400 598" role="img" aria-label="Mapa del grid: stop 2.04, rango 2.164 a 2.461, precio 2.297">
+      
+      <rect x="3" y="119.2124" width="6" height="369.3402" rx="2" class="gm-cono2"/>
+      <rect x="3" y="217.9226" width="6" height="184.47480000000002" rx="2" class="gm-cono1"/>
+      
+      <rect x="11" y="20.0" width="6" height="558.0" rx="2" class="gm-cono2"/>
+      <rect x="11" y="146.108" width="6" height="319.73400000000004" rx="2" class="gm-cono1"/>
+      
+      <rect x="20" y="20" width="52" height="558" rx="6" class="gm-pista"/>
+      <rect x="20" y="167.2562" width="52" height="262.5948" class="gm-rango"/>
+      <rect x="20" y="443.1314" width="2.3" height="25.927319999999998" class="gm-vp"/><rect x="20" y="416.6264" width="5.8" height="25.927319999999998" class="gm-vp"/><rect x="20" y="390.06559999999996" width="8.5" height="25.927319999999998" class="gm-vp"/><rect x="20" y="363.5606" width="13.5" height="25.927319999999998" class="gm-vp"/><rect x="20" y="336.9998" width="20.7" height="25.927319999999998" class="gm-vp"/><rect x="20" y="310.4948" width="39.2" height="25.927319999999998" class="gm-vp"/><rect x="20" y="283.9898" width="37.3" height="25.927319999999998" class="gm-vp"/><rect x="20" y="257.429" width="31.2" height="25.927319999999998" class="gm-vp"/><rect x="20" y="230.92399999999998" width="21.0" height="25.927319999999998" class="gm-vp"/><rect x="20" y="204.3632" width="12.3" height="25.927319999999998" class="gm-vp"/><rect x="20" y="177.8582" width="12.5" height="25.927319999999998" class="gm-vp"/><rect x="20" y="151.3532" width="7.3" height="25.927319999999998" class="gm-vp"/><rect x="20" y="124.7924" width="18.5" height="25.927319999999998" class="gm-vp"/><rect x="20" y="98.28739999999999" width="22.7" height="25.927319999999998" class="gm-vp"/><rect x="20" y="71.72659999999999" width="19.8" height="25.927319999999998" class="gm-vp"/><rect x="20" y="45.221599999999995" width="14.4" height="25.927319999999998" class="gm-vp"/><rect x="20" y="18.7166" width="14.4" height="25.927319999999998" class="gm-vp"/>
+      <line x1="24" x2="68" y1="429.851" y2="429.851" class="gm-nivel"/><line x1="24" x2="68" y1="420.365" y2="420.365" class="gm-nivel"/><line x1="24" x2="68" y1="410.82320000000004" y2="410.82320000000004" class="gm-nivel"/><line x1="24" x2="68" y1="401.2814" y2="401.2814" class="gm-nivel"/><line x1="24" x2="68" y1="391.628" y2="391.628" class="gm-nivel"/><line x1="24" x2="68" y1="381.9746" y2="381.9746" class="gm-nivel"/><line x1="24" x2="68" y1="372.20959999999997" y2="372.20959999999997" class="gm-nivel"/><line x1="24" x2="68" y1="362.4446" y2="362.4446" class="gm-nivel"/><line x1="24" x2="68" y1="352.6238" y2="352.6238" class="gm-nivel"/><line x1="24" x2="68" y1="342.7472" y2="342.7472" class="gm-nivel"/><line x1="24" x2="68" y1="332.8148" y2="332.8148" class="gm-nivel"/><line x1="24" x2="68" y1="322.8824" y2="322.8824" class="gm-nivel"/><line x1="24" x2="68" y1="312.8384" y2="312.8384" class="gm-nivel"/><line x1="24" x2="68" y1="302.7944" y2="302.7944" class="gm-nivel"/><line x1="24" x2="68" y1="292.6388" y2="292.6388" class="gm-nivel"/><line x1="24" x2="68" y1="282.4832" y2="282.4832" class="gm-nivel"/><line x1="24" x2="68" y1="272.2718" y2="272.2718" class="gm-nivel"/><line x1="24" x2="68" y1="262.0046" y2="262.0046" class="gm-nivel"/><line x1="24" x2="68" y1="251.68160000000003" y2="251.68160000000003" class="gm-nivel"/><line x1="24" x2="68" y1="241.3028" y2="241.3028" class="gm-nivel"/><line x1="24" x2="68" y1="230.8682" y2="230.8682" class="gm-nivel"/><line x1="24" x2="68" y1="220.4336" y2="220.4336" class="gm-nivel"/><line x1="24" x2="68" y1="209.8874" y2="209.8874" class="gm-nivel"/><line x1="24" x2="68" y1="199.2854" y2="199.2854" class="gm-nivel"/><line x1="24" x2="68" y1="188.6834" y2="188.6834" class="gm-nivel"/><line x1="24" x2="68" y1="177.9698" y2="177.9698" class="gm-nivel"/><line x1="24" x2="68" y1="167.2562" y2="167.2562" class="gm-nivel"/>
+      
+      <line x1="14" x2="84" y1="58.502" y2="58.502" class="gm-l tp"/>
+      <polyline points="86,58.502 104,58.502 112,58.502" class="gm-guia"/>
+      <text x="114" y="63.502" class="gm-t tp">Stop sup.</text>
+      <text x="212" y="63.502" class="gm-n tp">2.584</text>
+      <text x="392" y="63.502" class="gm-d" text-anchor="end">+12.49%</text>
+      
+      <line x1="18" x2="80" y1="74.405" y2="74.405" class="gm-l sem"/>
+      <polyline points="86,74.405 104,88.52239999999999 112,88.52239999999999" class="gm-guia"/>
+      <text x="114" y="93.52239999999999" class="gm-t sem">Máx. sem.</text>
+      <text x="212" y="93.52239999999999" class="gm-n sem">2.566</text>
+      <text x="392" y="93.52239999999999" class="gm-d" text-anchor="end">+11.71%</text>
+      
+      <line x1="18" x2="80" y1="144.71300000000002" y2="144.71300000000002" class="gm-l liq"/>
+      <polyline points="86,144.71300000000002 104,119.60300000000001 112,119.60300000000001" class="gm-guia"/>
+      <text x="114" y="124.60300000000001" class="gm-t liq">Liquid.</text>
+      <text x="212" y="124.60300000000001" class="gm-n liq">2.4865</text>
+      <text x="392" y="124.60300000000001" class="gm-d" text-anchor="end">+8.25%</text>
+      
+      <line x1="14" x2="84" y1="167.2562" y2="167.2562" class="gm-l sup"/>
+      <polyline points="86,167.2562 104,149.6234 112,149.6234" class="gm-guia"/>
+      <text x="114" y="154.6234" class="gm-t sup">Superior</text>
+      <text x="212" y="154.6234" class="gm-n sup">2.461</text>
+      <text x="392" y="154.6234" class="gm-d" text-anchor="end">+7.14%</text>
+      
+      <line x1="18" x2="80" y1="266.5802" y2="266.5802" class="gm-l liq"/>
+      <polyline points="86,266.5802 104,179.6438 112,179.6438" class="gm-guia"/>
+      <text x="114" y="184.6438" class="gm-t liq">Liquid.</text>
+      <text x="212" y="184.6438" class="gm-n liq">2.3487</text>
+      <text x="392" y="184.6438" class="gm-d" text-anchor="end">+2.25%</text>
+      
+      <line x1="18" x2="80" y1="274.169" y2="274.169" class="gm-l muro"/>
+      <polyline points="86,274.169 104,209.6084 112,209.6084" class="gm-guia"/>
+      <text x="114" y="214.6084" class="gm-t muro">Muro</text>
+      <text x="212" y="214.6084" class="gm-n muro">2.3401</text>
+      <text x="392" y="214.6084" class="gm-d" text-anchor="end">+1.88%</text>
+      
+      <line x1="18" x2="80" y1="297.2144" y2="297.2144" class="gm-l vwap"/>
+      <polyline points="86,297.2144 104,239.6288 112,239.6288" class="gm-guia"/>
+      <text x="114" y="244.6288" class="gm-t vwap">VWAP +1σ</text>
+      <text x="212" y="244.6288" class="gm-n vwap">2.314</text>
+      <text x="392" y="244.6288" class="gm-d" text-anchor="end">+0.74%</text>
+      
+      <line x1="18" x2="80" y1="299.558" y2="299.558" class="gm-l muro"/>
+      <polyline points="86,299.558 104,269.6492 112,269.6492" class="gm-guia"/>
+      <text x="114" y="274.6492" class="gm-t muro">Muro</text>
+      <text x="212" y="274.6492" class="gm-n muro">2.3114</text>
+      <text x="392" y="274.6492" class="gm-d" text-anchor="end">+0.63%</text>
+      
+      <line x1="18" x2="80" y1="309.602" y2="309.602" class="gm-l vwap"/>
+      <polyline points="86,309.602 104,299.6138 112,299.6138" class="gm-guia"/>
+      <text x="114" y="304.6138" class="gm-t vwap">VWAP sem.</text>
+      <text x="212" y="304.6138" class="gm-n vwap">2.3</text>
+      <text x="392" y="304.6138" class="gm-d" text-anchor="end">+0.13%</text>
+      
+      <line x1="14" x2="84" y1="312.28040000000004" y2="312.28040000000004" class="gm-l px"/>
+      <polyline points="86,312.28040000000004 104,329.6342 112,329.6342" class="gm-guia"/>
+      <text x="114" y="334.6342" class="gm-t px">Precio</text>
+      <text x="212" y="334.6342" class="gm-n px">2.297</text>
+      <text x="392" y="334.6342" class="gm-d" text-anchor="end">ahora</text>
+      
+      <line x1="18" x2="80" y1="321.9896" y2="321.9896" class="gm-l vwap"/>
+      <polyline points="86,321.9896 104,359.6546 112,359.6546" class="gm-guia"/>
+      <text x="114" y="364.6546" class="gm-t vwap">VWAP −1σ</text>
+      <text x="212" y="364.6546" class="gm-n vwap">2.286</text>
+      <text x="392" y="364.6546" class="gm-d" text-anchor="end">-0.48%</text>
+      
+      <line x1="18" x2="80" y1="324.947" y2="324.947" class="gm-l muro"/>
+      <polyline points="86,324.947 104,389.6192 112,389.6192" class="gm-guia"/>
+      <text x="114" y="394.6192" class="gm-t muro">Muro</text>
+      <text x="212" y="394.6192" class="gm-n muro">2.2826</text>
+      <text x="392" y="394.6192" class="gm-d" text-anchor="end">-0.62%</text>
+      
+      <line x1="18" x2="80" y1="378.29179999999997" y2="378.29179999999997" class="gm-l liq"/>
+      <polyline points="86,378.29179999999997 104,419.63960000000003 112,419.63960000000003" class="gm-guia"/>
+      <text x="114" y="424.63960000000003" class="gm-t liq">Liquid.</text>
+      <text x="212" y="424.63960000000003" class="gm-n liq">2.2223</text>
+      <text x="392" y="424.63960000000003" class="gm-d" text-anchor="end">-3.25%</text>
+      
+      <line x1="18" x2="80" y1="380.8028" y2="380.8028" class="gm-l muro"/>
+      <polyline points="86,380.8028 104,449.6042 112,449.6042" class="gm-guia"/>
+      <text x="114" y="454.6042" class="gm-t muro">Muro</text>
+      <text x="212" y="454.6042" class="gm-n muro">2.2195</text>
+      <text x="392" y="454.6042" class="gm-d" text-anchor="end">-3.37%</text>
+      
+      <line x1="18" x2="80" y1="418.9142" y2="418.9142" class="gm-l liq"/>
+      <polyline points="86,418.9142 104,479.62460000000004 112,479.62460000000004" class="gm-guia"/>
+      <text x="114" y="484.62460000000004" class="gm-t liq">Liquid.</text>
+      <text x="212" y="484.62460000000004" class="gm-n liq">2.1764</text>
+      <text x="392" y="484.62460000000004" class="gm-d" text-anchor="end">-5.25%</text>
+      
+      <line x1="14" x2="84" y1="429.851" y2="429.851" class="gm-l inf"/>
+      <polyline points="86,429.851 104,509.645 112,509.645" class="gm-guia"/>
+      <text x="114" y="514.645" class="gm-t inf">Inferior</text>
+      <text x="212" y="514.645" class="gm-n inf">2.164</text>
+      <text x="392" y="514.645" class="gm-d" text-anchor="end">-5.79%</text>
+      
+      <line x1="18" x2="80" y1="469.6364" y2="469.6364" class="gm-l sem"/>
+      <polyline points="86,469.6364 104,539.6096 112,539.6096" class="gm-guia"/>
+      <text x="114" y="544.6096" class="gm-t sem">Mín. sem.</text>
+      <text x="212" y="544.6096" class="gm-n sem">2.119</text>
+      <text x="392" y="544.6096" class="gm-d" text-anchor="end">-7.75%</text>
+      
+      <line x1="14" x2="84" y1="539.4979999999999" y2="539.4979999999999" class="gm-l sl"/>
+      <polyline points="86,539.4979999999999 104,569.63 112,569.63" class="gm-guia"/>
+      <text x="114" y="574.63" class="gm-t sl">Stop inf.</text>
+      <text x="212" y="574.63" class="gm-n sl">2.04</text>
+      <text x="392" y="574.63" class="gm-d" text-anchor="end">-11.19%</text>
+      
+      <circle cx="46" cy="312.28040000000004" r="7" class="gm-punto"/>
+    </svg>
+    <p class="g-ley"><i style="background:var(--acento)"></i>rango (26 grids, 0.50% entre niveles)<i style="background:var(--violeta)"></i>perfil de volumen<i style="background:var(--link)"></i>muro<i style="background:var(--naranja)"></i>liquidaciones<i style="background:var(--cian)"></i>VWAP<i style="background:var(--tenue)"></i>semana anterior<i style="background:var(--cono)"></i>cono 24 h | 72 h (1σ fuerte, 2σ claro)</p>
+  </div>
+  
+  <div class="g-extra">
+    <p>🧪 <b>Backtest 30 días</b> (54 pruebas de 168 h, mismo grid en %): ganó en <b class="baja">44.4%</b> · neta promedio <b>-2.58%</b> (mediana -4.99%) · peor -9.73% · mejor +7.17% · tocó el stop 53.7% · ~20.4 ventas por día · <b>Con 17 grids habría rendido más</b> (-2.08%)</p>
+    <p>💀 <b>Liquidación aprox.</b> con 1x: <b class="baja">0.011148</b> (-99.5%) · peor caso: todo el rango lleno en contra (muy lejos: no entra en el gráfico).</p>
+    
+    <p>📐 <b>Cono</b> (volatilidad histórica): 24 h ≈68% 2.195 – 2.4037 · ≈95% 2.0976 – 2.5153 · 72 h ≈68% 2.1233 – 2.4849 · ≈95% 1.9627 – 2.6882</p>
+    
+    <p>〰️ <b>VWAP semanal</b> (desde el lunes 21/12): <b>2.3</b> · ±1σ 2.286 – 2.314 · ±2σ 2.272 – 2.328 · el precio está abajo (-0.13%)</p>
+    <p>📊 <b>Perfil de volumen</b> (20 días): POC <b>2.794</b> · zona de valor 2.659 – 3.499</p>
+    <p class="g-cap">💵 Con <b data-cap-txt>$1,000</b>: por orden <b data-cap-mul="0.038461538461538464">—</b> (con 1x) · si toca el stop perdés <b class="baja" data-cap-pct="4.6" data-signo="-">—</b> · ganancia esperada por día según backtest <b data-cap-pct="-0.37">—</b>. Binance pide un mínimo por orden (≈5 USDT en spot; en futuros de 5 a 100 USDT según la moneda).</p>
+  </div>
+  
+  <p class="c-vigilar">🚪 Cerrar si: Cierra una vela diaria fuera del rango, o el funding supera ±0,05 %</p>
+  </div>
+    </div>
+
+    
+    <p class="t-dato">Liquidez arriba (estimado): muros $2.3114 / $2.3401 / $2.409 · liquidaciones $2.4865 / $2.3487 / $2.5669</p>
+    <p class="t-dato">Liquidez abajo (estimado): muros $2.2826 / $2.2195 / $2.2712 · liquidaciones $2.1764 / $2.2223 / $2.0386</p>
+    <p class="t-dato">El libro de Binance cubre −8.0% / +8.0%. <a href="https://www.coinglass.com/pro/futures/LiquidationHeatMap" target="_blank" rel="noopener">Verificar en CoinGlass ↗</a></p>
+    <p class="t-dato">Régimen: lateral · ADX 4h 17.7 · ATR 1d $0.246794 (10.7%) · Funding +0.0100% · Long/short sin dato</p>
+    <p class="t-dato">Fuentes: velas Binance spot · semana Binance spot · derivados Hyperliquid · libro Binance spot + Hyperliquid · sin volatilidad implícita</p>
+    <p class="g-aviso">ℹ️ Algunos datos de NEAR salen de Hyperliquid (marcado arriba): Binance futuros no responde desde la nube; el grid se abre igual en Binance (precios casi iguales). Sin historia de OI ni ratios long/short.</p>
+    <p class="t-dato">🧠 Sector IA (Artificial Intelligence (AI), CoinGecko): <b class="baja">-1.3%</b> en 24 h · 0 titular(es) del sector hoy</p>
+    <div class="g-panel" data-g="diario">
+      <p><b>Por qué (grid diario):</b> El 4h es lateral (ADX 18), pero el precio cae 3,7 % en 24 h y el diario es bajista (ADX 30). El sector IA baja 1,3 % y no hay titulares hoy, así que no hay un catalizador. La probabilidad de tocar el SL es 28,6 % (volatilidad histórica) y la de tocar el borde inferior 44,8 %. Por eso va neutral y a 1x.</p>
+      <p><b>Riesgos (grid diario):</b></p><ul class="ruido"><li>Sesgo bajista diario y precio bajo las EMA</li><li>Borde inferior muy probable de tocar</li><li>Sector IA débil</li></ul>
+    </div><div class="g-panel" data-g="semanal">
+      <p><b>Por qué (grid semanal):</b> A 7 días el SL tiene 32,3 % de chance y los bordes 61,9 % abajo y 56,6 % arriba. Está bajo el límite, pero justo, y el sesgo es bajista. Si abrís, mejor reducir el tamaño de la posición.</p>
+      <p><b>Riesgos (grid semanal):</b></p><ul class="ruido"><li>Probabilidad de SL cercana al límite</li><li>Sesgo bajista semanal</li></ul>
+    </div>
+  
+  </article>
+  
+  <p class="c-nota-legal">La proyección es estadística (≈ 68 % de probabilidad), no una predicción. Una noticia fuerte puede romper cualquier rango.</p>
+  
+</section>
+
+<footer>
+  <div class="arch">Archivo: <a href="../archivo/2026-12-18.html">2026-12-18</a><a href="../archivo/2026-12-17.html">2026-12-17</a><a href="../archivo/2026-12-16.html">2026-12-16</a><a href="../archivo/2026-12-15.html">2026-12-15</a><a href="../archivo/2026-12-11.html">2026-12-11</a><a href="../archivo/2026-12-10.html">2026-12-10</a><a href="../archivo/2026-12-09.html">2026-12-09</a><a href="../archivo/2026-12-08.html">2026-12-08</a><a href="../archivo/2026-12-07.html">2026-12-07</a><a href="../archivo/2026-12-04.html">2026-12-04</a><a href="../archivo/2026-12-03.html">2026-12-03</a><a href="../archivo/2026-12-02.html">2026-12-02</a><a href="../archivo/2026-11-30.html">2026-11-30</a><a href="../archivo/2026-11-28.html">2026-11-28</a></div>
+  <p>Radar Macro · Herramienta de análisis informativo, no recomendación de inversión.</p>
+</footer>
+</main>
+
+<script>
+  const TABS = ["noticias", "x", "cripto", "tendencia", "grids"];
+
+  function abrir(tab) {
+    if (!TABS.includes(tab)) tab = "noticias";
+    document.querySelectorAll(".tab").forEach(b => b.classList.toggle("activo", b.dataset.tab === tab));
+    TABS.forEach(id => document.getElementById("tab-" + id).hidden = tab !== id);
+    try { localStorage.setItem("radar_tab", tab); } catch (e) {}
+  }
+  document.querySelectorAll(".tab").forEach(b => b.onclick = () => abrir(b.dataset.tab));
+  let inicial = "noticias";
+  try { inicial = localStorage.getItem("radar_tab") || "noticias"; } catch (e) {}
+
+  document.querySelectorAll(".g-cop").forEach(b => b.onclick = async () => {
+    try { await navigator.clipboard.writeText(b.dataset.copiar); b.textContent = "✅"; }
+    catch (e) { b.textContent = "❌"; }
+    setTimeout(() => b.textContent = "📋", 1200);
+  });
+  // Grid diario / semanal, por tarjeta
+  document.querySelectorAll(".g-tab").forEach(b => b.onclick = () => {
+    const card = b.closest("article");
+    card.querySelectorAll(".g-tab").forEach(x => x.classList.toggle("activo", x === b));
+    card.querySelectorAll(".g-panel").forEach(p => p.hidden = p.dataset.g !== b.dataset.g);
+  });
+  abrir(inicial);
+</script>
+
+<script>
+(function () {
+  var inp = document.getElementById("g-capital");
+  if (!inp) return;
+  try { var v = localStorage.getItem("radar_capital"); if (v) inp.value = v; } catch (e) {}
+  function f(x) { return "$" + x.toLocaleString("en-US", {maximumFractionDigits: x < 100 ? 2 : 0}); }
+  function calc() {
+    var c = parseFloat(inp.value) || 0;
+    try { localStorage.setItem("radar_capital", String(c)); } catch (e) {}
+    document.querySelectorAll("[data-cap-txt]").forEach(function (el) { el.textContent = f(c); });
+    document.querySelectorAll("[data-cap-mul]").forEach(function (el) { el.textContent = f(c * parseFloat(el.dataset.capMul)); });
+    document.querySelectorAll("[data-cap-pct]").forEach(function (el) {
+      var x = c * parseFloat(el.dataset.capPct) / 100;
+      el.textContent = (el.dataset.signo === "-" ? "−" : (x >= 0 ? "+" : "−")) + f(Math.abs(x));
+    });
+  }
+  inp.addEventListener("input", calc);
+  calc();
+})();
+</script>
+</body>
+</html>
