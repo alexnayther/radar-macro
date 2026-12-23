@@ -1,31 +1,119 @@
 {
- "cripto": null,
+ "cripto": {
+  "resumen_dia": "Mercado en miedo extremo (F&G 10) y con BTC, ETH, HYPE y NEAR en rojo en 24 h. La investigación de Anthropic puso la criptografía poscuántica en agenda, y la inflación core PCE en máximo de tres años suma presión macro.",
+  "activos": {
+   "BTC": {
+    "fundamental": {
+     "puntaje": 5,
+     "porque": "Ucrania firmó su ley cripto y avanza la discusión poscuántica, pero el hashrate cayó 20,9% en 30 días, los ETF tuvieron salidas por US$77,4 M el 22/12 y China propone ampliar su veto a la minería."
+    },
+    "tecnico": {
+     "puntaje": 4,
+     "porque": "Está apenas sobre la SMA20 y con cruce MACD alcista, pero sigue bajo las SMA50 y SMA200, con RSI 40,9 y volumen a menos de la mitad del promedio."
+    },
+    "sentimiento": {
+     "puntaje": 6,
+     "porque": "El miedo extremo puede ser oportunidad contraria y el funding anual de 11% no muestra euforia, aunque el depósito de 500 BTC de Trump Media en Bybit suma riesgo de venta."
+    },
+    "sesgo": "neutral",
+    "niveles": {
+     "soporte": 43804,
+     "resistencia": 49593
+    },
+    "vigilar": "Que sostenga la SMA20 (46.356) y los flujos de los ETF. Hay titulares de un salto a 49.000, pero el dato de precio marca 46.863 y -2,4%: conviene verificar la cotización.",
+    "general": 5.0
+   },
+   "ETH": {
+    "fundamental": {
+     "puntaje": 5,
+     "porque": "Uniswap reportó más de US$690.000 M de volumen en 2026, pero el TVL cayó 11,8% en 30 días y los ETF tuvieron salidas por US$32,5 M."
+    },
+    "tecnico": {
+     "puntaje": 5,
+     "porque": "Sube 10,7% en 7 días, está sobre la SMA20 y con MACD alcista, pero sigue bajo las SMA50 y SMA200 y con poco volumen."
+    },
+    "sentimiento": {
+     "puntaje": 6,
+     "porque": "El miedo extremo abre lugar a un rebote contrario y el funding de 11% anual es moderado."
+    },
+    "sesgo": "neutral",
+    "niveles": {
+     "soporte": 1355.3,
+     "resistencia": 1589.4
+    },
+    "vigilar": "Que no pierda la SMA20 (1.455) y si logra romper 1.589 con más volumen.",
+    "general": 5.3
+   },
+   "HYPE": {
+    "fundamental": {
+     "puntaje": 7,
+     "porque": "Generó US$116,6 M en fees y US$88,5 M de ingresos en 30 días, aunque el ritmo de fees de la última semana está debajo del promedio mensual; sin dato de buybacks."
+    },
+    "tecnico": {
+     "puntaje": 6,
+     "porque": "Está sobre las SMA20 y SMA50, con RSI 54 y MACD alcista, pero todavía bajo la SMA200 y con volumen flojo."
+    },
+    "sentimiento": {
+     "puntaje": 6,
+     "porque": "El funding de 11% anual no marca euforia y el miedo general puede jugar a favor, pero no hay noticias propias en las últimas 24 h."
+    },
+    "sesgo": "alcista",
+    "niveles": {
+     "soporte": 62.156,
+     "resistencia": 69.796
+    },
+    "vigilar": "Que se mantenga sobre la SMA50 (66,1), que está muy cerca del precio.",
+    "general": 6.3
+   },
+   "NEAR": {
+    "fundamental": {
+     "puntaje": 4,
+     "porque": "El TVL cayó 25,6% en 30 días y las fees del ecosistema perdieron ritmo en la última semana, aunque el desarrollo sigue estable (279 commits contra 281)."
+    },
+    "tecnico": {
+     "puntaje": 3,
+     "porque": "Está bajo las SMA20, 50 y 200, con RSI 33,2, MACD bajista y cerca del mínimo de 30 días."
+    },
+    "sentimiento": {
+     "puntaje": 4,
+     "porque": "Cae 3,6% mientras la categoría IA sube 2,8%; no hay noticias de NEAR, y las de IA son mixtas, con baja de calificación a Nvidia y temor a ciberataques."
+    },
+    "sesgo": "bajista",
+    "niveles": {
+     "soporte": 2.0303,
+     "resistencia": 2.4642
+    },
+    "vigilar": "El soporte en 2,03: si lo pierde, se profundiza la baja. Mirar también si empieza a acompañar al sector IA.",
+    "general": 3.7
+   }
+  }
+ },
  "datos_cripto": {
   "activos": {
    "BTC": {
     "nombre": "Bitcoin",
     "sector": null,
     "tecnico": {
-     "precio": 45218.0,
-     "var_24h_%": 0.43,
-     "var_7d_%": 2.12,
-     "var_30d_%": -26.17,
-     "sma20": 46514.8,
-     "sma50": 58352.32,
-     "sma200": 68672.7,
-     "rsi14": 34.5,
-     "macd": -3682.3273,
-     "macd_senal": -4367.3485,
+     "precio": 46863.0,
+     "var_24h_%": -2.43,
+     "var_7d_%": 6.44,
+     "var_30d_%": -23.49,
+     "sma20": 46356.1,
+     "sma50": 57797.14,
+     "sma200": 68616.77,
+     "rsi14": 40.9,
+     "macd": -3198.2854,
+     "macd_senal": -4097.632,
      "macd_cruce": "alcista",
-     "max_30d": 64575.0,
+     "max_30d": 62207.0,
      "min_30d": 40806.0,
      "max_periodo": 87471.0,
-     "dist_max_periodo_%": -48.3,
-     "volumen_vs_prom20": 0.36,
-     "soporte_7d": 42489.0,
-     "resistencia_7d": 47468.0,
+     "dist_max_periodo_%": -46.4,
+     "volumen_vs_prom20": 0.47,
+     "soporte_7d": 43804.0,
+     "resistencia_7d": 49593.0,
      "dias_de_historia": 301,
-     "sobre_sma20": false,
+     "sobre_sma20": true,
      "sobre_sma50": false,
      "sobre_sma200": false
     },
@@ -35,23 +123,23 @@
     "nombre": "Ethereum",
     "sector": null,
     "tecnico": {
-     "precio": 1466.6,
-     "var_24h_%": -1.36,
-     "var_7d_%": 6.24,
-     "var_30d_%": -14.91,
-     "sma20": 1456.4,
-     "sma50": 1707.48,
-     "sma200": 2037.28,
-     "rsi14": 42.9,
-     "macd": -58.5468,
-     "macd_senal": -85.4952,
+     "precio": 1505.5,
+     "var_24h_%": -2.63,
+     "var_7d_%": 10.71,
+     "var_30d_%": -11.95,
+     "sma20": 1454.96,
+     "sma50": 1693.69,
+     "sma200": 2037.36,
+     "rsi14": 46.4,
+     "macd": -47.3342,
+     "macd_senal": -76.8471,
      "macd_cruce": "alcista",
-     "max_30d": 1844.6,
+     "max_30d": 1762.4,
      "min_30d": 1243.3,
      "max_periodo": 2809.5,
-     "dist_max_periodo_%": -47.8,
-     "volumen_vs_prom20": 0.28,
-     "soporte_7d": 1304.0,
+     "dist_max_periodo_%": -46.4,
+     "volumen_vs_prom20": 0.5,
+     "soporte_7d": 1355.3,
      "resistencia_7d": 1589.4,
      "dias_de_historia": 301,
      "sobre_sma20": true,
@@ -64,27 +152,27 @@
     "nombre": "Hyperliquid",
     "sector": null,
     "tecnico": {
-     "precio": 65.413,
-     "var_24h_%": 0.33,
-     "var_7d_%": 5.48,
-     "var_30d_%": 3.76,
-     "sma20": 62.5,
-     "sma50": 66.41,
-     "sma200": 71.26,
-     "rsi14": 52.2,
-     "macd": -0.0537,
-     "macd_senal": -0.9642,
+     "precio": 66.83,
+     "var_24h_%": -2.42,
+     "var_7d_%": 5.18,
+     "var_30d_%": 4.92,
+     "sma20": 62.73,
+     "sma50": 66.1,
+     "sma200": 71.33,
+     "rsi14": 54.0,
+     "macd": 0.3466,
+     "macd_senal": -0.6628,
      "macd_cruce": "alcista",
      "max_30d": 72.13,
      "min_30d": 54.592,
      "max_periodo": 97.999,
-     "dist_max_periodo_%": -33.3,
-     "volumen_vs_prom20": 0.25,
-     "soporte_7d": 60.901,
-     "resistencia_7d": 68.333,
+     "dist_max_periodo_%": -31.8,
+     "volumen_vs_prom20": 0.52,
+     "soporte_7d": 62.156,
+     "resistencia_7d": 69.796,
      "dias_de_historia": 301,
      "sobre_sma20": true,
-     "sobre_sma50": false,
+     "sobre_sma50": true,
      "sobre_sma200": false
     },
     "fuente_velas": "Hyperliquid"
@@ -93,23 +181,23 @@
     "nombre": "NEAR Protocol",
     "sector": "IA",
     "tecnico": {
-     "precio": 2.1113,
-     "var_24h_%": -2.99,
-     "var_7d_%": -9.53,
-     "var_30d_%": -29.25,
-     "sma20": 2.57,
-     "sma50": 3.0,
+     "precio": 2.1614,
+     "var_24h_%": -3.57,
+     "var_7d_%": -4.35,
+     "var_30d_%": -27.6,
+     "sma20": 2.51,
+     "sma50": 2.97,
      "sma200": 2.86,
-     "rsi14": 30.7,
-     "macd": -0.2574,
-     "macd_senal": -0.2481,
+     "rsi14": 33.2,
+     "macd": -0.2471,
+     "macd_senal": -0.2462,
      "macd_cruce": "bajista",
      "max_30d": 3.5629,
-     "min_30d": 2.0769,
+     "min_30d": 2.0303,
      "max_periodo": 6.0133,
-     "dist_max_periodo_%": -64.9,
-     "volumen_vs_prom20": 0.44,
-     "soporte_7d": 2.0769,
+     "dist_max_periodo_%": -64.1,
+     "volumen_vs_prom20": 0.54,
+     "soporte_7d": 2.0303,
      "resistencia_7d": 2.4642,
      "dias_de_historia": 301,
      "sobre_sma20": false,
@@ -123,75 +211,75 @@
    "BTC": {
     "funding_hora_%": 0.0013,
     "funding_anual_%": 11.0,
-    "open_interest": 46742.64224,
-    "open_interest_usd": 2113562054,
-    "volumen_24h_usd": 3165426101,
+    "open_interest": 48651.3048200001,
+    "open_interest_usd": 2279848795,
+    "volumen_24h_usd": 4283061494,
     "fuente": "Hyperliquid"
    },
    "ETH": {
-    "funding_hora_%": 0.0002,
-    "funding_anual_%": 1.8,
-    "open_interest": 692978.8563999998,
-    "open_interest_usd": 1016253493,
-    "volumen_24h_usd": 620119605,
+    "funding_hora_%": 0.0013,
+    "funding_anual_%": 11.0,
+    "open_interest": 657458.4142000002,
+    "open_interest_usd": 989803643,
+    "volumen_24h_usd": 1166736595,
     "fuente": "Hyperliquid"
    },
    "NEAR": {
-    "funding_hora_%": 0.0004,
-    "funding_anual_%": 3.3,
-    "open_interest": 28270476.0,
-    "open_interest_usd": 59664840,
-    "volumen_24h_usd": 28153030,
+    "funding_hora_%": 0.0013,
+    "funding_anual_%": 11.0,
+    "open_interest": 28831818.200000003,
+    "open_interest_usd": 62259428,
+    "volumen_24h_usd": 56241298,
     "fuente": "Hyperliquid"
    },
    "HYPE": {
     "funding_hora_%": 0.0013,
     "funding_anual_%": 11.0,
-    "open_interest": 19102527.259999994,
-    "open_interest_usd": 1249211680,
-    "volumen_24h_usd": 241855899,
+    "open_interest": 18922521.060000017,
+    "open_interest_usd": 1264573160,
+    "volumen_24h_usd": 435925127,
     "fuente": "Hyperliquid"
    }
   },
   "fear_greed": {
-   "hoy": 12,
+   "hoy": 10,
    "clasificacion": "Extreme Fear",
-   "hace_7d": 6
+   "hace_7d": 8
   },
   "onchain": {
    "BTC": {
-    "hashrate_EH": 863.9,
-    "hashrate_var_30d_%": -25.9
+    "hashrate_EH": 861.7,
+    "hashrate_var_30d_%": -20.9
    },
    "ETH": {
-    "tvl_usd": 31811625475,
-    "tvl_var_30d_%": -10.8
+    "tvl_usd": 32180928553,
+    "tvl_var_30d_%": -11.8
    },
    "HYPE": {
-    "fees_24h_usd": 2779084,
-    "fees_7d_usd": 21608823,
-    "fees_30d_usd": 115089951,
-    "fees_var_1d_%": 22.34,
-    "ingresos_24h_usd": 2076453,
-    "ingresos_30d_usd": 87425953
+    "fees_24h_usd": 4224280,
+    "fees_7d_usd": 22158590,
+    "fees_30d_usd": 116614522,
+    "fees_var_1d_%": 52,
+    "ingresos_24h_usd": 3209822,
+    "ingresos_30d_usd": 88504695
    },
    "NEAR": {
-    "tvl_usd": 100820347,
-    "tvl_var_30d_%": -24.2,
-    "fees_24h_usd": 1468,
-    "fees_7d_usd": 12623,
-    "fees_30d_usd": 74951,
-    "fees_var_1d_%": -6.2,
-    "ingresos_24h_usd": 1468,
-    "ingresos_30d_usd": 74951,
-    "fees_ecosistema_24h_usd": 1572,
-    "fees_ecosistema_7d_usd": 1611865,
-    "fees_ecosistema_30d_usd": 10973917,
-    "fees_ecosistema_var_1d_%": -94.07,
-    "fees_ecosistema_ingresos_24h_usd": 27052,
-    "fees_ecosistema_ingresos_30d_usd": 2151069,
+    "tvl_usd": 101802376,
+    "tvl_var_30d_%": -25.6,
+    "fees_24h_usd": 1942,
+    "fees_7d_usd": 12435,
+    "fees_30d_usd": 74481,
+    "fees_var_1d_%": 32.29,
+    "ingresos_24h_usd": 1942,
+    "ingresos_30d_usd": 74481,
+    "fees_ecosistema_24h_usd": 53345,
+    "fees_ecosistema_7d_usd": 1594310,
+    "fees_ecosistema_30d_usd": 11154308,
+    "fees_ecosistema_var_1d_%": -75.34,
+    "fees_ecosistema_ingresos_24h_usd": 47749,
+    "fees_ecosistema_ingresos_30d_usd": 2172813,
     "repo": "nearprotocol/nearcore",
-    "commits_4sem": 267,
+    "commits_4sem": 279,
     "commits_4sem_previas": 281
    }
   },
@@ -201,8 +289,8 @@
      "NEAR"
     ],
     "categoria": "Artificial Intelligence (AI)",
-    "cambio_24h_%": -2.97,
-    "market_cap_usd": 14271754484,
+    "cambio_24h_%": 2.8,
+    "market_cap_usd": 14563112655,
     "principales": [
      "near",
      "bittensor",
