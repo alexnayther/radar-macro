@@ -2,43 +2,193 @@
  "tendencia": null,
  "datos_tend": {
   "lider": {
-   "id": "pump-fun",
-   "nombre": "Pump.fun",
-   "simbolo": "PUMP",
-   "imagen": "https://coin-images.coingecko.com/coins/images/67164/large/pump.jpg?1751949376",
-   "precio": 0.00299168,
-   "cap": 1039660759.0,
-   "volumen": 162408295.0,
-   "rank": 63,
-   "var_24h_%": 16.16,
-   "var_7d_%": 17.55,
-   "var_30d_%": 22.07
+   "id": "zcash",
+   "nombre": "Zcash",
+   "simbolo": "ZEC",
+   "imagen": "https://coin-images.coingecko.com/coins/images/486/large/Brandmark-Yellow_%281%29.png?1785810558",
+   "precio": 799.38,
+   "cap": 13669954887.0,
+   "volumen": 981103001.0,
+   "rank": 11,
+   "var_24h_%": 3.74,
+   "var_7d_%": 25.37,
+   "var_30d_%": 15.55
   },
   "candidatas": [
    {
-    "id": "worldcoin-wld",
-    "nombre": "Worldcoin",
-    "simbolo": "WLD",
-    "imagen": "https://coin-images.coingecko.com/coins/images/31069/large/worldcoin.jpeg?1696529903",
-    "precio": 0.268144,
-    "cap": 1033579980.0,
-    "volumen": 176008811.0,
-    "rank": 64,
-    "var_24h_%": 9.37,
-    "var_7d_%": 30.88,
-    "var_30d_%": 13.07,
+    "id": "starknet",
+    "nombre": "Starknet",
+    "simbolo": "STRK",
+    "imagen": "https://coin-images.coingecko.com/coins/images/26433/large/starknet.png?1696525507",
+    "precio": 0.062097,
+    "cap": 501474041.0,
+    "volumen": 229031907.0,
+    "rank": 98,
+    "var_24h_%": 0.17,
+    "var_7d_%": 51.28,
+    "var_30d_%": 114.94,
     "tecnico": {
-     "rsi14": 60.8,
+     "rsi14": 63.3,
      "macd_cruce": "alcista",
-     "volumen_vs_prom20": 1.41,
-     "dist_max_200d_%": -60.3,
+     "volumen_vs_prom20": 0.98,
+     "dist_max_200d_%": -49.5,
+     "dias_de_historia": 201,
+     "sobre_sma20": true,
+     "sobre_sma50": true,
+     "sobre_sma200": true
+    },
+    "percepcion": {
+     "votos_positivos_%": 60.0,
+     "usuarios_watchlist": 75447,
+     "categorias": [
+      "Infrastructure",
+      "Smart Contract Platform",
+      "Solana Ecosystem",
+      "Ethereum Ecosystem"
+     ],
+     "commits_4_semanas": null
+    },
+    "en_trending": false,
+    "fundamental_defillama": {
+     "tvl": 47577441,
+     "tvl_var_7d_%": 7.5
+    }
+   },
+   {
+    "id": "zcash",
+    "nombre": "Zcash",
+    "simbolo": "ZEC",
+    "imagen": "https://coin-images.coingecko.com/coins/images/486/large/Brandmark-Yellow_%281%29.png?1785810558",
+    "precio": 799.38,
+    "cap": 13669954887.0,
+    "volumen": 981103001.0,
+    "rank": 11,
+    "var_24h_%": 3.74,
+    "var_7d_%": 25.37,
+    "var_30d_%": 15.55,
+    "tecnico": {
+     "rsi14": 53.6,
+     "macd_cruce": "alcista",
+     "volumen_vs_prom20": 1.42,
+     "dist_max_200d_%": -51.6,
+     "dias_de_historia": 201,
+     "sobre_sma20": true,
+     "sobre_sma50": false,
+     "sobre_sma200": false
+    },
+    "percepcion": {
+     "votos_positivos_%": 51.16,
+     "usuarios_watchlist": 177946,
+     "categorias": [
+      "Smart Contract Platform",
+      "Privacy Coins",
+      "Layer 1 (L1)",
+      "Zero Knowledge (ZK)"
+     ],
+     "commits_4_semanas": null
+    },
+    "en_trending": true,
+    "fundamental_defillama": {}
+   },
+   {
+    "id": "venice-token",
+    "nombre": "Venice Token",
+    "simbolo": "VVV",
+    "imagen": "https://coin-images.coingecko.com/coins/images/54023/large/VVV_Token_Transparent.png?1741856877",
+    "precio": 32.22,
+    "cap": 1602159880.0,
+    "volumen": 40036090.0,
+    "rank": 49,
+    "var_24h_%": -3.61,
+    "var_7d_%": 19.44,
+    "var_30d_%": 30.76,
+    "tecnico": {
+     "rsi14": 64.9,
+     "macd_cruce": "alcista",
+     "volumen_vs_prom20": 0.95,
+     "dist_max_200d_%": -3.6,
+     "dias_de_historia": 201,
+     "sobre_sma20": true,
+     "sobre_sma50": true,
+     "sobre_sma200": true
+    },
+    "percepcion": {
+     "votos_positivos_%": 35.71,
+     "usuarios_watchlist": 30052,
+     "categorias": [
+      "Artificial Intelligence (AI)",
+      "Base Ecosystem",
+      "AI Agents",
+      "AI Applications"
+     ],
+     "commits_4_semanas": null
+    },
+    "en_trending": false,
+    "fundamental_defillama": {
+     "fees_24h": 36323,
+     "fees_30d": 1576614
+    }
+   },
+   {
+    "id": "pump-fun",
+    "nombre": "Pump.fun",
+    "simbolo": "PUMP",
+    "imagen": "https://coin-images.coingecko.com/coins/images/67164/large/pump.jpg?1751949376",
+    "precio": 0.00306023,
+    "cap": 1063062624.0,
+    "volumen": 142969243.0,
+    "rank": 62,
+    "var_24h_%": -0.85,
+    "var_7d_%": 17.32,
+    "var_30d_%": 32.2,
+    "tecnico": {
+     "rsi14": 60.4,
+     "macd_cruce": "alcista",
+     "volumen_vs_prom20": 1.88,
+     "dist_max_200d_%": -52.9,
      "dias_de_historia": 201,
      "sobre_sma20": true,
      "sobre_sma50": true,
      "sobre_sma200": false
     },
     "percepcion": {
-     "votos_positivos_%": 83.33,
+     "votos_positivos_%": 58.82,
+     "usuarios_watchlist": 70273,
+     "categorias": [
+      "Decentralized Exchange (DEX)",
+      "Exchange-based Tokens",
+      "SocialFi",
+      "Decentralized Finance (DeFi)"
+     ],
+     "commits_4_semanas": null
+    },
+    "en_trending": false,
+    "fundamental_defillama": {}
+   },
+   {
+    "id": "worldcoin-wld",
+    "nombre": "Worldcoin",
+    "simbolo": "WLD",
+    "imagen": "https://coin-images.coingecko.com/coins/images/31069/large/worldcoin.jpeg?1696529903",
+    "precio": 0.256785,
+    "cap": 989638498.0,
+    "volumen": 112268024.0,
+    "rank": 65,
+    "var_24h_%": -2.09,
+    "var_7d_%": 16.94,
+    "var_30d_%": 14.74,
+    "tecnico": {
+     "rsi14": 57.3,
+     "macd_cruce": "alcista",
+     "volumen_vs_prom20": 0.93,
+     "dist_max_200d_%": -61.8,
+     "dias_de_historia": 201,
+     "sobre_sma20": true,
+     "sobre_sma50": true,
+     "sobre_sma200": false
+    },
+    "percepcion": {
+     "votos_positivos_%": 100.0,
      "usuarios_watchlist": 104402,
      "categorias": [
       "Smart Contract Platform",
@@ -52,69 +202,30 @@
     "fundamental_defillama": {}
    },
    {
-    "id": "venice-token",
-    "nombre": "Venice Token",
-    "simbolo": "VVV",
-    "imagen": "https://coin-images.coingecko.com/coins/images/54023/large/VVV_Token_Transparent.png?1741856877",
-    "precio": 34.44,
-    "cap": 1712178238.0,
-    "volumen": 64246416.0,
-    "rank": 47,
-    "var_24h_%": 14.24,
-    "var_7d_%": 29.0,
-    "var_30d_%": 30.5,
-    "tecnico": {
-     "rsi14": 70.6,
-     "macd_cruce": "alcista",
-     "volumen_vs_prom20": 1.47,
-     "dist_max_200d_%": 0.0,
-     "dias_de_historia": 201,
-     "sobre_sma20": true,
-     "sobre_sma50": true,
-     "sobre_sma200": true
-    },
-    "percepcion": {
-     "votos_positivos_%": 60.0,
-     "usuarios_watchlist": 29961,
-     "categorias": [
-      "Artificial Intelligence (AI)",
-      "Base Ecosystem",
-      "AI Agents",
-      "AI Applications"
-     ],
-     "commits_4_semanas": null
-    },
-    "en_trending": true,
-    "fundamental_defillama": {
-     "fees_24h": 42104,
-     "fees_30d": 1564226
-    }
-   },
-   {
     "id": "ethena",
     "nombre": "Ethena",
     "simbolo": "ENA",
     "imagen": "https://coin-images.coingecko.com/coins/images/36530/large/ethena.png?1711701436",
-    "precio": 0.13296,
-    "cap": 1807431448.0,
-    "volumen": 384134429.0,
-    "rank": 42,
-    "var_24h_%": 10.6,
-    "var_7d_%": 18.21,
-    "var_30d_%": 34.08,
+    "precio": 0.128327,
+    "cap": 1744443480.0,
+    "volumen": 279678908.0,
+    "rank": 44,
+    "var_24h_%": -2.75,
+    "var_7d_%": 13.46,
+    "var_30d_%": 39.43,
     "tecnico": {
-     "rsi14": 62.4,
+     "rsi14": 59.6,
      "macd_cruce": "alcista",
-     "volumen_vs_prom20": 1.31,
-     "dist_max_200d_%": -51.3,
+     "volumen_vs_prom20": 1.0,
+     "dist_max_200d_%": -52.8,
      "dias_de_historia": 201,
      "sobre_sma20": true,
      "sobre_sma50": true,
-     "sobre_sma200": true
+     "sobre_sma200": false
     },
     "percepcion": {
-     "votos_positivos_%": 90.91,
-     "usuarios_watchlist": 120152,
+     "votos_positivos_%": 100.0,
+     "usuarios_watchlist": 120188,
      "categorias": [
       "Decentralized Finance (DeFi)",
       "Binance Launchpool",
@@ -125,388 +236,10 @@
     },
     "en_trending": false,
     "fundamental_defillama": {
-     "tvl": 5433426601,
-     "tvl_var_7d_%": 7.2,
-     "fees_24h": 10041,
-     "fees_30d": 19283861.589999996
-    }
-   },
-   {
-    "id": "pump-fun",
-    "nombre": "Pump.fun",
-    "simbolo": "PUMP",
-    "imagen": "https://coin-images.coingecko.com/coins/images/67164/large/pump.jpg?1751949376",
-    "precio": 0.00299168,
-    "cap": 1039660759.0,
-    "volumen": 162408295.0,
-    "rank": 63,
-    "var_24h_%": 16.16,
-    "var_7d_%": 17.55,
-    "var_30d_%": 22.07,
-    "tecnico": {
-     "rsi14": 59.9,
-     "macd_cruce": "alcista",
-     "volumen_vs_prom20": 2.13,
-     "dist_max_200d_%": -54.3,
-     "dias_de_historia": 201,
-     "sobre_sma20": true,
-     "sobre_sma50": true,
-     "sobre_sma200": false
-    },
-    "percepcion": {
-     "votos_positivos_%": 35.29,
-     "usuarios_watchlist": 70211,
-     "categorias": [
-      "Decentralized Exchange (DEX)",
-      "Exchange-based Tokens",
-      "SocialFi",
-      "Decentralized Finance (DeFi)"
-     ],
-     "commits_4_semanas": null
-    },
-    "en_trending": true,
-    "fundamental_defillama": {}
-   },
-   {
-    "id": "zcash",
-    "nombre": "Zcash",
-    "simbolo": "ZEC",
-    "imagen": "https://coin-images.coingecko.com/coins/images/486/large/Brandmark-Yellow_%281%29.png?1785810558",
-    "precio": 759.71,
-    "cap": 12991665213.0,
-    "volumen": 903840716.0,
-    "rank": 11,
-    "var_24h_%": 4.7,
-    "var_7d_%": 13.64,
-    "var_30d_%": 1.67,
-    "tecnico": {
-     "rsi14": 50.9,
-     "macd_cruce": "alcista",
-     "volumen_vs_prom20": 1.24,
-     "dist_max_200d_%": -54.1,
-     "dias_de_historia": 201,
-     "sobre_sma20": true,
-     "sobre_sma50": false,
-     "sobre_sma200": false
-    },
-    "percepcion": {
-     "votos_positivos_%": 62.0,
-     "usuarios_watchlist": 177671,
-     "categorias": [
-      "Smart Contract Platform",
-      "Privacy Coins",
-      "Layer 1 (L1)",
-      "Zero Knowledge (ZK)"
-     ],
-     "commits_4_semanas": null
-    },
-    "en_trending": true,
-    "fundamental_defillama": {}
-   },
-   {
-    "id": "uniswap",
-    "nombre": "Uniswap",
-    "simbolo": "UNI",
-    "imagen": "https://coin-images.coingecko.com/coins/images/12504/large/uniswap-logo.png?1720676669",
-    "precio": 4.49,
-    "cap": 2717964144.0,
-    "volumen": 189239259.0,
-    "rank": 28,
-    "var_24h_%": 6.77,
-    "var_7d_%": 11.67,
-    "var_30d_%": -6.18,
-    "tecnico": {
-     "rsi14": 52.6,
-     "macd_cruce": "alcista",
-     "volumen_vs_prom20": 0.84,
-     "dist_max_200d_%": -56.3,
-     "dias_de_historia": 201,
-     "sobre_sma20": true,
-     "sobre_sma50": false,
-     "sobre_sma200": false
-    },
-    "percepcion": {
-     "votos_positivos_%": 75.0,
-     "usuarios_watchlist": 316978,
-     "categorias": [
-      "Decentralized Exchange (DEX)",
-      "Exchange-based Tokens",
-      "Decentralized Finance (DeFi)",
-      "Yield Farming"
-     ],
-     "commits_4_semanas": null
-    },
-    "en_trending": false,
-    "fundamental_defillama": {
-     "tvl": 2661549750,
-     "tvl_var_7d_%": 6.8,
-     "fees_24h": 1525907.94,
-     "fees_30d": 50139333.870000005
-    }
-   },
-   {
-    "id": "ethereum",
-    "nombre": "Ethereum",
-    "simbolo": "ETH",
-    "imagen": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628",
-    "precio": 1568.49,
-    "cap": 191877123364.0,
-    "volumen": 9397580012.0,
-    "rank": 2,
-    "var_24h_%": 3.9,
-    "var_7d_%": 9.45,
-    "var_30d_%": -7.83,
-    "tecnico": {
-     "rsi14": 51.7,
-     "macd_cruce": "alcista",
-     "volumen_vs_prom20": 0.82,
-     "dist_max_200d_%": -43.4,
-     "dias_de_historia": 201,
-     "sobre_sma20": true,
-     "sobre_sma50": false,
-     "sobre_sma200": false
-    },
-    "percepcion": {
-     "votos_positivos_%": 85.37,
-     "usuarios_watchlist": 2018174,
-     "categorias": [
-      "Smart Contract Platform",
-      "Layer 1 (L1)",
-      "Ethereum Ecosystem",
-      "FTX Holdings"
-     ],
-     "commits_4_semanas": null
-    },
-    "en_trending": false,
-    "fundamental_defillama": {}
-   },
-   {
-    "id": "dogecoin",
-    "nombre": "Dogecoin",
-    "simbolo": "DOGE",
-    "imagen": "https://coin-images.coingecko.com/coins/images/5/large/dogecoin.png?1696501409",
-    "precio": 0.050338,
-    "cap": 7913370000.0,
-    "volumen": 429725379.0,
-    "rank": 13,
-    "var_24h_%": 2.61,
-    "var_7d_%": 9.01,
-    "var_30d_%": -10.31,
-    "tecnico": {
-     "rsi14": 48.8,
-     "macd_cruce": "alcista",
-     "volumen_vs_prom20": 0.94,
-     "dist_max_200d_%": -49.9,
-     "dias_de_historia": 201,
-     "sobre_sma20": true,
-     "sobre_sma50": false,
-     "sobre_sma200": false
-    },
-    "percepcion": {
-     "votos_positivos_%": 62.5,
-     "usuarios_watchlist": 883958,
-     "categorias": [
-      "Smart Contract Platform",
-      "Meme",
-      "Dog-Themed",
-      "Elon Musk-Inspired"
-     ],
-     "commits_4_semanas": null
-    },
-    "en_trending": false,
-    "fundamental_defillama": {}
-   },
-   {
-    "id": "solana",
-    "nombre": "Solana",
-    "simbolo": "SOL",
-    "imagen": "https://coin-images.coingecko.com/coins/images/4128/large/solana.png?1718769756",
-    "precio": 60.56,
-    "cap": 36123394811.0,
-    "volumen": 2464234094.0,
-    "rank": 7,
-    "var_24h_%": 3.38,
-    "var_7d_%": 6.35,
-    "var_30d_%": -14.46,
-    "tecnico": {
-     "rsi14": 46.8,
-     "macd_cruce": "alcista",
-     "volumen_vs_prom20": 0.84,
-     "dist_max_200d_%": -50.3,
-     "dias_de_historia": 201,
-     "sobre_sma20": true,
-     "sobre_sma50": false,
-     "sobre_sma200": false
-    },
-    "percepcion": {
-     "votos_positivos_%": 66.67,
-     "usuarios_watchlist": 1369236,
-     "categorias": [
-      "Smart Contract Platform",
-      "Solana Ecosystem",
-      "Layer 1 (L1)",
-      "FTX Holdings"
-     ],
-     "commits_4_semanas": null
-    },
-    "en_trending": true,
-    "fundamental_defillama": {
-     "fees_24h": 310664,
-     "fees_30d": 9734660
-    }
-   },
-   {
-    "id": "bittensor",
-    "nombre": "Bittensor",
-    "simbolo": "TAO",
-    "imagen": "https://coin-images.coingecko.com/coins/images/28452/large/ARUsPeNQ_400x400.jpeg?1696527447",
-    "precio": 169.32,
-    "cap": 1986699524.0,
-    "volumen": 89085387.0,
-    "rank": 39,
-    "var_24h_%": 4.34,
-    "var_7d_%": 5.57,
-    "var_30d_%": -7.93,
-    "tecnico": {
-     "rsi14": 51.6,
-     "macd_cruce": "alcista",
-     "volumen_vs_prom20": 0.82,
-     "dist_max_200d_%": -47.4,
-     "dias_de_historia": 201,
-     "sobre_sma20": true,
-     "sobre_sma50": false,
-     "sobre_sma200": false
-    },
-    "percepcion": {
-     "votos_positivos_%": 54.29,
-     "usuarios_watchlist": 208734,
-     "categorias": [
-      "Artificial Intelligence (AI)",
-      "Smart Contract Platform",
-      "Layer 1 (L1)",
-      "DePIN"
-     ],
-     "commits_4_semanas": null
-    },
-    "en_trending": true,
-    "fundamental_defillama": {}
-   },
-   {
-    "id": "hyperliquid",
-    "nombre": "Hyperliquid",
-    "simbolo": "HYPE",
-    "imagen": "https://coin-images.coingecko.com/coins/images/50882/large/hyperliquid.jpg?1729431300",
-    "precio": 69.45,
-    "cap": 16330431351.0,
-    "volumen": 728947583.0,
-    "rank": 10,
-    "var_24h_%": 5.16,
-    "var_7d_%": 5.15,
-    "var_30d_%": 9.76,
-    "tecnico": {
-     "rsi14": 58.7,
-     "macd_cruce": "alcista",
-     "volumen_vs_prom20": 0.86,
-     "dist_max_200d_%": -28.7,
-     "dias_de_historia": 201,
-     "sobre_sma20": true,
-     "sobre_sma50": true,
-     "sobre_sma200": false
-    },
-    "percepcion": {
-     "votos_positivos_%": 43.75,
-     "usuarios_watchlist": 219620,
-     "categorias": [
-      "Decentralized Exchange (DEX)",
-      "Smart Contract Platform",
-      "Exchange-based Tokens",
-      "Decentralized Finance (DeFi)"
-     ],
-     "commits_4_semanas": null
-    },
-    "en_trending": true,
-    "fundamental_defillama": {
-     "tvl": 7277592650,
-     "tvl_var_7d_%": 1.1,
-     "fees_24h": 3117040,
-     "fees_30d": 114667484
-    }
-   },
-   {
-    "id": "ripple",
-    "nombre": "XRP",
-    "simbolo": "XRP",
-    "imagen": "https://coin-images.coingecko.com/coins/images/44/large/xrp-symbol-white-128.png?1696501442",
-    "precio": 0.791444,
-    "cap": 50451855937.0,
-    "volumen": 1800321531.0,
-    "rank": 6,
-    "var_24h_%": 4.01,
-    "var_7d_%": 2.67,
-    "var_30d_%": -15.65,
-    "tecnico": {
-     "rsi14": 44.8,
-     "macd_cruce": "alcista",
-     "volumen_vs_prom20": 1.23,
-     "dist_max_200d_%": -49.6,
-     "dias_de_historia": 201,
-     "sobre_sma20": true,
-     "sobre_sma50": false,
-     "sobre_sma200": false
-    },
-    "percepcion": {
-     "votos_positivos_%": 49.12,
-     "usuarios_watchlist": 1110922,
-     "categorias": [
-      "Smart Contract Platform",
-      "Layer 1 (L1)",
-      "FTX Holdings",
-      "Pantera Capital Portfolio"
-     ],
-     "commits_4_semanas": null
-    },
-    "en_trending": true,
-    "fundamental_defillama": {}
-   },
-   {
-    "id": "aave",
-    "nombre": "Aave",
-    "simbolo": "AAVE",
-    "imagen": "https://coin-images.coingecko.com/coins/images/12645/large/aave-token-round.png?1720472354",
-    "precio": 94.77,
-    "cap": 1463842396.0,
-    "volumen": 115931540.0,
-    "rank": 52,
-    "var_24h_%": 5.8,
-    "var_7d_%": 2.8,
-    "var_30d_%": -1.05,
-    "tecnico": {
-     "rsi14": 51.4,
-     "macd_cruce": "alcista",
-     "volumen_vs_prom20": 0.8,
-     "dist_max_200d_%": -48.6,
-     "dias_de_historia": 201,
-     "sobre_sma20": true,
-     "sobre_sma50": false,
-     "sobre_sma200": false
-    },
-    "percepcion": {
-     "votos_positivos_%": 100.0,
-     "usuarios_watchlist": 257147,
-     "categorias": [
-      "Decentralized Finance (DeFi)",
-      "Yield Farming",
-      "BNB Chain Ecosystem",
-      "Lending/Borrowing Protocols"
-     ],
-     "commits_4_semanas": null
-    },
-    "en_trending": true,
-    "fundamental_defillama": {
-     "tvl": 14106850802,
-     "tvl_var_7d_%": 6.0,
-     "fees_24h": 981728,
-     "fees_30d": 83640609
+     "tvl": 5442582118,
+     "tvl_var_7d_%": 6.9,
+     "fees_24h": 3488419,
+     "fees_30d": 23842669.589999996
     }
    },
    {
@@ -514,26 +247,26 @@
     "nombre": "Bitcoin",
     "simbolo": "BTC",
     "imagen": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400",
-    "precio": 48583.0,
-    "cap": 977701111949.0,
-    "volumen": 27553137099.0,
+    "precio": 49288.0,
+    "cap": 991897047770.0,
+    "volumen": 35235529570.0,
     "rank": 1,
-    "var_24h_%": 3.5,
-    "var_7d_%": 6.04,
-    "var_30d_%": -19.71,
+    "var_24h_%": -0.15,
+    "var_7d_%": 12.26,
+    "var_30d_%": -14.74,
     "tecnico": {
-     "rsi14": 45.8,
+     "rsi14": 47.8,
      "macd_cruce": "alcista",
-     "volumen_vs_prom20": 0.84,
-     "dist_max_200d_%": -43.9,
+     "volumen_vs_prom20": 1.16,
+     "dist_max_200d_%": -43.0,
      "dias_de_historia": 201,
      "sobre_sma20": true,
      "sobre_sma50": false,
      "sobre_sma200": false
     },
     "percepcion": {
-     "votos_positivos_%": 74.22,
-     "usuarios_watchlist": 2508692,
+     "votos_positivos_%": 83.6,
+     "usuarios_watchlist": 2509360,
      "categorias": [
       "Smart Contract Platform",
       "Layer 1 (L1)",
@@ -544,64 +277,332 @@
     },
     "en_trending": true,
     "fundamental_defillama": {
-     "fees_24h": 128395,
-     "fees_30d": 5392310
+     "fees_24h": 160331,
+     "fees_30d": 5381334
+    }
+   },
+   {
+    "id": "uniswap",
+    "nombre": "Uniswap",
+    "simbolo": "UNI",
+    "imagen": "https://coin-images.coingecko.com/coins/images/12504/large/uniswap-logo.png?1720676669",
+    "precio": 4.44,
+    "cap": 2688624706.0,
+    "volumen": 196731916.0,
+    "rank": 28,
+    "var_24h_%": -0.75,
+    "var_7d_%": 11.94,
+    "var_30d_%": -0.08,
+    "tecnico": {
+     "rsi14": 51.7,
+     "macd_cruce": "alcista",
+     "volumen_vs_prom20": 0.93,
+     "dist_max_200d_%": -56.6,
+     "dias_de_historia": 201,
+     "sobre_sma20": true,
+     "sobre_sma50": false,
+     "sobre_sma200": false
+    },
+    "percepcion": {
+     "votos_positivos_%": 100.0,
+     "usuarios_watchlist": 317037,
+     "categorias": [
+      "Decentralized Exchange (DEX)",
+      "Exchange-based Tokens",
+      "Decentralized Finance (DeFi)",
+      "Yield Farming"
+     ],
+     "commits_4_semanas": null
+    },
+    "en_trending": false,
+    "fundamental_defillama": {
+     "tvl": 2697865672,
+     "tvl_var_7d_%": 6.8,
+     "fees_24h": 1797210,
+     "fees_30d": 50431775.120000005
+    }
+   },
+   {
+    "id": "solana",
+    "nombre": "Solana",
+    "simbolo": "SOL",
+    "imagen": "https://coin-images.coingecko.com/coins/images/4128/large/solana.png?1718769756",
+    "precio": 60.92,
+    "cap": 36344245798.0,
+    "volumen": 2731754323.0,
+    "rank": 7,
+    "var_24h_%": -1.15,
+    "var_7d_%": 11.45,
+    "var_30d_%": -8.53,
+    "tecnico": {
+     "rsi14": 47.3,
+     "macd_cruce": "alcista",
+     "volumen_vs_prom20": 0.99,
+     "dist_max_200d_%": -50.1,
+     "dias_de_historia": 201,
+     "sobre_sma20": true,
+     "sobre_sma50": false,
+     "sobre_sma200": false
+    },
+    "percepcion": {
+     "votos_positivos_%": 72.41,
+     "usuarios_watchlist": 1369565,
+     "categorias": [
+      "Smart Contract Platform",
+      "Solana Ecosystem",
+      "Layer 1 (L1)",
+      "FTX Holdings"
+     ],
+     "commits_4_semanas": null
+    },
+    "en_trending": true,
+    "fundamental_defillama": {
+     "fees_24h": 294257,
+     "fees_30d": 9662960
+    }
+   },
+   {
+    "id": "pepe",
+    "nombre": "Pepe",
+    "simbolo": "PEPE",
+    "imagen": "https://coin-images.coingecko.com/coins/images/29850/large/pepe-token.jpeg?1696528776",
+    "precio": 3.91e-06,
+    "cap": 1643307274.0,
+    "volumen": 254596735.0,
+    "rank": 47,
+    "var_24h_%": -0.81,
+    "var_7d_%": 5.2,
+    "var_30d_%": 18.56,
+    "tecnico": {
+     "rsi14": 54.1,
+     "macd_cruce": "alcista",
+     "volumen_vs_prom20": 0.88,
+     "dist_max_200d_%": -27.5,
+     "dias_de_historia": 201,
+     "sobre_sma20": true,
+     "sobre_sma50": true,
+     "sobre_sma200": true
+    },
+    "percepcion": {
+     "votos_positivos_%": 90.91,
+     "usuarios_watchlist": 398232,
+     "categorias": [
+      "BNB Chain Ecosystem",
+      "Solana Ecosystem",
+      "Avalanche Ecosystem",
+      "Meme"
+     ],
+     "commits_4_semanas": null
+    },
+    "en_trending": true,
+    "fundamental_defillama": {}
+   },
+   {
+    "id": "ethereum",
+    "nombre": "Ethereum",
+    "simbolo": "ETH",
+    "imagen": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628",
+    "precio": 1568.29,
+    "cap": 191856942617.0,
+    "volumen": 11229014811.0,
+    "rank": 2,
+    "var_24h_%": -0.86,
+    "var_7d_%": 10.55,
+    "var_30d_%": -3.32,
+    "tecnico": {
+     "rsi14": 51.6,
+     "macd_cruce": "alcista",
+     "volumen_vs_prom20": 1.08,
+     "dist_max_200d_%": -43.5,
+     "dias_de_historia": 201,
+     "sobre_sma20": true,
+     "sobre_sma50": false,
+     "sobre_sma200": false
+    },
+    "percepcion": {
+     "votos_positivos_%": 92.73,
+     "usuarios_watchlist": 2018490,
+     "categorias": [
+      "Smart Contract Platform",
+      "Layer 1 (L1)",
+      "Ethereum Ecosystem",
+      "FTX Holdings"
+     ],
+     "commits_4_semanas": null
+    },
+    "en_trending": true,
+    "fundamental_defillama": {}
+   },
+   {
+    "id": "internet-computer",
+    "nombre": "Internet Computer",
+    "simbolo": "ICP",
+    "imagen": "https://coin-images.coingecko.com/coins/images/14495/large/Internet_Computer_logo.png?1696514180",
+    "precio": 1.45,
+    "cap": 813198311.0,
+    "volumen": 24582228.0,
+    "rank": 69,
+    "var_24h_%": -1.76,
+    "var_7d_%": 0.89,
+    "var_30d_%": -24.87,
+    "tecnico": {
+     "rsi14": 38.8,
+     "macd_cruce": "alcista",
+     "volumen_vs_prom20": 0.91,
+     "dist_max_200d_%": -59.6,
+     "dias_de_historia": 201,
+     "sobre_sma20": false,
+     "sobre_sma50": false,
+     "sobre_sma200": false
+    },
+    "percepcion": {
+     "votos_positivos_%": 88.89,
+     "usuarios_watchlist": 212044,
+     "categorias": [
+      "Artificial Intelligence (AI)",
+      "Infrastructure",
+      "Smart Contract Platform",
+      "Layer 1 (L1)"
+     ],
+     "commits_4_semanas": null
+    },
+    "en_trending": true,
+    "fundamental_defillama": {}
+   },
+   {
+    "id": "tron",
+    "nombre": "TRON",
+    "simbolo": "TRX",
+    "imagen": "https://coin-images.coingecko.com/coins/images/1094/large/photo_2026-04-13_09-59-16.png?1776048311",
+    "precio": 0.285667,
+    "cap": 27168380588.0,
+    "volumen": 235525881.0,
+    "rank": 9,
+    "var_24h_%": -0.03,
+    "var_7d_%": 1.99,
+    "var_30d_%": -6.49,
+    "tecnico": {
+     "rsi14": 52.9,
+     "macd_cruce": "alcista",
+     "volumen_vs_prom20": 0.77,
+     "dist_max_200d_%": -18.9,
+     "dias_de_historia": 201,
+     "sobre_sma20": true,
+     "sobre_sma50": false,
+     "sobre_sma200": false
+    },
+    "percepcion": {
+     "votos_positivos_%": 40.0,
+     "usuarios_watchlist": 364857,
+     "categorias": [
+      "Smart Contract Platform",
+      "Layer 1 (L1)",
+      "Alleged SEC Securities",
+      "FTX Holdings"
+     ],
+     "commits_4_semanas": null
+    },
+    "en_trending": true,
+    "fundamental_defillama": {
+     "fees_24h": 741180,
+     "fees_30d": 19475700
+    }
+   },
+   {
+    "id": "hyperliquid",
+    "nombre": "Hyperliquid",
+    "simbolo": "HYPE",
+    "imagen": "https://coin-images.coingecko.com/coins/images/50882/large/hyperliquid.jpg?1729431300",
+    "precio": 68.89,
+    "cap": 16195621230.0,
+    "volumen": 635077658.0,
+    "rank": 10,
+    "var_24h_%": -0.52,
+    "var_7d_%": 8.62,
+    "var_30d_%": 21.09,
+    "tecnico": {
+     "rsi14": 56.8,
+     "macd_cruce": "alcista",
+     "volumen_vs_prom20": 0.82,
+     "dist_max_200d_%": -29.2,
+     "dias_de_historia": 201,
+     "sobre_sma20": true,
+     "sobre_sma50": true,
+     "sobre_sma200": false
+    },
+    "percepcion": {
+     "votos_positivos_%": 39.39,
+     "usuarios_watchlist": 219811,
+     "categorias": [
+      "Decentralized Exchange (DEX)",
+      "Smart Contract Platform",
+      "Exchange-based Tokens",
+      "Decentralized Finance (DeFi)"
+     ],
+     "commits_4_semanas": null
+    },
+    "en_trending": false,
+    "fundamental_defillama": {
+     "tvl": 7319196245,
+     "tvl_var_7d_%": 1.7,
+     "fees_24h": 3167850,
+     "fees_30d": 114439317
     }
    }
   ],
   "acciones": [
    {
-    "ticker": "SA",
-    "empresa": "Seabridge Gold Inc.",
-    "var_%": 14.54,
-    "precio": 24.65,
-    "cap": 2664168448,
-    "volumen": 2154253,
-    "bolsa": "NYSE",
-    "sector": "Basic Materials",
-    "titulares": [
-     "Canadian Stock Market Today: TSX Futures Edge Higher On Softer US Inflation Signal",
-     "Why Seabridge Gold Was a Golden Stock on Wednesday",
-     "Seabridge Gold jumps 12% as British Columbia restores key mining approval",
-     "Seabridge Gold stock jumps as BC reaffirms KSM mine certificate",
-     "Seabridge Gold Inc. (TSX:SEA) KSM Project Reconfirmed as Substantially Started by BC Environmental Assessment Office",
-     "Seabridge Gold (TSX:SEA) Stock Could Look Expensive On Its Earnings Story"
-    ]
-   },
-   {
-    "ticker": "ANT",
-    "empresa": "Anthropic, PBC",
-    "var_%": 10.92,
-    "precio": 152.91,
-    "cap": 2043893383168,
-    "volumen": 151430482,
-    "bolsa": "NasdaqGS",
+    "ticker": "AGLT",
+    "empresa": "Agility Robotics, Inc.",
+    "var_%": 22.83,
+    "precio": 17.86,
+    "cap": 4323725312,
+    "volumen": 12982400,
+    "bolsa": "NasdaqGM",
     "sector": "Technology",
     "titulares": [
-     "The 10 biggest AI moments of 2026, ranked",
-     "The Year Of The Biggest IPO Ever: How SpaceX, ANT And Others Look On Stocktwits",
-     "Anthropic’s Customer Spending Fell 20% Last Christmas: Can It Still Deliver a $22B Quarter?",
-     "Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years",
-     "Could Anthropic Actually Climb 21%? Or Is Citi Totally Wrong?",
-     "Anthropic Adds Trump’s “Super Intelligence” to Its IPO Filing After an SEC Letter"
+     "Santa Delivers Big Gains for Agility Robotics (AGLT) Investors",
+     "Agility Robotics (AGLT) Moves Digit Into Commercial Deployments Ahead Of SPAC Listing",
+     "1 New Under-the-Radar Humanoid Robot Stock Just Blew Past Wall Street’s Price Targets",
+     "How to Play the Agility Robotics Stock Rally After Its 24% Single-Day Surge",
+     "What’s Behind Agility Robotics’ (AGLT) Eye-Popping 57% Rally in Just 3 Days?",
+     "Is a Short Squeeze Brewing in Agility Robotics Stock?"
     ]
    },
    {
-    "ticker": "ALM",
-    "empresa": "Almonty Industries Inc.",
-    "var_%": 10.3,
-    "precio": 9.21,
-    "cap": 2631023616,
-    "volumen": 19028059,
+    "ticker": "ONDS",
+    "empresa": "Ondas Inc.",
+    "var_%": 10.0,
+    "precio": 5.17,
+    "cap": 3093010432,
+    "volumen": 40495148,
     "bolsa": "NasdaqCM",
-    "sector": "Basic Materials",
+    "sector": "Technology",
     "titulares": [
-     "Almonty Industries Stock Jumps as Sangdong Tungsten Plant Reaches Steady State",
-     "Almonty Industries surges as Sangdong mine hits steady-state",
-     "Almonty Stock Joins Russell 2000 As Sangdong Expansion Begins",
-     "Inside Sangdong: How Almonty Brought a Dormant Tungsten Mine Back to Life",
-     "Almonty starts Phase II infrastructure works at Sangdong mine",
-     "5 Undervalued Stocks With Massive Upside Potential Right Now"
+     "Boeing, RTX Rake Up Multi-Million-Dollar Contracts — But Ondas Is The Standout Pick This Week",
+     "Ondas (ONDS) Stock Rockets Higher in a Christmas Rally",
+     "Ondas Soars 10% as Drone Stocks Rally and It Confirms Up to $500 Million Army Contract",
+     "‘We Continue to Invest in New Counter-Drone Technologies,’ Says Ondas CEO Eric Brock. ONDS Just Rose 7% on an Army Deal Worth Up to $500 Million",
+     "ONDS Secures US Army Counter-Drone Contract Worth Up To $500M — A Look At The Key Highlights",
+     "Ondas Secures $60M European Defense Contract: Can It Accelerate Growth?"
+    ]
+   },
+   {
+    "ticker": "GLXY",
+    "empresa": "Galaxy Digital",
+    "var_%": 8.85,
+    "precio": 10.7,
+    "cap": 4127385344,
+    "volumen": 5927825,
+    "bolsa": "NasdaqGS",
+    "sector": "Financial Services",
+    "titulares": [
+     "Galaxy Digital (GLXY) Rallies Into Year-End. Here’s What’s Driving the Gains",
+     "Applied Digital Soars 8% as Gerstner Buys Back Into CoreWeave: “Too Cheap to Ignore”",
+     "What Does Galaxy Digital (GLXY) Owe After The $100 Million Court Ruling?",
+     "$1.2 billion deal turns into $100 million breakup",
+     "Galaxy ordered to pay BitGo $100M over terminated merger",
+     "SEC clears a roadblock for blockchain stocks"
     ]
    }
   ]
