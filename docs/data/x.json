@@ -1,3 +1,81 @@
 {
- "x": null
+ "x": {
+  "ventana_horas": 24,
+  "generado": "2026-12-31T17:47:14.302344+00:00",
+  "publicaciones_leidas": 68,
+  "telegram": 68,
+  "blogs": 0,
+  "resumen": {
+   "titular": "BTC recupera los USD 50.000 con entradas a los ETF, mientras agencias de EE.UU. piden acelerar la migración poscuántica porque avances matemáticos logrados con IA amenazan la criptografía actual.",
+   "sentimiento": "mixto",
+   "temas": [
+    {
+     "titulo": "BTC arriba de USD 50.000: flujos a favor, pero con ventas y shorts para mirar",
+     "resumen": "Los ETF de BTC sumaron USD 50 M en el día y USD 462 M en 7 días, los de ETH unos USD 66 M, y volvieron USD 1.900 M en stablecoins a Binance este mes (antes habían salido USD 11.000 M). Abraxas retiró 2.920 BTC y 42.000 ETH de exchanges, pero entraron 41.999 ETH a Bitfinex y 1.015 BTC a Binance, y algunos traders grandes abrieron o sumaron shorts. Las fuentes no explican qué disparó la suba, y los envíos a exchanges no confirman que se vaya a vender.",
+     "tipo": "hecho",
+     "relevancia": 5,
+     "impacto": "Sesgo de corto plazo alcista para BTC y ETH, con riesgo de volatilidad. En ZEC, ballenas acumulan y el mayor short (unos USD 14 M) está cerca de liquidarse en USD 1.016,18, lo que podría acelerar la suba.",
+     "fuentes": [
+      "Lookonchain",
+      "Whale Alert",
+      "Cointelegraph",
+      "WatcherGuru"
+     ]
+    },
+    {
+     "titulo": "IA y computación cuántica: se pone en duda la criptografía actual",
+     "resumen": "Hecho: cinco agencias de EE.UU., entre ellas NSA, CISA y NIST, pidieron el 30/12 acelerar la migración poscuántica. En Bitcoin se publicaron tres BIP de Waystone (permite seguir usando secp256k1, sin congelar monedas) y Vitalik presentó un plan para Ethereum con EIP-8141. El avance contra curvas elípticas que anuncia Project ManhattAIn es una afirmación del propio equipo, no verificada, y el algoritmo no se publicó.",
+     "tipo": "mixto",
+     "relevancia": 5,
+     "impacto": "Riesgo bajista o de volatilidad para BTC, ETH y alts si aparece una demostración concreta. Lo más expuesto según la advertencia de Justin Drake son los protocolos de privacidad (unos USD 500 M). Polymarket sube de 19% a 35% la chance de una actualización de Bitcoin resistente a cuántica antes de junio de 2027.",
+     "fuentes": [
+      "WuBlockchain",
+      "Cointelegraph",
+      "WatcherGuru",
+      "Whale Alert"
+     ]
+    },
+    {
+     "titulo": "Macro: Fed dura y petróleo en alza por Irán",
+     "resumen": "Según WatcherGuru, casi todos los funcionarios de la Fed ven probable otra suba de tasas. La misma fuente reporta que el petróleo saltó 5%, a USD 80, por temor a nuevos ataques de EE.UU. a Irán, y que Anthropic cayó más de 7,30%. Los tres datos vienen de una sola fuente en este lote.",
+     "tipo": "hecho",
+     "relevancia": 4,
+     "impacto": "Podría favorecer al dólar y al petróleo y presionar a la bolsa (sobre todo tecnológicas), BTC y alts. Es el principal contrapeso al rebote cripto.",
+     "fuentes": [
+      "WatcherGuru"
+     ]
+    },
+    {
+     "titulo": "Ola de hackeos e incidentes de seguridad",
+     "resumen": "Crypto.com informó un incidente en su proveedor ScyllaDB que pudo exponer datos de transacciones, sin riesgo para los fondos según el exchange. Hubo además ciberataques que afectaron a unas 30 financieras italianas y a servicios de documentos en Francia. El exploit de Bittensor ligado a 19 incidentes (Whale Alert) y el récord de USD 10.000 M en robos cripto en 2026 (WatcherGuru) vienen cada uno de una sola fuente.",
+     "tipo": "hecho",
+     "relevancia": 3,
+     "impacto": "Negativo para la confianza, sobre todo en alts y DeFi; puede pesar sobre TAO. No se ve un impacto directo claro sobre BTC.",
+     "fuentes": [
+      "Cointelegraph",
+      "WatcherGuru",
+      "Whale Alert"
+     ]
+    },
+    {
+     "titulo": "Regulación y sanciones cripto",
+     "resumen": "En EE.UU., los emisores de stablecoins de hasta USD 10.000 M podrán optar por un regulador estatal, si Washington aprueba sus reglas. FinCEN postergó al 8/2/2027 la prohibición sobre ciertas transferencias con MEXC, e Irán puso la supervisión cripto bajo su banco central. EE.UU. además incautó USD 475 M en cripto vinculada a Irán para repartirlos entre víctimas.",
+     "tipo": "hecho",
+     "relevancia": 2,
+     "impacto": "Efecto limitado en precios en el corto plazo. Levemente favorable para emisores de stablecoins chicos y alivio temporal para usuarios de MEXC.",
+     "fuentes": [
+      "Cointelegraph",
+      "WuBlockchain",
+      "WatcherGuru"
+     ]
+    }
+   ],
+   "alertas": [
+    "Si tenés fondos en Tornado Cash, RAILGUN o Privacy Pools: Justin Drake recomienda retirarlos apenas sea seguro, porque los ataques podrían llegar en días o semanas. Es una advertencia, no un hackeo confirmado.",
+    "NSA, CISA, NIST y otras agencias de EE.UU. pidieron acelerar la migración poscuántica.",
+    "Crypto.com: posible exposición de datos de transacciones. Ojo con intentos de phishing.",
+    "ZEC: el mayor short está cerca de su precio de liquidación (USD 1.016,18). Riesgo de movimientos bruscos."
+   ]
+  }
+ }
 }
