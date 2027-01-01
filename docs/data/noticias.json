@@ -3,430 +3,276 @@
  "noticias": [
   {
    "fuente": "MarketWatch",
-   "titulo": "My husband, 62, wants to retire and take a trip to Japan. Is it wrong to ask him to wait?",
-   "link": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
-   "ts": 1798739100,
-   "hora": "31/12 17:45 UTC"
-  },
-  {
-   "fuente": "Yahoo Finance",
-   "titulo": "Stock Market Midday, Dec. 31: Markets Slide as Headwinds Mount, Copper Stocks Gain",
-   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-midday-dec-31-markets-slide-as-headwinds-mount-copper-stocks-gain/?.tsrc=rss",
-   "ts": 1798738765,
-   "hora": "31/12 17:39 UTC"
+   "titulo": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "ts": 1798825500,
+   "hora": "01/01 17:45 UTC"
   },
   {
    "fuente": "CNBC",
-   "titulo": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
-   "link": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
-   "ts": 1798738664,
-   "hora": "31/12 17:37 UTC"
-  },
-  {
-   "fuente": "FT",
-   "titulo": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
-   "link": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
-   "ts": 1798738388,
-   "hora": "31/12 17:33 UTC"
+   "titulo": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+   "link": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+   "ts": 1798824130,
+   "hora": "01/01 17:22 UTC"
   },
   {
    "fuente": "MarketWatch",
-   "titulo": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
-   "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-   "ts": 1798738200,
-   "hora": "31/12 17:30 UTC"
+   "titulo": "‘I don’t want to blow this opportunity’: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?",
+   "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+   "ts": 1798824120,
+   "hora": "01/01 17:22 UTC"
+  },
+  {
+   "fuente": "MarketWatch",
+   "titulo": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+   "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+   "ts": 1798823700,
+   "hora": "01/01 17:15 UTC"
   },
   {
    "fuente": "Yahoo Finance",
-   "titulo": "This Overlooked Corner of the Stock Market Beat the S&P 500 Over 35 Years. Is It Time to Buy Again?",
-   "link": "https://www.fool.com/investing/2026/12/31/overlooked-corner-stock-market-beat-sp-500-over-35-years-is-it-time-to-buy-again/?.tsrc=rss",
-   "ts": 1798737602,
-   "hora": "31/12 17:20 UTC"
+   "titulo": "Moderna easily the best S&P 500 stock performer of 2026, Fair Isaac tops losers",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/moderna-easily-best-p-500-170614114.html?.tsrc=rss",
+   "ts": 1798823174,
+   "hora": "01/01 17:06 UTC"
   },
   {
-   "fuente": "CNBC",
-   "titulo": "Copper prices surge as Trump puts 15% tariff on refined product",
-   "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-   "ts": 1798736931,
-   "hora": "31/12 17:08 UTC"
+   "fuente": "Yahoo Finance",
+   "titulo": "If a Bear Market Strikes in 2027, Avoid Making This Costly Mistake",
+   "link": "https://www.fool.com/investing/2027/01/01/if-a-bear-market-strikes-in-2027-avoid-making-this-costly-mistake/?.tsrc=rss",
+   "ts": 1798823101,
+   "hora": "01/01 17:05 UTC"
   },
   {
-   "fuente": "CNBC",
-   "titulo": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-   "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-   "ts": 1798736601,
-   "hora": "31/12 17:03 UTC"
+   "fuente": "Yahoo Finance",
+   "titulo": "Ten Winning Years in a Row Have Turned $1,000 in Eli Lilly Into More Than $18,000",
+   "link": "https://247wallst.com/investing/2027/01/01/ten-winning-years-in-a-row-have-turned-1000-in-eli-lilly-into-more-than-18000/?.tsrc=rss",
+   "ts": 1798822862,
+   "hora": "01/01 17:01 UTC"
   },
   {
-   "fuente": "CNBC",
-   "titulo": "Energy investing outlook for 2027: Four themes to watch",
-   "link": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
-   "ts": 1798736525,
-   "hora": "31/12 17:02 UTC"
+   "fuente": "MarketWatch",
+   "titulo": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+   "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+   "ts": 1798822800,
+   "hora": "01/01 17:00 UTC"
+  },
+  {
+   "fuente": "Yahoo Finance",
+   "titulo": "Wall Street Sees 84% Upside in ServiceNow, One of 2026’s Worst Stocks",
+   "link": "https://247wallst.com/investing/2027/01/01/wall-street-sees-84-upside-in-servicenow-one-of-2026s-worst-stocks/?.tsrc=rss",
+   "ts": 1798822638,
+   "hora": "01/01 16:57 UTC"
+  },
+  {
+   "fuente": "Investing.com",
+   "titulo": "BYD ends 2026 as Brazil’s fourth-largest automaker, nearly doubling market share",
+   "link": "https://www.investing.com/news/stock-market-news/byd-ends-2026-as-brazils-fourthlargest-automaker-nearly-doubling-market-share-5109707",
+   "ts": 1798821739,
+   "hora": "01/01 16:42 UTC"
+  },
+  {
+   "fuente": "Investing.com",
+   "titulo": "Moderna easily the best S&P 500 stock performer of 2026, Fair Isaac tops losers",
+   "link": "https://www.investing.com/news/stock-market-news/moderna-easily-the-best-sp-500-stock-performer-of-2026-fair-isaac-tops-losers-5109706",
+   "ts": 1798821374,
+   "hora": "01/01 16:36 UTC"
+  },
+  {
+   "fuente": "Yahoo Finance",
+   "titulo": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Communications Services Stock.",
+   "link": "https://www.fool.com/investing/2027/01/01/i-m-picking-the-best-stock-in-every-sector-for-2027-here-s-my-top-communications-services-stock/?.tsrc=rss",
+   "ts": 1798821302,
+   "hora": "01/01 16:35 UTC"
+  },
+  {
+   "fuente": "Yahoo Finance",
+   "titulo": "Why Americans Missed Out on The European Stock Market Rally in 2026",
+   "link": "https://beincrypto.com/american-investors-miss-europe-stock-rally/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "ts": 1798819406,
+   "hora": "01/01 16:03 UTC"
+  },
+  {
+   "fuente": "MarketWatch",
+   "titulo": "My friend of 35 years is obsessed with other people’s money. Should I end our friendship in the New Year?",
+   "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+   "ts": 1798819260,
+   "hora": "01/01 16:01 UTC"
+  },
+  {
+   "fuente": "MarketWatch",
+   "titulo": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+   "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+   "ts": 1798819200,
+   "hora": "01/01 16:00 UTC"
+  },
+  {
+   "fuente": "Investing.com",
+   "titulo": "Israel stocks lower at close of trade; TA 35 down 0.09%",
+   "link": "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-009-5109703",
+   "ts": 1798818902,
+   "hora": "01/01 15:55 UTC"
+  },
+  {
+   "fuente": "Yahoo Finance",
+   "titulo": "Is Now the \"Right Time\" to Invest in the S&P 500? Here Are 3 Questions to Find Out.",
+   "link": "https://www.fool.com/investing/2027/01/01/is-now-the-right-time-to-invest-in-the-s-and-p-500-here-are-3-questions-to-find-out/?.tsrc=rss",
+   "ts": 1798818602,
+   "hora": "01/01 15:50 UTC"
+  },
+  {
+   "fuente": "MarketWatch",
+   "titulo": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+   "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+   "ts": 1798818300,
+   "hora": "01/01 15:45 UTC"
   },
   {
    "fuente": "MarketWatch",
    "titulo": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
    "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
-   "ts": 1798736160,
-   "hora": "31/12 16:56 UTC"
-  },
-  {
-   "fuente": "CNBC",
-   "titulo": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-   "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-   "ts": 1798735974,
-   "hora": "31/12 16:52 UTC"
+   "ts": 1798817700,
+   "hora": "01/01 15:35 UTC"
   },
   {
    "fuente": "MarketWatch",
-   "titulo": "Three big things that will shape the U.S. economy in 2027",
-   "link": "https://www.marketwatch.com/story/three-big-things-that-will-shape-the-u-s-economy-in-2027-3e4d2133?mod=mw_rss_topstories",
-   "ts": 1798735920,
-   "hora": "31/12 16:52 UTC"
+   "titulo": "My brother took in our father — but now he’s evicting my two sisters from our family home. What can I do?",
+   "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+   "ts": 1798817520,
+   "hora": "01/01 15:32 UTC"
+  },
+  {
+   "fuente": "Yahoo Finance",
+   "titulo": "Why SentinelOne Stock Jumped This Week",
+   "link": "https://www.fool.com/coverage/market-movers/2027/01/01/why-sentinelone-stock-jumped-this-week/?.tsrc=rss",
+   "ts": 1798817424,
+   "hora": "01/01 15:30 UTC"
+  },
+  {
+   "fuente": "Yahoo Finance",
+   "titulo": "Signet (SIG) Down 12.1% Since Last Earnings Report: Can It Rebound?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/signet-sig-down-12-1-153004813.html?.tsrc=rss",
+   "ts": 1798817404,
+   "hora": "01/01 15:30 UTC"
+  },
+  {
+   "fuente": "Yahoo Finance",
+   "titulo": "Five Below (FIVE) Down 22.9% Since Last Earnings Report: Can It Rebound?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/five-below-five-down-22-153004210.html?.tsrc=rss",
+   "ts": 1798817404,
+   "hora": "01/01 15:30 UTC"
+  },
+  {
+   "fuente": "Yahoo Finance",
+   "titulo": "Netskope (NTSK) Up 18.1% Since Last Earnings Report: Can It Continue?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/netskope-ntsk-18-1-since-153004822.html?.tsrc=rss",
+   "ts": 1798817404,
+   "hora": "01/01 15:30 UTC"
+  },
+  {
+   "fuente": "Yahoo Finance",
+   "titulo": "Donaldson (DCI) Down 7% Since Last Earnings Report: Can It Rebound?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/donaldson-dci-down-7-since-153003765.html?.tsrc=rss",
+   "ts": 1798817403,
+   "hora": "01/01 15:30 UTC"
+  },
+  {
+   "fuente": "Yahoo Finance",
+   "titulo": "Why Is Cracker Barrel (CBRL) Down 13.8% Since Last Earnings Report?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/why-cracker-barrel-cbrl-down-153003783.html?.tsrc=rss",
+   "ts": 1798817403,
+   "hora": "01/01 15:30 UTC"
+  },
+  {
+   "fuente": "Yahoo Finance",
+   "titulo": "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down",
+   "link": "https://247wallst.com/investing/2027/01/01/apple-stock-is-beating-the-sp-500-by-12-points-since-tim-cook-stepped-down/?.tsrc=rss",
+   "ts": 1798816364,
+   "hora": "01/01 15:12 UTC"
   },
   {
    "fuente": "MarketWatch",
-   "titulo": "Why wealth advisers scrambled to get clients into a strategy that  books losses on purpose",
-   "link": "https://www.marketwatch.com/story/why-wealth-advisers-scrambled-to-get-clients-into-a-strategy-that-books-losses-on-purpose-7709e483?mod=mw_rss_topstories",
-   "ts": 1798735620,
-   "hora": "31/12 16:47 UTC"
-  },
-  {
-   "fuente": "MarketWatch",
-   "titulo": "ServiceNow stands out on this list of beaten-down stocks expected to recover in 2027",
-   "link": "https://www.marketwatch.com/story/servicenow-stands-out-on-this-list-of-beaten-down-stocks-expected-to-recover-in-2027-000ed415?mod=mw_rss_topstories",
-   "ts": 1798735380,
-   "hora": "31/12 16:43 UTC"
+   "titulo": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+   "link": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+   "ts": 1798815060,
+   "hora": "01/01 14:51 UTC"
   },
   {
    "fuente": "Investing.com",
-   "titulo": "Wall Street slides on final day of 2026 as oil prices, yields surge",
-   "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-streets-third-straight-decline-5108392",
-   "ts": 1798735292,
-   "hora": "31/12 16:41 UTC"
+   "titulo": "Anthropic to audit data practices, vendor ties after privacy incidents",
+   "link": "https://www.investing.com/news/stock-market-news/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents-5109633",
+   "ts": 1798812741,
+   "hora": "01/01 14:12 UTC"
+  },
+  {
+   "fuente": "Investing.com",
+   "titulo": "Thursday insider buys and sells: Energy, biotech, and more",
+   "link": "https://www.investing.com/news/stock-market-news/thursday-insider-buys-and-sells-energy-biotech-and-more-93CH-5109683",
+   "ts": 1798812086,
+   "hora": "01/01 14:01 UTC"
   },
   {
    "fuente": "Yahoo Finance",
-   "titulo": "Snap Stock's Real Test Is Its February Ad Sales",
-   "link": "https://www.trefis.com/stock/snap/articles/640804/snap-stock-s-real-test-is-its-february-ad-sales/2026-12-31?.tsrc=rss",
-   "ts": 1798735209,
-   "hora": "31/12 16:40 UTC"
+   "titulo": "The Stock Market Is Flashing a Rare Warning Heading Into 2027. Here's What History Says Could Happen Next.",
+   "link": "https://www.fool.com/investing/2027/01/01/the-stock-market-is-flashing-a-rare-warning-heading-into-2027-here-s-what-history-says-could-happen-next/?.tsrc=rss",
+   "ts": 1798810802,
+   "hora": "01/01 13:40 UTC"
   },
   {
-   "fuente": "Yahoo Finance",
-   "titulo": "Can the S&P 500 (SPX) Hit 8,800 in 2027? Here’s Why Evercore Sees Growth Stocks and NVDA Leading",
-   "link": "https://finance.yahoo.com/news/p-500-spx-hit-8-163742007.html?.tsrc=rss",
-   "ts": 1798735062,
-   "hora": "31/12 16:37 UTC"
+   "fuente": "Investing.com",
+   "titulo": "BYD posts weakest sales growth in six years as competition intensifies",
+   "link": "https://www.investing.com/news/stock-market-news/byd-sells-46-million-vehicles-in-2026-as-growth-stays-flat-5109669",
+   "ts": 1798803379,
+   "hora": "01/01 11:36 UTC"
   },
   {
-   "fuente": "Yahoo Finance",
-   "titulo": "Why Applied Digital's Real Test Is In January",
-   "link": "https://www.trefis.com/stock/apld/articles/640806/why-applied-digital-s-real-test-is-in-january/2026-12-31?.tsrc=rss",
-   "ts": 1798734935,
-   "hora": "31/12 16:35 UTC"
+   "fuente": "Investing.com",
+   "titulo": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+   "link": "https://www.investing.com/news/stock-market-news/new-yorks-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours-5109675",
+   "ts": 1798803021,
+   "hora": "01/01 11:30 UTC"
   },
   {
-   "fuente": "Yahoo Finance",
-   "titulo": "Update: US Equity Indexes Fall in Midday Trading Amid Renewed Middle East Tensions",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-midday-163134656.html?.tsrc=rss",
-   "ts": 1798734694,
-   "hora": "31/12 16:31 UTC"
+   "fuente": "Investing.com",
+   "titulo": "NEW YEAR SALE: January’s AI stock picks are LIVE. Unlock them with 55% off",
+   "link": "https://www.investing.com/news/stock-market-news/new-year-sale-januarys-ai-stock-picks-are-live-unlock-them-with-55-off-5109672",
+   "ts": 1798801216,
+   "hora": "01/01 11:00 UTC"
   },
   {
-   "fuente": "Yahoo Finance",
-   "titulo": "Wall Street Bets on a Strong 2027 Despite Cracks in the AI Boom",
-   "link": "https://www.ibtimes.com/wall-street-stock-market-gains-2027-ai-risks-3811474?.tsrc=rss",
-   "ts": 1798734287,
-   "hora": "31/12 16:24 UTC"
+   "fuente": "Investing.com",
+   "titulo": "TotalEnergies to invest $166 mln more in Adani Green JV",
+   "link": "https://www.investing.com/news/stock-market-news/totalenergies-to-invest-166-mln-more-in-adani-green-jv-93CH-5109644",
+   "ts": 1798794233,
+   "hora": "01/01 09:03 UTC"
+  },
+  {
+   "fuente": "CNBC",
+   "titulo": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+   "link": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+   "ts": 1798790730,
+   "hora": "01/01 08:05 UTC"
   },
   {
    "fuente": "Investing.com",
    "titulo": "Some loyal Gucci customers shun brand as company stands by CEO",
    "link": "https://www.investing.com/news/stock-market-news/some-loyal-gucci-customers-shun-brand-as-company-stands-by-ceo-5108918",
-   "ts": 1798734282,
-   "hora": "31/12 16:24 UTC"
+   "ts": 1798790428,
+   "hora": "01/01 08:00 UTC"
   },
   {
    "fuente": "CNBC",
-   "titulo": "New Medicaid work requirements are about to go into effect. Many states are not ready",
-   "link": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html",
-   "ts": 1798734058,
-   "hora": "31/12 16:20 UTC"
-  },
-  {
-   "fuente": "Yahoo Finance",
-   "titulo": "eBay Stock Could Fall Further If The Market Turns",
-   "link": "https://www.trefis.com/stock/ebay/articles/640642/ebay-stock-could-fall-further-if-the-market-turns/2026-12-31?.tsrc=rss",
-   "ts": 1798734005,
-   "hora": "31/12 16:20 UTC"
-  },
-  {
-   "fuente": "CNBC",
-   "titulo": "Stocks drop on final day of 2026 — plus, how our portfolio may change in 2027",
-   "link": "https://www.cnbc.com/investingclub/2026/12/31/stocks-drop-on-final-day-of-2026-plus-how-our-portfolio-may-change-in-2027.html",
-   "ts": 1798733711,
-   "hora": "31/12 16:15 UTC"
-  },
-  {
-   "fuente": "Yahoo Finance",
-   "titulo": "You Missed Moderna's Cheap Price, Not Its Proof",
-   "link": "https://www.trefis.com/stock/mrna/articles/640777/you-missed-moderna-s-cheap-price-not-its-proof/2026-12-31?.tsrc=rss",
-   "ts": 1798733404,
-   "hora": "31/12 16:10 UTC"
-  },
-  {
-   "fuente": "Yahoo Finance",
-   "titulo": "What Are IBM Stock Bears Missing?",
-   "link": "https://www.trefis.com/stock/ibm/articles/640775/what-are-ibm-stock-bears-missing/2026-12-31?.tsrc=rss",
-   "ts": 1798733404,
-   "hora": "31/12 16:10 UTC"
-  },
-  {
-   "fuente": "Yahoo Finance",
-   "titulo": "PPL (PPL) Slips As Valuation Debate Builds, Is The Stock Cheap Or Pricey?",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/ppl-ppl-slips-valuation-debate-160721111.html?.tsrc=rss",
-   "ts": 1798733241,
-   "hora": "31/12 16:07 UTC"
-  },
-  {
-   "fuente": "Investing.com",
-   "titulo": "Earlier activism, AI voting to shape 2027 proxy season, Alliance Advisors says",
-   "link": "https://www.investing.com/news/stock-market-news/earlier-activism-ai-voting-to-shape-2027-proxy-season-alliance-advisors-says-5108915",
-   "ts": 1798732807,
-   "hora": "31/12 16:00 UTC"
-  },
-  {
-   "fuente": "Investing.com",
-   "titulo": "Israel stocks lower at close of trade; TA 35 down 0.80%",
-   "link": "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-080-5108914",
-   "ts": 1798732804,
-   "hora": "31/12 16:00 UTC"
-  },
-  {
-   "fuente": "Investing.com",
-   "titulo": "Why is Bullish stock rallying today?",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-bullish-stock-rallying-today-93CH-5108913",
-   "ts": 1798732740,
-   "hora": "31/12 15:59 UTC"
-  },
-  {
-   "fuente": "Investing.com",
-   "titulo": "Why is Hyperliquid Strategies stock rallying today?",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-hyperliquid-strategies-stock-rallying-today-93CH-5108909",
-   "ts": 1798732618,
-   "hora": "31/12 15:56 UTC"
-  },
-  {
-   "fuente": "Yahoo Finance",
-   "titulo": "What Sent AvePoint Stock Higher?",
-   "link": "https://www.trefis.com/stock/avpt/articles/640796/what-sent-avepoint-stock-higher/2026-12-31?.tsrc=rss",
-   "ts": 1798732505,
-   "hora": "31/12 15:55 UTC"
-  },
-  {
-   "fuente": "Investing.com",
-   "titulo": "Copper miners rise as Trump announces tariffs on refined copper imports",
-   "link": "https://www.investing.com/news/stock-market-news/copper-miners-rise-as-trump-announces-tariffs-on-refined-copper-imports-5108582",
-   "ts": 1798732463,
-   "hora": "31/12 15:54 UTC"
-  },
-  {
-   "fuente": "Yahoo Finance",
-   "titulo": "Is Now The Right Time For Eli Lilly Stock?",
-   "link": "https://www.trefis.com/stock/lly/articles/640793/is-now-the-right-time-for-eli-lilly-stock/2026-12-31?.tsrc=rss",
-   "ts": 1798732205,
-   "hora": "31/12 15:50 UTC"
-  },
-  {
-   "fuente": "Investing.com",
-   "titulo": "Greece stocks higher at close of trade; Athens General Composite up 0.12%",
-   "link": "https://www.investing.com/news/stock-market-news/greece-stocks-higher-at-close-of-trade-athens-general-composite-up-012-5108906",
-   "ts": 1798732203,
-   "hora": "31/12 15:50 UTC"
-  },
-  {
-   "fuente": "Investing.com",
-   "titulo": "BP and ConocoPhillips to rejoin U.S. West Coast oil lobby group",
-   "link": "https://www.investing.com/news/stock-market-news/bp-and-conocophillips-to-rejoin-us-west-coast-oil-lobby-group-5108905",
-   "ts": 1798732194,
-   "hora": "31/12 15:49 UTC"
-  },
-  {
-   "fuente": "Yahoo Finance",
-   "titulo": "Wall Street sees S&P 500 rising in 2027 — but it's split on how high it can go",
-   "link": "https://finance.yahoo.com/markets/article/wall-street-sees-sp-500-rising-in-2027--but-split-on-how-high-it-can-go-154527870.html?.tsrc=rss",
-   "ts": 1798731927,
-   "hora": "31/12 15:45 UTC"
-  },
-  {
-   "fuente": "Yahoo Finance",
-   "titulo": "Why SentinelOne's Losses Matter More Than Its Jump",
-   "link": "https://www.trefis.com/stock/s/articles/640799/why-sentinelone-s-losses-matter-more-than-its-jump/2026-12-31?.tsrc=rss",
-   "ts": 1798731923,
-   "hora": "31/12 15:45 UTC"
-  },
-  {
-   "fuente": "Investing.com",
-   "titulo": "Why is Shopify stock sliding today?",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-shopify-stock-sliding-today-93CH-5108898",
-   "ts": 1798731899,
-   "hora": "31/12 15:44 UTC"
-  },
-  {
-   "fuente": "MarketWatch",
-   "titulo": "U.S. layoffs fell in 2026 to a 57-year low by one measure. There’s good news and bad news.",
-   "link": "https://www.marketwatch.com/story/u-s-layoffs-fell-in-2026-to-a-57-year-low-by-one-measure-theres-good-news-and-bad-news-d9f50c34?mod=mw_rss_topstories",
-   "ts": 1798731420,
-   "hora": "31/12 15:37 UTC"
-  },
-  {
-   "fuente": "MarketWatch",
-   "titulo": "Gucci parent CEO’s leaked remarks about ‘crazy’ consumers show the luxury industry is losing its way",
-   "link": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories",
-   "ts": 1798731120,
-   "hora": "31/12 15:32 UTC"
-  },
-  {
-   "fuente": "CNBC",
-   "titulo": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
-   "link": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
-   "ts": 1798730844,
-   "hora": "31/12 15:27 UTC"
-  },
-  {
-   "fuente": "CNBC",
-   "titulo": "Your boss can put $5,400 toward your student loans in 2027. Here's what to know",
-   "link": "https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html",
-   "ts": 1798730637,
-   "hora": "31/12 15:23 UTC"
-  },
-  {
-   "fuente": "MarketWatch",
-   "titulo": "Medicare says it’s ‘crushing’ waste, fraud and abuse with AI-backed prior authorizations",
-   "link": "https://www.marketwatch.com/story/medicare-says-its-crushing-waste-fraud-and-abuse-with-ai-backed-prior-authorizations-2d4da186?mod=mw_rss_topstories",
-   "ts": 1798729380,
-   "hora": "31/12 15:03 UTC"
-  },
-  {
-   "fuente": "MarketWatch",
-   "titulo": "Should a 35-year-old buy a mobile home? Can you sue your landlord for not fixing the elevator? These were our most-read Dollar Signs columns of 2026.",
-   "link": "https://www.marketwatch.com/story/should-a-35-year-old-buy-a-mobile-home-can-you-sue-your-landlord-for-not-fixing-the-elevator-these-were-our-most-read-dollar-signs-columns-of-2026-277f39c3?mod=mw_rss_topstories",
-   "ts": 1798728360,
-   "hora": "31/12 14:46 UTC"
-  },
-  {
-   "fuente": "CNBC",
-   "titulo": "Nike: Just buy it — for less, says Mike Khouw",
-   "link": "https://www.cnbc.com/2026/12/31/nike-just-buy-it-for-less-says-mike-khouw.html",
-   "ts": 1798723685,
-   "hora": "31/12 13:28 UTC"
-  },
-  {
-   "fuente": "CNBC",
-   "titulo": "Bombshell court ruling takes down one of crypto’s hottest trades",
-   "link": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
-   "ts": 1798720044,
-   "hora": "31/12 12:27 UTC"
+   "titulo": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+   "link": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+   "ts": 1798779661,
+   "hora": "01/01 05:01 UTC"
   },
   {
    "fuente": "FT",
-   "titulo": "Missing the cut: how Wall Street’s bid to revive LIV Golf unravelled",
-   "link": "https://www.ft.com/content/e127fbc7-1ce8-4d12-86cf-592f4e77b16e?syn-25a6b1a6=1",
-   "ts": 1798714807,
-   "hora": "31/12 11:00 UTC"
-  },
-  {
-   "fuente": "FT",
-   "titulo": "Q&A: What happens next if you’re in line for car finance compensation?",
-   "link": "https://www.ft.com/content/11cff6c9-36ff-41e1-82c3-6b03ef95089b",
-   "ts": 1798714782,
-   "hora": "31/12 10:59 UTC"
-  },
-  {
-   "fuente": "FT",
-   "titulo": "Copper surges after Trump imposes new tariff",
-   "link": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
-   "ts": 1798710580,
-   "hora": "31/12 09:49 UTC"
-  },
-  {
-   "fuente": "CNBC",
-   "titulo": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
-   "link": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
-   "ts": 1798696801,
-   "hora": "31/12 06:00 UTC"
-  },
-  {
-   "fuente": "FT",
-   "titulo": "UK stocks’ biggest winners and losers of 2026",
-   "link": "https://www.ft.com/content/cdfd67d5-3ecd-47f8-9827-5bf367d0e473?syn-25a6b1a6=1",
-   "ts": 1798693228,
-   "hora": "31/12 05:00 UTC"
-  },
-  {
-   "fuente": "FT",
-   "titulo": "Humans are still needed as AI credit analysis accelerates",
-   "link": "https://www.ft.com/content/f82cbd14-56ca-46f8-8f42-024631de187a",
-   "ts": 1798693228,
-   "hora": "31/12 05:00 UTC"
-  },
-  {
-   "fuente": "FT",
-   "titulo": "‘Beaten and exhausted’: hedge funds suffer in AI rout",
-   "link": "https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066?syn-25a6b1a6=1",
-   "ts": 1798693227,
-   "hora": "31/12 05:00 UTC"
-  },
-  {
-   "fuente": "FT",
-   "titulo": "Predictions for the world in 2027",
-   "link": "https://www.ft.com/content/04c9176e-7659-44b5-a141-0862b6129a28",
-   "ts": 1798693218,
-   "hora": "31/12 05:00 UTC"
-  },
-  {
-   "fuente": "FT",
-   "titulo": "Fines from UK financial watchdog fall to lowest level since 2007",
-   "link": "https://www.ft.com/content/a4e98f4c-c260-48ee-afb4-e0282dca9de1?syn-25a6b1a6=1",
-   "ts": 1798693218,
-   "hora": "31/12 05:00 UTC"
-  },
-  {
-   "fuente": "FT",
-   "titulo": "Activist short sellers enjoy revival as AI trade unravels",
-   "link": "https://www.ft.com/content/54b703a2-39d9-42c5-94cc-7222caf99e3a?syn-25a6b1a6=1",
-   "ts": 1798693209,
-   "hora": "31/12 05:00 UTC"
-  },
-  {
-   "fuente": "FT",
-   "titulo": "An FT podcast pick: try The Story of Money",
-   "link": "https://www.ft.com/content/0dd9fe1f-6c0c-4161-a581-32fd214a5be9?syn-25a6b1a6=1",
-   "ts": 1798693200,
-   "hora": "31/12 05:00 UTC"
-  },
-  {
-   "fuente": "CNBC",
-   "titulo": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
-   "link": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
-   "ts": 1798687580,
-   "hora": "31/12 03:26 UTC"
-  },
-  {
-   "fuente": "CNBC",
-   "titulo": "China's factory activity contracts for a third straight month",
-   "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
-   "ts": 1798684973,
-   "hora": "31/12 02:42 UTC"
-  },
-  {
-   "fuente": "FT",
-   "titulo": "Top nickel producer Indonesia facing ‘difficult’ choice over output curbs",
-   "link": "https://www.ft.com/content/74505bc9-c973-489b-803c-5b6fa9fcb57a?syn-25a6b1a6=1",
-   "ts": 1798675761,
-   "hora": "31/12 00:09 UTC"
+   "titulo": "Trump says ‘nothing imminent’ on Iran",
+   "link": "https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800",
+   "ts": 1798772123,
+   "hora": "01/01 02:55 UTC"
   }
  ],
  "mercados": [
@@ -440,136 +286,132 @@
   {
    "nombre": "Bono 10 años EE.UU.",
    "ticker": "^TNX",
-   "precio": 5.189,
-   "var_1d": 2.63,
-   "var_semana": 4.39
+   "precio": 5.2,
+   "var_1d": 2.85,
+   "var_semana": 4.61
   },
   {
    "nombre": "S&P 500 (fut.)",
    "ticker": "ES=F",
-   "precio": 7300.25,
-   "var_1d": -1.23,
-   "var_semana": -1.54
+   "precio": 7315.5,
+   "var_1d": -1.03,
+   "var_semana": -1.34
   },
   {
    "nombre": "Nasdaq 100 (fut.)",
    "ticker": "NQ=F",
-   "precio": 27394.0,
-   "var_1d": -1.53,
-   "var_semana": -2.78
+   "precio": 27493.25,
+   "var_1d": -1.17,
+   "var_semana": -2.43
   },
   {
    "nombre": "VIX",
    "ticker": "^VIX",
-   "precio": 18.74,
-   "var_1d": 11.41,
-   "var_semana": 7.76
+   "precio": 17.69,
+   "var_1d": 5.17,
+   "var_semana": 4.06
   },
   {
    "nombre": "Bitcoin",
    "ticker": "BTC-USD",
-   "precio": 49139.9414,
-   "var_1d": -1.6,
-   "var_semana": 2.41
+   "precio": 49132.0312,
+   "var_1d": -0.39,
+   "var_semana": 4.54
   },
   {
    "nombre": "Ethereum",
    "ticker": "ETH-USD",
-   "precio": 1583.08,
-   "var_1d": -0.72,
-   "var_semana": 2.46
+   "precio": 1617.02,
+   "var_1d": 1.21,
+   "var_semana": 6.1
   },
   {
    "nombre": "Oro",
    "ticker": "GC=F",
-   "precio": 3593.7,
-   "var_1d": 1.7,
-   "var_semana": -1.16
+   "precio": 3596.7,
+   "var_1d": 1.79,
+   "var_semana": -1.08
   },
   {
    "nombre": "Petróleo WTI",
    "ticker": "CL=F",
-   "precio": 80.94,
-   "var_1d": 6.0,
-   "var_semana": -1.22
+   "precio": 80.87,
+   "var_1d": 5.91,
+   "var_semana": -1.31
   },
   {
    "nombre": "EUR/USD",
    "ticker": "EURUSD=X",
-   "precio": 1.0549,
-   "var_1d": -0.76,
-   "var_semana": -1.7
+   "precio": 1.0552,
+   "var_1d": -0.43,
+   "var_semana": -1.21
   },
   {
    "nombre": "USD/JPY",
    "ticker": "JPY=X",
-   "precio": 162.857,
-   "var_1d": 0.07,
-   "var_semana": 0.84
+   "precio": 162.55,
+   "var_1d": 0.08,
+   "var_semana": 0.53
   }
  ],
  "analisis": {
-  "titular": "El petróleo salta 6% porque Trump evalúa nuevos ataques a Irán: suben las tasas y el dólar, y cae la bolsa en el último día de 2026.",
-  "resumen": "El 10 años está en 5,19% (unos 13 pb en el día y 22 pb en la semana) y el DXY en 107,44. El Nasdaq futuro cae 1,53%, el S&P 1,23% y el VIX sube a 18,74. La lectura probable es que el mercado teme más inflación por la energía; el oro (+1,7%) sugiere además búsqueda de cobertura. Es fin de año y mañana es feriado, así que la liquidez fina puede exagerar los movimientos.",
+  "titular": "Feriado de Año Nuevo: lo que pesa para la próxima rueda es el salto del 10 años a 5,20% con el Nasdaq en baja y el dólar firme.",
+  "resumen": "Hoy, viernes 1/1, no hay datos en el calendario y Wall Street y los Treasuries están cerrados, así que tomá sus precios como última referencia; Bitcoin sigue operando. En la semana el rendimiento a 10 años subió 4,61% en términos relativos (unos 23 pb), el DXY 1,21% y el Nasdaq cayó 2,43%. El WTI saltó 5,91% en el día y el oro 1,79%, pero los titulares recibidos no explican esos movimientos. Bitcoin viene aparte, con +4,54% semanal.",
   "sesgo": "risk-off",
   "mueve_mercado": [
    {
-    "tema": "Posibles nuevos ataques de EE.UU. a Irán",
+    "tema": "Salto del rendimiento del 10 años a 5,20%",
     "puntaje": 5,
-    "por_que": "El WTI sube 6% a 80,94 y reaviva el riesgo inflacionario y geopolítico. Es un reporte de que Trump lo está evaluando, no una decisión confirmada.",
-    "activos": "Si escala: petróleo, rendimientos y dólar arriba; Nasdaq y Bitcoin abajo. Si se descarta: probable reversión."
+    "por_que": "Subió unos 14 pb en un día, encarece la valuación de las acciones y sostiene al dólar. No hay un titular que explique la causa.",
+    "activos": "Si sigue subiendo en la próxima rueda: DXY arriba, Nasdaq y bonos (precio) abajo, presión sobre Bitcoin. Si revierte, alivio para el Nasdaq."
    },
    {
-    "tema": "Salto del rendimiento a 10 años a 5,19%",
-    "puntaje": 5,
-    "por_que": "Una tasa larga en alza endurece las condiciones financieras y pega en las valuaciones de crecimiento.",
-    "activos": "Presiona precios de bonos y Nasdaq; apoya al dólar (EUR/USD 1,0549, -0,76%). Riesgo para Bitcoin."
+    "tema": "Irán y petróleo",
+    "puntaje": 4,
+    "por_que": "WTI +5,91% en el día. Trump dice que no hay 'nada inminente' (FT) y CNBC recoge que los expertos ven un estancamiento prolongado. Hay riesgo de titulares durante el fin de semana.",
+    "activos": "Escalada: petróleo, oro, dólar y rendimientos probablemente arriba, Nasdaq y Bitcoin abajo (en un pánico los bonos pueden actuar de refugio y bajar el rendimiento). Distensión: petróleo abajo y alivio para el riesgo."
    },
    {
-    "tema": "Grietas en el trade de inteligencia artificial",
+    "tema": "Dólar firme",
     "puntaje": 3,
-    "por_que": "El FT reporta golpes a hedge funds y un regreso de los vendedores en corto. El Nasdaq acumula -2,78% en la semana, peor que el S&P (-1,54%).",
-    "activos": "Sesgo bajista para el Nasdaq, sobre todo si las tasas siguen altas."
+    "por_que": "DXY 107,44 (+1,21% semanal), EUR/USD 1,0552 y USD/JPY 162,55.",
+    "activos": "Favorece al dólar mientras acompañen las tasas. Es un viento en contra para Nasdaq y Bitcoin."
    },
    {
-    "tema": "Liquidez de fin de año y feriado del 1/1",
+    "tema": "Debilidad del Nasdaq",
     "puntaje": 3,
-    "por_que": "Con poco volumen, un titular sobre Irán puede mover de más. Bitcoin sigue operando con los mercados tradicionales cerrados.",
-    "activos": "Riesgo de gaps en dólar, bonos y Nasdaq a la reapertura; Bitcoin puede anticipar el humor."
+    "por_que": "Cae más que el S&P en la semana (-2,43% contra -1,34%). El VIX en 17,69 sube, pero no muestra pánico.",
+    "activos": "Sesgo bajista para el Nasdaq mientras las tasas no aflojen."
    },
    {
-    "tema": "Arancel de 15% al cobre refinado",
-    "puntaje": 2,
-    "por_que": "Dispara el cobre y las mineras, y suma algo de presión inflacionaria y comercial.",
-    "activos": "Impacto directo en cobre; marginalmente alcista para rendimientos."
+    "tema": "Bitcoin desacoplado, con mercado tradicional cerrado",
+    "puntaje": 3,
+    "por_que": "Está en 49.132, -0,39% en el día y +4,54% semanal pese a la suba de tasas y del dólar. Es lo único de tu cartera que opera hoy y el fin de semana.",
+    "activos": "La fortaleza relativa es positiva, pero puede reaccionar primero a noticias de Irán. Cuidado con la probable baja liquidez del feriado."
    },
    {
-    "tema": "China: fábricas en contracción y ensayo militar sobre Taiwán",
+    "tema": "Regulación de IA en Nueva York (RAISE Act)",
     "puntaje": 2,
-    "por_que": "Tercer mes de contracción industrial, más un informe del Pentágono sobre ensayos para frenar a fuerzas de EE.UU. Suman riesgo de fondo, sin un disparador inmediato a la vista.",
-    "activos": "Leve sesgo risk-off: apoya al dólar y pesa sobre tecnológicas."
-   },
-   {
-    "tema": "Fallo judicial contra una operación popular en cripto",
-    "puntaje": 2,
-    "por_que": "CNBC lo presenta como relevante, pero el titular no dice qué operación ni su alcance.",
-    "activos": "Posible ruido para Bitcoin y el sector cripto; leer la nota antes de operar. BTC en 49.140 (-1,6% en el día, +2,41% en la semana)."
+    "por_que": "Entra en vigor hoy y exige reportar incidentes críticos en 72 horas. No se ve un impacto inmediato en resultados.",
+    "activos": "Riesgo regulatorio leve para las tecnológicas del Nasdaq."
    }
   ],
   "datos_clave": [],
   "ruido": [
-   "Consultas de finanzas personales (retiro, herencias, asesores, alquileres): no mueven precios.",
-   "Notas de acciones puntuales (Snap, eBay, IBM, Eli Lilly, Nike, Shopify, etc.): impacto acotado a cada papel.",
-   "Pronósticos para 2027 (S&P, vivienda, energía, economía): opinión, sin disparador para hoy.",
-   "Gucci, LIV Golf, financiación de autos y multas en Reino Unido: irrelevantes para estos activos.",
-   "Récord de hackeos cripto en 2026: balance anual, sin un evento nuevo que opere hoy.",
-   "Despidos en EE.UU. en mínimos de 57 años según una medida: balance anual, relevancia menor para hoy."
+   "Consultas de finanzas personales de MarketWatch (herencias, jubilación, familia): no afectan precios.",
+   "Rankings de 2026 y 'mejores acciones para 2027': retrospectiva u opinión.",
+   "Movimientos de acciones puntuales (SIG, FIVE, NTSK, DCI, CBRL, SentinelOne): sin peso macro.",
+   "'Señal rara de advertencia' y consejos sobre mercado bajista: sin dato nuevo en el titular.",
+   "BYD, Gucci, TotalEnergies/Adani y bolsa de Israel (-0,09%): impacto marginal para tus activos.",
+   "Auditoría de datos de Anthropic: noticia de empresa, sin efecto macro visible.",
+   "El Niño: posible presión sobre fletes y alimentos en 2027; tema de mediano plazo, no para operar hoy.",
+   "Promoción de selección de acciones de Investing.com: publicidad."
   ],
-  "limitaciones": "El calendario llegó vacío: no hay consenso ni datos previos, así que no se arman escenarios de sorpresa; verificar en otra fuente que no haya publicaciones. Falló CoinDesk (error 429), por lo que la cobertura cripto es parcial. Las noticias llegan hasta las 17:45 UTC (14:45 de Montevideo), después del horario de las 7:00: tomar esto como una foto de media rueda. Los precios no traen hora. Se trabajó solo con titulares, sin el texto de las notas. Confirmar el horario de cierre de bonos por fin de año."
+  "limitaciones": "Calendario vacío: no hay consenso ni datos previos para analizar, y no se puede descartar una falla de la fuente. Falló CoinDesk (error 429), así que la cobertura cripto es muy limitada. Los precios no traen hora de captura y, salvo cripto, probablemente sean del último cierre. La variación del 10 años se interpretó como porcentual sobre el rendimiento. No hay noticias que expliquen los saltos del petróleo, las tasas y el oro. Los titulares llegan hasta las 17:45 UTC del 1/1, después de las 7:00 de Montevideo: revisar la hora del informe o de las fuentes."
  },
  "fallos": [
   "Noticias CoinDesk: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/"
  ],
- "fecha": "31/12/2026",
- "generado": "31/12/2026 14:57"
+ "fecha": "01/01/2027",
+ "generado": "01/01/2027 15:09"
 }

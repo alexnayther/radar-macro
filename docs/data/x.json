@@ -1,80 +1,79 @@
 {
  "x": {
   "ventana_horas": 24,
-  "generado": "2026-12-31T17:47:14.302344+00:00",
-  "publicaciones_leidas": 68,
-  "telegram": 68,
+  "generado": "2027-01-01T18:01:23.306659+00:00",
+  "publicaciones_leidas": 47,
+  "telegram": 47,
   "blogs": 0,
   "resumen": {
-   "titular": "BTC recupera los USD 50.000 con entradas a los ETF, mientras agencias de EE.UU. piden acelerar la migración poscuántica porque avances matemáticos logrados con IA amenazan la criptografía actual.",
+   "titular": "BTC arranca 2027 en torno a los USD 49-51 mil tras caer casi 44% en 2026, con salidas de los ETF, aunque se ven retiros grandes de exchanges y compras de ETH",
    "sentimiento": "mixto",
    "temas": [
     {
-     "titulo": "BTC arriba de USD 50.000: flujos a favor, pero con ventas y shorts para mirar",
-     "resumen": "Los ETF de BTC sumaron USD 50 M en el día y USD 462 M en 7 días, los de ETH unos USD 66 M, y volvieron USD 1.900 M en stablecoins a Binance este mes (antes habían salido USD 11.000 M). Abraxas retiró 2.920 BTC y 42.000 ETH de exchanges, pero entraron 41.999 ETH a Bitfinex y 1.015 BTC a Binance, y algunos traders grandes abrieron o sumaron shorts. Las fuentes no explican qué disparó la suba, y los envíos a exchanges no confirman que se vaya a vender.",
-     "tipo": "hecho",
-     "relevancia": 5,
-     "impacto": "Sesgo de corto plazo alcista para BTC y ETH, con riesgo de volatilidad. En ZEC, ballenas acumulan y el mayor short (unos USD 14 M) está cerca de liquidarse en USD 1.016,18, lo que podría acelerar la suba.",
-     "fuentes": [
-      "Lookonchain",
-      "Whale Alert",
-      "Cointelegraph",
-      "WatcherGuru"
-     ]
-    },
-    {
-     "titulo": "IA y computación cuántica: se pone en duda la criptografía actual",
-     "resumen": "Hecho: cinco agencias de EE.UU., entre ellas NSA, CISA y NIST, pidieron el 30/12 acelerar la migración poscuántica. En Bitcoin se publicaron tres BIP de Waystone (permite seguir usando secp256k1, sin congelar monedas) y Vitalik presentó un plan para Ethereum con EIP-8141. El avance contra curvas elípticas que anuncia Project ManhattAIn es una afirmación del propio equipo, no verificada, y el algoritmo no se publicó.",
+     "titulo": "BTC cerca de 50 mil después de un 2026 muy malo",
+     "resumen": "Hechos: en 2026 BTC cayó cerca de 44%, ETH 46,5% y SOL 52%; los ETF spot tuvieron salidas netas de USD 7.360 M en BTC y USD 1.750 M en ETH, y el 31/12 siguieron saliendo (USD 32 M y 19 M). Whale Alert reporta BTC abajo de 50 mil y Strategy cerró con un mNAV de apenas 1,01x. Opinión: CryptoQuant proyecta para 2027 máximos de 74, 84 o 99 mil según inflación, Fed y la actualización resistente a la computación cuántica.",
      "tipo": "mixto",
      "relevancia": 5,
-     "impacto": "Riesgo bajista o de volatilidad para BTC, ETH y alts si aparece una demostración concreta. Lo más expuesto según la advertencia de Justin Drake son los protocolos de privacidad (unos USD 500 M). Polymarket sube de 19% a 35% la chance de una actualización de Bitcoin resistente a cuántica antes de junio de 2027.",
+     "impacto": "Sesgo bajista para BTC, ETH y alts mientras no se frenen las salidas de los ETF. Una Fed más dura jugaría en contra y una inflación yendo a 2% a favor. MSTR queda sensible a más caídas de BTC.",
      "fuentes": [
-      "WuBlockchain",
       "Cointelegraph",
-      "WatcherGuru",
+      "WuBlockchain",
       "Whale Alert"
      ]
     },
     {
-     "titulo": "Macro: Fed dura y petróleo en alza por Irán",
-     "resumen": "Según WatcherGuru, casi todos los funcionarios de la Fed ven probable otra suba de tasas. La misma fuente reporta que el petróleo saltó 5%, a USD 80, por temor a nuevos ataques de EE.UU. a Irán, y que Anthropic cayó más de 7,30%. Los tres datos vienen de una sola fuente en este lote.",
+     "titulo": "Ballenas: BTC sale de exchanges y hay compras de ETH",
+     "resumen": "On-chain: unos 9.100 BTC salieron de Coinbase y Kraken contra 2.944 que entraron a Kraken, entre las alertas publicadas; varias wallets retiraron o acumularon ETH y se mintearon USD 250 M en USDC. Un trader cerró un long de USD 74 M en BTC con ganancia y abrió un long 20x en ETH por USD 37,7 M. Estos movimientos no prueban compra neta: pueden ser internos o de custodia.",
      "tipo": "hecho",
      "relevancia": 4,
-     "impacto": "Podría favorecer al dólar y al petróleo y presionar a la bolsa (sobre todo tecnológicas), BTC y alts. Es el principal contrapeso al rebote cripto.",
+     "impacto": "Señal moderadamente favorable para ETH y BTC, sin confirmación en precio. El long 20x suma riesgo de liquidación. Los 101 M de WLD enviados a FalconX podrían implicar venta (no confirmado). El desbloqueo y rebloqueo de XRP parece el movimiento habitual de escrow.",
      "fuentes": [
-      "WatcherGuru"
+      "Whale Alert",
+      "Lookonchain"
      ]
     },
     {
-     "titulo": "Ola de hackeos e incidentes de seguridad",
-     "resumen": "Crypto.com informó un incidente en su proveedor ScyllaDB que pudo exponer datos de transacciones, sin riesgo para los fondos según el exchange. Hubo además ciberataques que afectaron a unas 30 financieras italianas y a servicios de documentos en Francia. El exploit de Bittensor ligado a 19 incidentes (Whale Alert) y el récord de USD 10.000 M en robos cripto en 2026 (WatcherGuru) vienen cada uno de una sola fuente.",
+     "titulo": "Posible exploit en Relay Protocol",
+     "resumen": "ZachXBT alertó un posible robo de unos USD 10,9 M en varias redes EVM y Relay pausó sus servicios en todas las cadenas, sin fecha de vuelta. Relay dice que los fondos de usuarios no corren riesgo; el exploit sigue bajo investigación.",
+     "tipo": "mixto",
+     "relevancia": 3,
+     "impacto": "Riesgo puntual para quienes usan puentes o apps integradas con Relay. Por el monto, no se esperaría un efecto fuerte en BTC o ETH.",
+     "fuentes": [
+      "ZachXBT",
+      "WuBlockchain",
+      "Whale Alert",
+      "Lookonchain"
+     ]
+    },
+    {
+     "titulo": "HYPE y ZEC, las excepciones del año",
+     "resumen": "En 2026 HYPE subió 174% y ZEC 93% mientras el resto caía; Hyperliquid pasó de 1,4 M a 3,7 M de usuarios. Cinco wallets nuevas retiraron USD 38,7 M en HYPE, y el mayor short de ZEC sigue agregando posición después de una liquidación de USD 14,5 M.",
      "tipo": "hecho",
      "relevancia": 3,
-     "impacto": "Negativo para la confianza, sobre todo en alts y DeFi; puede pesar sobre TAO. No se ve un impacto directo claro sobre BTC.",
-     "fuentes": [
-      "Cointelegraph",
-      "WatcherGuru",
-      "Whale Alert"
-     ]
-    },
-    {
-     "titulo": "Regulación y sanciones cripto",
-     "resumen": "En EE.UU., los emisores de stablecoins de hasta USD 10.000 M podrán optar por un regulador estatal, si Washington aprueba sus reglas. FinCEN postergó al 8/2/2027 la prohibición sobre ciertas transferencias con MEXC, e Irán puso la supervisión cripto bajo su banco central. EE.UU. además incautó USD 475 M en cripto vinculada a Irán para repartirlos entre víctimas.",
-     "tipo": "hecho",
-     "relevancia": 2,
-     "impacto": "Efecto limitado en precios en el corto plazo. Levemente favorable para emisores de stablecoins chicos y alivio temporal para usuarios de MEXC.",
+     "impacto": "Fuerza relativa en HYPE. ZEC puede tener mucha volatilidad: el short es de USD 19 M y se liquida en USD 1.163, lo que podría alimentar un squeeze si sube hasta ahí.",
      "fuentes": [
       "Cointelegraph",
       "WuBlockchain",
+      "Whale Alert",
+      "Lookonchain"
+     ]
+    },
+    {
+     "titulo": "Aranceles, China e IA: ruido para la bolsa",
+     "resumen": "Se informa que Trump subirá a 35% los aranceles a autos y autopartes de Canadá (solo Cointelegraph) y que China presentó un proyecto de ley de IA que permite represalias ante restricciones extranjeras (solo WatcherGuru). Además, Anthropic reconoció errores de privacidad y, según WatcherGuru, lanzó una auditoría.",
+     "tipo": "hecho",
+     "relevancia": 2,
+     "impacto": "Posible presión sobre automotrices, dólar canadiense y acciones de IA. Si crece la aversión al riesgo, puede arrastrar a BTC y alts.",
+     "fuentes": [
+      "Cointelegraph",
       "WatcherGuru"
      ]
     }
    ],
    "alertas": [
-    "Si tenés fondos en Tornado Cash, RAILGUN o Privacy Pools: Justin Drake recomienda retirarlos apenas sea seguro, porque los ataques podrían llegar en días o semanas. Es una advertencia, no un hackeo confirmado.",
-    "NSA, CISA, NIST y otras agencias de EE.UU. pidieron acelerar la migración poscuántica.",
-    "Crypto.com: posible exposición de datos de transacciones. Ojo con intentos de phishing.",
-    "ZEC: el mayor short está cerca de su precio de liquidación (USD 1.016,18). Riesgo de movimientos bruscos."
+    "Relay Protocol: servicios pausados en todas las cadenas por un posible exploit de unos USD 10,9 M. Evitá operar con Relay hasta que haya un comunicado que lo dé por resuelto.",
+    "Binance: el 1/1 algunos usuarios pasan de las entidades de Abu Dhabi a Binance Asia sin tener que mover fondos. Cualquier pedido de transferir para \"migrar\" es estafa.",
+    "Aranceles de 35% a autos y autopartes de Canadá: dato de una sola fuente, confirmalo antes de operar."
    ]
   }
  }
